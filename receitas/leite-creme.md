@@ -1,6 +1,6 @@
 ---
 nome: Leite Creme
-descricao: Leite creme tradicional português, aromatizado com limão e canela, com superfície de açúcar queimado.
+descricao: Leite creme tradicional português, semelhante à crème brûlée francesa, aromatizado com limão e canela, com superfície de açúcar queimado.
 tipos: [Sobremesa]
 cozinhas: [Portuguesa]
 dificuldade: Média
@@ -16,10 +16,6 @@ tags:
   - limão
 data: 2015-03-23
 ---
-
-# Leite Creme
-
-O leite creme é uma sobremesa tradicional portuguesa, semelhante à *crème brûlée* francesa, com uma camada de açúcar queimado por cima.
 
 ## Ingredientes
 

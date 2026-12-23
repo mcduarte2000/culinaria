@@ -1,6 +1,6 @@
 ---
 nome: Humus
-descricao: Pasta cremosa de grão-de-bico com tahine, limão e alho, finalizada com azeite e pimenta moída na hora.
+descricao: Pasta cremosa de grão-de-bico de origem médio-oriental, com tahine, limão e alho, finalizada com azeite e pimenta moída na hora. Servir como entrada ou petisco com pão ou palitos de legumes.
 tipos: [Entrada]
 cozinhas: [Mediterrânica]
 dificuldade: Muito fácil
@@ -16,10 +16,6 @@ tags:
   - sem cozedura
 data: 2015-10-11
 ---
-
-# Humus
-
-Pasta de grão-de-bico de origem médio-oriental, servida como entrada ou petisco com pão ou palitos de legumes.
 
 ## Ingredientes
 

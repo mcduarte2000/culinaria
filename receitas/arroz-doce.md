@@ -16,10 +16,6 @@ tags:
 data: 2015-03-07
 ---
 
-# Arroz Doce
-
-Arroz doce tradicional português, servido em pratinhos e polvilhado com canela em pó.
-
 ## Ingredientes
 
 - 125 g de arroz

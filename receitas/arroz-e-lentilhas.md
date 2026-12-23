@@ -1,6 +1,6 @@
 ---
 nome: Arroz e Lentilhas
-descricao: Prato de arroz integral e lentilhas vermelhas cozidos com cenoura e batata-doce, simples e reconfortante.
+descricao: Prato de arroz integral e lentilhas vermelhas cozidos com cenoura e batata-doce na panela de pressão, simples e reconfortante.
 tipos: [Prato Vegetariano]
 cozinhas: [Portuguesa]
 dificuldade: Fácil
@@ -16,10 +16,6 @@ tags:
   - batata-doce
 data: 2015-07-12
 ---
-
-# Arroz e Lentilhas
-
-Combinação simples de arroz integral com lentilhas vermelhas e legumes, cozida na panela de pressão.
 
 ## Ingredientes
 

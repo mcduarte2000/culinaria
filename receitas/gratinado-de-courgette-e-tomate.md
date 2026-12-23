@@ -18,8 +18,6 @@ tags:
 data: 2016-07-03
 ---
 
-# Gratinado de Courgette e Tomate
-
 *Zucchini e Pomodori Gratinati*. Prato vegetariano italiano, rápido e simples, para duas pessoas como prato principal, quatro como entrada, ou como acompanhamento. Receita de Swiss Phil no [Allrecipes](http://www.allrecipes.com), aprendida com amigos romanos, traduzida do inglês. Servir com pão rústico e uma salada verde com vinagrete de limão.
 
 > **Nota:** a nota original foi recortada de uma página web e a lista de ingredientes com quantidades não foi preservada. As quantidades devem ser ajustadas ao gosto; a preparação original está inteira abaixo.

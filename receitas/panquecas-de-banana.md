@@ -1,6 +1,6 @@
 ---
 nome: Panquecas de Banana
-descricao: Panquecas rápidas de banana e ovo, sem farinha, aromatizadas com canela. Ideais para pequeno-almoço ou lanche.
+descricao: Panquecas rápidas de banana e ovo, sem farinha nem açúcar adicionado, aromatizadas com canela. Ideais para pequeno-almoço ou lanche.
 tipos: [Pequeno-almoço]
 cozinhas: [Portuguesa]
 dificuldade: Muito fácil
@@ -17,10 +17,6 @@ tags:
   - sem farinha
 data: 2015-07-29
 ---
-
-# Panquecas de Banana
-
-Panquecas de apenas três ingredientes principais — banana, ovos e canela —, sem farinha nem açúcar adicionado. Rápidas e saudáveis.
 
 ## Ingredientes
 

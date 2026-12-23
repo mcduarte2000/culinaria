@@ -18,8 +18,6 @@ tags:
 data: 2016-07-24
 ---
 
-# Quinoa e Salsa (Bimby)
-
 Mais uma maneira de cozinhar quinoa, um superalimento muito útil para vegetarianos por ser o único alimento de origem vegetal com todos os aminoácidos essenciais. A receita enriquece a salsa para nachos ou wraps com quinoa, tornando-a mais rica nutricionalmente e rendendo mais. Pode cozinhar-se a quinoa de véspera e, na altura, é só misturar com a salsa. Receita do blogue [Bimby Vegetariana](http://bimbyvegetariana.com), de 29/07/2014.
 
 ## Ingredientes

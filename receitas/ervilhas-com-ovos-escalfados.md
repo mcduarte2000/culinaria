@@ -1,6 +1,6 @@
 ---
 nome: Ervilhas com Ovos Escalfados
-descricao: Ervilhas guisadas com chouriço, batata e cenoura, com ovos escalfados adicionados no fim da cozedura.
+descricao: Prato tradicional português de ervilhas guisadas com chouriço, batata e cenoura, com ovos escalfados adicionados no fim da cozedura.
 tipos: [Prato de Carne]
 cozinhas: [Portuguesa]
 dificuldade: Fácil
@@ -15,10 +15,6 @@ tags:
   - tradicional
 data: 2015-02-17
 ---
-
-# Ervilhas com Ovos Escalfados
-
-Prato tradicional português de ervilhas guisadas com chouriço e legumes, com ovos escalfados no molho.
 
 ## Ingredientes
 

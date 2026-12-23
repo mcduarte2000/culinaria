@@ -16,8 +16,6 @@ tags:
 data: 2015-08-31
 ---
 
-# Ovos Mexidos com Alho-Francês e Batata
-
 Prato simples de ovos mexidos com legumes. Apesar de incluir ovos, pode ser considerado vegetariano — há quem, sendo vegetariano, coma ovos às refeições.
 
 ## Ingredientes

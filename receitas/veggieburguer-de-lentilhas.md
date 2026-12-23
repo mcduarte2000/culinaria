@@ -1,6 +1,6 @@
 ---
 nome: Veggieburguer de Lentilhas
-descricao: Hambúrgueres vegetarianos de lentilhas, aveia e pão ralado, fritos ou assados no forno.
+descricao: Hambúrgueres vegetarianos de lentilhas, aveia e pão ralado, fritos ou assados no forno. Rende 8 a 10 unidades.
 tipos: [Prato Vegetariano]
 cozinhas: [Portuguesa]
 dificuldade: Média
@@ -15,10 +15,6 @@ tags:
   - forno
 data: 2016-02-14
 ---
-
-# Veggieburguer de Lentilhas
-
-Hambúrgueres vegetarianos de lentilhas com aveia e pão ralado. Rende 8 a 10 unidades.
 
 ## Ingredientes
 

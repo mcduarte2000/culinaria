@@ -1,6 +1,6 @@
 ---
 nome: Grão e Massa
-descricao: Cozido de grão-de-bico com massa, tomate pelado, cenoura e coentros, preparado na panela de pressão.
+descricao: Cozido de grão-de-bico com massa, tomate pelado, cenoura e coentros, ao estilo das sopas de massa da cozinha portuguesa, preparado na panela de pressão.
 tipos: [Massa]
 cozinhas: [Portuguesa]
 dificuldade: Fácil
@@ -16,10 +16,6 @@ tags:
   - cozido
 data: 2015-11-01
 ---
-
-# Grão e Massa
-
-Cozido simples de grão-de-bico com massa e legumes, ao estilo das sopas de massa da cozinha portuguesa.
 
 ## Ingredientes
 

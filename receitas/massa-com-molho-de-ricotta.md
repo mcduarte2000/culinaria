@@ -17,8 +17,6 @@ tags:
 data: 2016-06-19
 ---
 
-# Massa com Molho de Ricotta
-
 *Ricotta Cheese Sauce*. Molho cremoso de ricotta com raspa de limão e parmesão, envolto na massa acabada de cozer. Receita de *Ciao Italia Family Classics*, de Mary Ann Esposito (episódio 2204 — *Delicious Sauces*), traduzida do inglês.
 
 ## Ingredientes

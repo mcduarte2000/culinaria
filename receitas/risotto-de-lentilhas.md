@@ -18,8 +18,6 @@ tags:
 data: 2015-03-08
 ---
 
-# Risotto de Lentilhas na Panela de Pressão
-
 Demolhar as lentilhas iguala o tempo de cozedura ao do arroz — o resultado é um risotto com lentilhas perfeitamente cozidas e arroz al dente. Receita original de [Hip Pressure Cooking](http://www.hippressurecooking.com/lentil-risotto-peasant-cooking-under-pressure/), traduzida do inglês.
 
 ## Ingredientes

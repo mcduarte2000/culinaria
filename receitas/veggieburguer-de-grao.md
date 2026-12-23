@@ -16,10 +16,6 @@ tags:
 data: 2015-10-11
 ---
 
-# Veggieburguer de Grão
-
-Hambúrgueres vegetarianos de grão-de-bico aromatizados com cominhos e coentros.
-
 ## Ingredientes
 
 - 1 cenoura

@@ -20,8 +20,6 @@ tags:
 data: 2026-12-23
 ---
 
-# Feijoada Vegana
-
 Adaptação vegetariana da feijoada tradicional, desenvolvida numa sessão prática de cozinha de base vegetal. Substitui as carnes por soja texturizada, tofu dourado e hambúrguer vegano, mantendo o sabor profundo através da reação de Maillard, do umami do tomate concentrado e, opcionalmente, de fumo líquido. Servida com arroz branco, que completa a proteína do feijão.
 
 ## Ingredientes

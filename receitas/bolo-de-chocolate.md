@@ -15,8 +15,6 @@ tags:
 data: 2012-10-27
 ---
 
-# Bolo de Chocolate
-
 > **Receita incompleta:** a nota original só contém os ingredientes e os tempos de cozedura. A preparação falta por adicionar.
 
 Tempo de cozedura: 40 minutos. Temperatura de cozedura: 170 °C (cobrir com papel vegetal).

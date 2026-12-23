@@ -16,8 +16,6 @@ tags:
 data: 2016-04-17
 ---
 
-# Gratinado de Gnocchi e Legumes
-
 Prato de forno rápido com gnocchi, legumes e queijo gratinado. Pode substituir-se o gnocchi por batatas ou massa.
 
 ## Ingredientes

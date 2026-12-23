@@ -17,8 +17,6 @@ tags:
 data: 2015-10-19
 ---
 
-# Sopa de Lentilhas e Abóbora
-
 Sopa simples e reconfortante de lentilhas amarelas com abóbora. Inspiração: [BHG — Pumpkin Soup with Lentils](http://www.bhg.com/recipe/pumpkin-soup-with-lentils/).
 
 ## Ingredientes

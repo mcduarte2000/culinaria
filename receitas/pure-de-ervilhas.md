@@ -1,6 +1,6 @@
 ---
 nome: Puré de Ervilhas
-descricao: Puré suave de ervilhas e batata com hortelã, manteiga e um fio de azeite no fim.
+descricao: Puré suave de ervilhas e batata com hortelã, manteiga e um fio de azeite no fim. Uma alternativa colorida ao puré de batata clássico.
 tipos: [Acompanhamento]
 cozinhas: [Portuguesa]
 dificuldade: Fácil
@@ -15,10 +15,6 @@ tags:
   - acompanhamento
 data: 2015-11-01
 ---
-
-# Puré de Ervilhas
-
-Puré de ervilhas com batata, aromatizado com hortelã. Uma alternativa colorida ao puré de batata clássico.
 
 ## Ingredientes
 

@@ -20,8 +20,6 @@ tags:
 data: 2016-07-24
 ---
 
-# Salsa para Nachos ou Wraps (Bimby)
-
 Salsa muito fresca que pode ser usada com nachos (para entrada) ou com tortilhas tipo wrap (para uma refeição leve). Receita do blogue [Bimby Vegetariana](http://bimbyvegetariana.com), de 03/07/2014. Fazer esta receita um pouco antes de servir, para dar tempo de os sabores se misturarem: cobrir o recipiente com película aderente e levar ao frigorífico 20 minutos antes de servir.
 
 ## Ingredientes

@@ -16,10 +16,6 @@ tags:
 data: 2015-11-01
 ---
 
-# Ovos Mexidos com Legumes
-
-Ovos mexidos servidos com uma mistura de tomate e pimento salteados. Rápido e simples.
-
 ## Ingredientes
 
 - 50 ml de azeite

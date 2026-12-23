@@ -15,10 +15,6 @@ tags:
 data: 2023-08-26
 ---
 
-# Arroz Integral na Panela de Pressão
-
-Método simples para cozer arroz integral na panela de pressão.
-
 ## Ingredientes
 
 - 200 ml de arroz integral (1 chávena)

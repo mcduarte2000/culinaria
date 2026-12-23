@@ -1,6 +1,6 @@
 ---
 nome: Tarte de Espinafres com Tomate e Mozzarella
-descricao: Tarte salgada de massa folhada com espinafres salteados, mozzarella fresco, tomate-cereja e um aparelho de natas e ovos.
+descricao: Tarte salgada de massa folhada com espinafres salteados, mozzarella fresco, tomate-cereja e um aparelho de natas e ovos. Serve como prato principal ligeiro ou entrada.
 tipos: [Prato Vegetariano]
 cozinhas: [Portuguesa]
 dificuldade: Fácil
@@ -16,10 +16,6 @@ tags:
   - forno
 data: 2015-09-03
 ---
-
-# Tarte de Espinafres com Tomate e Mozzarella
-
-Tarte salgada de massa folhada, com espinafres, mozzarella e tomate-cereja. Serve como prato principal ligeiro ou entrada.
 
 ## Ingredientes
 

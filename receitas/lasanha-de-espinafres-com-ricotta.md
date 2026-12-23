@@ -18,8 +18,6 @@ tags:
 data: 2016-06-12
 ---
 
-# Lasanha de Espinafres com Ricotta
-
 Lasanha vegetariana com camadas de molho de tomate caseiro, creme de ricotta com espinafres e folhas de lasanha, gratinada com mozzarella no forno. Receita original do blogue *Uma Vida para Dois*, adaptada de [Pinch of Yum](http://pinchofyum.com/skinny-spinach-lasagna). As fotografias do passo a passo são da autoria do blogue.
 
 ![Lasanha de Espinafres com Ricotta — capa e ingredientes](imagens/lasanha-espinafres/01-capa-e-ingredientes.jpg)

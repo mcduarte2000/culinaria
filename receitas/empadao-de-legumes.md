@@ -1,6 +1,6 @@
 ---
 nome: Empadão de Legumes
-descricao: Empadão vegetariano com recheio de legumes e tomate, coberto com puré de batata, queijo ralado e ovo, gratinado no forno.
+descricao: Empadão vegetariano com recheio de legumes e tomate, coberto com puré de batata, queijo ralado e ovo, gratinado no forno. Receita para 6 a 8 pessoas.
 tipos: [Prato Vegetariano]
 cozinhas: [Portuguesa]
 dificuldade: Média
@@ -15,10 +15,6 @@ tags:
   - forno
 data: 2016-07-17
 ---
-
-# Empadão de Legumes
-
-Empadão de legumes com puré de batata caseiro, queijo ralado e ovo batido por cima. Receita para 6 a 8 pessoas.
 
 ## Ingredientes
 

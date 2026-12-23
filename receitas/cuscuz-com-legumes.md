@@ -17,8 +17,6 @@ tags:
 data: 2014-07-27
 ---
 
-# Cuscuz com Legumes
-
 > **Receita incompleta:** a nota original só contém os ingredientes. A preparação falta por adicionar.
 
 ## Ingredientes

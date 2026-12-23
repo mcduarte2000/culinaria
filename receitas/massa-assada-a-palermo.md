@@ -17,8 +17,6 @@ tags:
 data: 2016-06-19
 ---
 
-# Massa Assada à Palermo
-
 *Baked Pasta Casserole, Palermo-Style*. Massa em forma de anéis (anelletti) combinada com ragù de carne e molho creme, assada no forno até dourar. Receita do programa *Ciao Italia* (episódio 2310 — *Taste of Sicily*), traduzida do inglês.
 
 ## Ingredientes
