@@ -150,12 +150,25 @@ Para pesquisar receitas, o utilizador pode pedir:
 
 ## Sincronização Git
 
-Após criar ou editar receitas, o utilizador pode pedir para sincronizar com o repositório Git. Os comandos típicos são:
+O projeto tem **dois repositórios remotos** e devem ser **sempre sincronizados os dois** depois de criar ou editar receitas (ou de atualizar este skill):
+
+- `origin` — servidor interno: `https://git.miguelduarte.eu/miguel/culinaria`
+- `github` — GitHub: `https://github.com/mcduarte2000/culinaria` (este dispara o deploy automático do site no Cloudflare Pages)
+
+Executar **os dois pushes**, por esta ordem:
 
 ```bash
 git add receitas/
 git commit -m "Adicionar/atualizar receitas"
-git push
+git push origin main
+git push github main
+```
+
+Não basta um só push: se apenas um remoto for atualizado, os dois ficam dessincronizados e o site pode não refletir a alteração. No fim, confirmar que ambos apontam para o mesmo commit:
+
+```bash
+git ls-remote origin main
+git ls-remote github main
 ```
 
 ## Publicação (Cloudflare Pages)
