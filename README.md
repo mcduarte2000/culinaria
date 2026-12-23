@@ -35,10 +35,16 @@ Todas as receitas usam as unidades usuais em Portugal:
 
 ## Sincronização Git
 
+O projeto tem **dois remotos**, e devem ser sincronizados **os dois** após cada alteração:
+
+- `origin` — servidor interno: `https://git.miguelduarte.eu/miguel/culinaria`
+- `github` — GitHub: `https://github.com/mcduarte2000/culinaria` (este dispara o deploy automático do site)
+
 ```bash
 git add receitas/
 git commit -m "Adicionar/atualizar receitas"
-git push
+git push origin main
+git push github main
 ```
 
 ## Skill
@@ -78,8 +84,10 @@ hugo server       # pré-visualizar em http://localhost:1313
 
 ## Publicação
 
-O site é publicado no Cloudflare Pages com:
+O site está no ar em **https://receitas.miguelduarte.eu**, com **deploy automático**: cada `git push github main` dispara um novo build no Cloudflare Pages.
+
+Configuração no Cloudflare Pages:
 - **Build command**: `hugo`
 - **Publish directory**: `public`
-
-Detalhes do deploy na secção seguinte do projeto (Wrangler ou ligação direta).
+- **Environment variables**: `HUGO_VERSION` = `0.170.1`; `HUGO_BASEURL` = `https://receitas.miguelduarte.eu/`
+- **Custom domain**: `receitas.miguelduarte.eu` (CNAME `receitas` → `culinaria-az7.pages.dev`, com proxy)
