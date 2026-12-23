@@ -1,0 +1,24 @@
+{{- /*
+  Partial termo.html — apresenta um termo de taxonomia com texto normalizado
+  (só a primeira letra maiúscula: «Prato de carne», «Pão de forma», «Limão»)
+  e, opcionalmente, link para a página do termo.
+
+  Contexto esperado (dict):
+    valor     — valor do front matter (ex.: "Prato de Carne")
+    tax       — plural da taxonomia (ex.: "tipos", "cozinhas", "tags")
+    site      — .Site
+    link      — true para gerar <a>, false só texto
+*/ -}}
+{{- $valor := .valor -}}
+{{- $minusculas := lower $valor -}}
+{{- $texto := printf "%s%s" (upper (substr $minusculas 0 1)) (substr $minusculas 1) -}}
+{{- if .link -}}
+  {{- $chave := lower $valor -}}
+  {{- $url := "" -}}
+  {{- range $k, $v := index .site.Taxonomies .tax -}}
+    {{- if eq $k $chave -}}{{ $url = $v.Page.RelPermalink }}{{- end -}}
+  {{- end -}}
+  {{- if $url -}}<a href="{{ $url }}">{{ $texto }}</a>{{- else -}}{{ $texto }}{{- end -}}
+{{- else -}}
+{{- $texto -}}
+{{- end -}}

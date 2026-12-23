@@ -1,11 +1,19 @@
 {{ define "main" }}
 <article class="receita">
+  <nav class="breadcrumbs" aria-label="Caminho">
+    <a href="{{ "/" | relURL }}">Início</a>
+    {{ range .Params.tipos }}
+    <span class="separador">›</span>{{ partial "termo.html" (dict "valor" . "tax" "tipos" "site" $.Site "link" true) }}
+    {{ end }}
+    <span class="separador">›</span><span aria-current="page">{{ .Params.nome }}</span>
+  </nav>
+
   <header class="receita-cabeca">
     <h1>{{ .Params.nome }}</h1>
     {{ with .Params.descricao }}<p class="receita-descricao">{{ . }}</p>{{ end }}
     <ul class="receita-meta">
-      {{ with .Params.tipos }}<li><strong>Tipo</strong>{{ range $.GetTerms "tipos" }}<a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>{{ end }}</li>{{ end }}
-      {{ with .Params.cozinhas }}<li><strong>Cozinha</strong>{{ range $.GetTerms "cozinhas" }}<a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>{{ end }}</li>{{ end }}
+      {{ with .Params.tipos }}<li><strong>Tipo</strong>{{ range . }}{{ partial "termo.html" (dict "valor" . "tax" "tipos" "site" $.Site "link" true) }}{{ end }}</li>{{ end }}
+      {{ with .Params.cozinhas }}<li><strong>Cozinha</strong>{{ range . }}{{ partial "termo.html" (dict "valor" . "tax" "cozinhas" "site" $.Site "link" true) }}{{ end }}</li>{{ end }}
       {{ with .Params.dificuldade }}<li><strong>Dificuldade</strong>{{ . }}</li>{{ end }}
       {{ with .Params.doses }}<li><strong>Doses</strong>{{ . }}</li>{{ end }}
       {{ with .Params.preparacao }}<li><strong>Preparação</strong>{{ . }}</li>{{ end }}
@@ -21,7 +29,7 @@
   {{ with .Params.tags }}
   <footer class="receita-etiquetas">
     <strong>Etiquetas:</strong>
-    {{ range $.GetTerms "tags" }}<a class="etiqueta" href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>{{ end }}
+    {{ range . }}{{ partial "termo.html" (dict "valor" . "tax" "tags" "site" $.Site "link" true) }}{{ end }}
   </footer>
   {{ end }}
 </article>

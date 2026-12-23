@@ -1,10 +1,16 @@
+{{- $tiposSlug := slice -}}
+{{- range .Params.tipos -}}{{ $tiposSlug = $tiposSlug | append (lower .) }}{{- end -}}
+{{- $cozinhasSlug := slice -}}
+{{- range .Params.cozinhas -}}{{ $cozinhasSlug = $cozinhasSlug | append (lower .) }}{{- end -}}
+{{- $tagsSlug := slice -}}
+{{- range .Params.tags -}}{{ $tagsSlug = $tagsSlug | append (lower .) }}{{- end -}}
 <article class="card"
-  data-tipo="{{ delimit .Params.tipos "," }}"
-  data-cozinha="{{ delimit .Params.cozinhas "," }}"
-  data-tags="{{ delimit .Params.tags "," }}">
+  data-tipo="{{ delimit $tiposSlug "," }}"
+  data-cozinha="{{ delimit $cozinhasSlug "," }}"
+  data-tags="{{ delimit $tagsSlug "," }}">
   <a class="card-titulo" href="{{ .RelPermalink }}"><h2>{{ .Params.nome }}</h2></a>
   <p class="card-meta">
-    {{ with .Params.tipos }}<span class="etiqueta">{{ delimit . ", " }}</span>{{ end }}
+    {{ range .Params.tipos }}<span class="etiqueta">{{ partial "termo.html" (dict "valor" . "tax" "tipos" "site" $.Site "link" false) }}</span>{{ end }}
     {{ with .Params.dificuldade }}<span>{{ . }}</span>{{ end }}
     {{ with .Params.doses }}<span>{{ . }} doses</span>{{ end }}
     {{ with .Params.confeccao }}<span>{{ . }}</span>{{ end }}

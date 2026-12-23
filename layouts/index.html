@@ -10,19 +10,19 @@
     <select id="filtro-tipo" aria-label="Filtrar por tipo">
       <option value="">Todos os tipos</option>
       {{ range $nome, $value := .Site.Taxonomies.tipos }}
-      <option value="{{ $nome }}">{{ $nome }} ({{ $value.Count }})</option>
+      <option value="{{ $nome }}">{{ partial "termo.html" (dict "valor" $nome "tax" "tipos" "site" $.Site "link" false) }} ({{ $value.Count }})</option>
       {{ end }}
     </select>
     <select id="filtro-cozinha" aria-label="Filtrar por cozinha">
       <option value="">Todas as cozinhas</option>
       {{ range $nome, $value := .Site.Taxonomies.cozinhas }}
-      <option value="{{ $nome }}">{{ $nome }} ({{ $value.Count }})</option>
+      <option value="{{ $nome }}">{{ partial "termo.html" (dict "valor" $nome "tax" "cozinhas" "site" $.Site "link" false) }} ({{ $value.Count }})</option>
       {{ end }}
     </select>
     <select id="filtro-tag" aria-label="Filtrar por etiqueta">
       <option value="">Todas as etiquetas</option>
       {{ range $nome, $value := .Site.Taxonomies.tags }}
-      <option value="{{ $nome }}">{{ $nome }} ({{ $value.Count }})</option>
+      <option value="{{ $nome }}">{{ partial "termo.html" (dict "valor" $nome "tax" "tags" "site" $.Site "link" false) }} ({{ $value.Count }})</option>
       {{ end }}
     </select>
   </div>
