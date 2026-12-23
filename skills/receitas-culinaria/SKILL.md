@@ -1,0 +1,163 @@
+---
+name: receitas-culinaria
+description: Load this skill when the user wants to create, edit, structure, search or list cooking recipes. Each recipe is a Markdown file with a consistent structure, using European Portuguese (pt-PT) language and measurement units (g, dl, colheres de sopa/chá, chávenas). Also use when the user asks to find, filter or browse existing recipes.
+user-invocable: true
+---
+
+# Receitas de Culinária
+
+Skill para criar, estruturar, pesquisar e gerir receitas de culinária em Markdown, em português europeu (pt-PT) com unidades de medida portuguesas.
+
+## Quando usar
+
+- Criar uma nova receita
+- Editar ou formatar uma receita existente
+- Pesquisar receitas por ingrediente, tipo, tag ou nome
+- Listar todas as receitas
+- Converter unidades de medida para o sistema português
+
+## Estrutura de uma receita
+
+Cada receita é um ficheiro `.md` com a seguinte estrutura:
+
+```markdown
+---
+nome: Nome da Receita
+descricao: Breve descrição em uma ou duas frases.
+tipos:
+  - Prato de Carne
+cozinhas:
+  - Portuguesa
+dificuldade: Fácil
+preparacao: 15 min
+confeccao: 30 min
+repouso: 0 min
+doses: 4
+tags:
+  - carne
+  - forno
+  - tradicional
+data: 2025-01-15
+---
+
+# Nome da Receita
+
+Breve descrição da receita, origem, contexto ou memória afetiva.
+
+## Ingredientes
+
+- 500 g de carne de porco
+- 2 dl de vinho branco
+- 1 colher de sopa de banha
+- 3 dentes de alho
+- 1 folha de louro
+- sal q.b.
+- pimenta q.b.
+
+## Preparação
+
+1. Começar por temperar a carne com sal, pimenta, alho picado e louro.
+2. Deixar marinar durante pelo menos 30 minutos.
+3. Aquecer a banha numa caçarola e alourar a carne de todos os lados.
+4. Regar com o vinho branco e deixar cozinhar em lume brando durante 30 minutos.
+5. Servir quente, acompanhado de batata frita ou arroz.
+
+## Notas
+
+- Pode substituir-se o vinho branco por cerveja para um sabor mais intenso.
+- A receita pode ser feita na véspera e reaquecida no dia seguinte.
+
+## Informação Nutricional (opcional)
+
+- Calorias por dose: 450 kcal
+- Proteínas: 35 g
+- Hidratos de carbono: 10 g
+- Gorduras: 28 g
+```
+
+## Campos do frontmatter
+
+| Campo | Obrigatório | Descrição | Exemplos de valores |
+|-------|-------------|-----------|---------------------|
+| `nome` | Sim | Nome da receita | `Feijoada Vegana`, `Bacalhau à Brás` |
+| `descricao` | Sim | Breve descrição (1-2 frases) | `Prato tradicional alentejano...` |
+| `tipos` | Sim | Categoria(s) da receita, em lista (taxonomia Hugo). Valores: `Entrada`, `Petisco`, `Sopa`, `Salada`, `Prato de Carne`, `Prato de Peixe`, `Prato Vegetariano`, `Massa`, `Acompanhamento`, `Sobremesa`, `Pequeno-almoço`, `Lanche`, `Bebida`, `Molho`, `Base` |
+| `cozinhas` | Não | Cozinha(s), em lista (taxonomia Hugo) | `Portuguesa`, `Mediterrânica`, `Italiana`, `Asiática`, `Mexicana`, `Brasileira`, `Francesa` |
+| `dificuldade` | Sim | Nível de dificuldade | `Muito fácil`, `Fácil`, `Média`, `Difícil` |
+| `preparacao` | Sim | Tempo de preparação | `15 min`, `1 h`, `30 min` |
+| `confeccao` | Sim | Tempo de confeção | `30 min`, `1 h 30 min`, `2 h` |
+| `repouso` | Não | Tempo de repouso/descanso | `30 min`, `2 h`, `1 noite` |
+| `doses` | Sim | Número de doses | `2`, `4`, `6`, `8` |
+| `tags` | Não | Lista de etiquetas | `carne`, `peixe`, `vegetariano`, `forno`, `grelhado`, `tradicional`, `rápido`, `festa` |
+| `data` | Não | Data de criação (YYYY-MM-DD) | `2025-01-15` |
+
+## Unidades de medida (pt-PT)
+
+Usar sempre as unidades usuais em Portugal:
+
+| Unidade | Abreviatura | Equivalência | Exemplo |
+|---------|-------------|--------------|---------|
+| Grama | g | — | `500 g de farinha` |
+| Quilograma | kg | 1000 g | `1 kg de batatas` |
+| Mililitro | ml | — | `100 ml de leite` |
+| Decilitro | dl | 100 ml | `2 dl de natas` |
+| Litro | l | 1000 ml | `1 l de água` |
+| Colher de sopa | — | ~15 ml | `1 colher de sopa de azeite` |
+| Colher de chá | — | ~5 ml | `1 colher de chá de sal` |
+| Colher de café | — | ~2-3 ml | `1 colher de café de fermento` |
+| Chávena | — | ~240 ml (chá) ou ~50 ml (café) | `1 chávena de arroz` |
+| Pitada | — | quantidade pequena | `uma pitada de sal` |
+| Dente | — | unidade de alho | `3 dentes de alho` |
+| Folha | — | louro, gelatina | `2 folhas de louro` |
+| Ramo | — | ervas aromáticas | `1 ramo de salsa` |
+| Fatia | — | pão, queijo, fiambre | `4 fatias de pão` |
+| Lata | — | conservas | `1 lata de atum` |
+| Pacote | — | natas, leite | `1 pacote de natas (200 ml)` |
+| Cubo | — | caldos concentrados | `1 cubo de caldo de galinha` |
+| Fio | — | azeite, mel | `um fio de azeite` |
+| q.b. | — | quanto baste | `sal q.b.` |
+
+## Convenções de escrita
+
+1. **Língua**: Português europeu (pt-PT), de acordo com o Acordo Ortográfico de 1990 (AO90).
+2. **Termos brasileiros a evitar**: usar `natas` em vez de `creme de leite`, `pequeno-almoço` em vez de `café da manhã`, `sumo` em vez de `suco`, `gelado` em vez de `sorvete`, `casa de banho` em vez de `banheiro`, `autocarro` em vez de `ônibus`.
+3. **Ingredientes**: listar por ordem de utilização na preparação, com quantidades alinhadas.
+4. **Preparação**: passos numerados, frases curtas e diretas, verbo no infinitivo ou imperativo.
+5. **Temperaturas**: usar Celsius (°C). Para forno, indicar também o nível se aplicável (ex: `180 °C, nível médio`).
+6. **Termos culinários**: usar termos como `alourar`, `refogar`, `cozer`, `assar`, `grelhar`, `estriar`, `desfiar`.
+
+## Organização de ficheiros
+
+As receitas devem ser guardadas na pasta `receitas/` na raiz do projeto, com nomes de ficheiro em kebab-case baseados no nome da receita:
+
+```
+receitas/
+├── feijoada-vegana.md
+├── bacalhau-a-bras.md
+├── caldo-verde.md
+├── pasteis-de-nata.md
+└── ...
+```
+
+## Pesquisa de receitas
+
+Para pesquisar receitas, o utilizador pode pedir:
+- Por ingrediente: «receitas com frango»
+- Por tipo: «receitas de sobremesa»
+- Por tag: «receitas vegetarianas»
+- Por tempo: «receitas rápidas» (preparação + confeção < 30 min)
+- Por nome: «receita de bacalhau»
+
+## Sincronização Git
+
+Após criar ou editar receitas, o utilizador pode pedir para sincronizar com o repositório Git. Os comandos típicos são:
+
+```bash
+git add receitas/
+git commit -m "Adicionar/atualizar receitas"
+git push
+```
+
+## Publicação (Cloudflare Pages)
+
+As receitas podem ser publicadas através do Cloudflare Pages ligando o repositório Git. O visualizador pode ser um site estático gerado a partir dos ficheiros Markdown.

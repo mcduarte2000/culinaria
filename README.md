@@ -41,6 +41,11 @@ git commit -m "Adicionar/atualizar receitas"
 git push
 ```
 
+## Skill
+
+A estrutura das receitas é definida pelo skill `receitas-culinaria` (âmbito global, em `~/.vibe/skills/`).
+Uma **cópia de referência versionada** está em [`skills/receitas-culinaria/`](skills/receitas-culinaria/), com instruções para a reutilizar noutro computador ou projeto.
+
 ## Site (Hugo)
 
 O visualizador é um site estático gerado com [Hugo](https://gohugo.io), sem dependências npm.
