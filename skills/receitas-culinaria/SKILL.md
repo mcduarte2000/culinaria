@@ -40,10 +40,6 @@ tags:
 data: 2025-01-15
 ---
 
-# Nome da Receita
-
-Breve descrição da receita, origem, contexto ou memória afetiva.
-
 ## Ingredientes
 
 - 500 g de carne de porco
@@ -74,6 +70,8 @@ Breve descrição da receita, origem, contexto ou memória afetiva.
 - Hidratos de carbono: 10 g
 - Gorduras: 28 g
 ```
+
+**Importante — sem duplicação:** o `nome` e a `descricao` do frontmatter são apresentados automaticamente no topo da página pelo template do site (título, descrição e metadados) e nos cartões da página inicial. Por isso, o corpo do Markdown **não deve repetir** o título (`# Nome da Receita`) nem a descrição: o corpo começa diretamente em `## Ingredientes`. Opcionalmente, pode incluir-se antes de `## Ingredientes` um breve texto de **contexto adicional** — fonte original com ligação, memória afetiva, dicas ou avisos — desde que não repita o nome nem a `descricao`.
 
 ## Campos do frontmatter
 
