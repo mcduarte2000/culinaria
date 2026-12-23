@@ -1,7 +1,7 @@
 baseURL = "/"
 locale = "pt-PT"
 removePathAccents = true
-title = "As Minhas Receitas"
+title = "As Receitas do Miguel"
 contentDir = "receitas"
 disableKinds = ["RSS"]
 
@@ -13,7 +13,7 @@ disableKinds = ["RSS"]
   cozinha = "cozinhas"
 
 [params]
-  descricao = "Coleção pessoal de receitas de culinária, em português europeu."
+  descricao = "Coleção pessoal de receitas de culinária"
 
 # As fotografias ficam em receitas/imagens/ (fonte única, versionada com as
 # receitas) e são servidas como ficheiros estáticos em /imagens/.

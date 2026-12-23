@@ -8,6 +8,7 @@
     tax       — plural da taxonomia (ex.: "tipos", "cozinhas", "tags")
     site      — .Site
     link      — true para gerar <a>, false só texto
+    classe    — (opcional) classe CSS para o <a> (ex.: "etiqueta")
 */ -}}
 {{- $valor := .valor -}}
 {{- $minusculas := lower $valor -}}
@@ -18,7 +19,7 @@
   {{- range $k, $v := index .site.Taxonomies .tax -}}
     {{- if eq $k $chave -}}{{ $url = $v.Page.RelPermalink }}{{- end -}}
   {{- end -}}
-  {{- if $url -}}<a href="{{ $url }}">{{ $texto }}</a>{{- else -}}{{ $texto }}{{- end -}}
+  {{- if $url -}}<a{{ with .classe }} class="{{ . }}"{{ end }} href="{{ $url }}">{{ $texto }}</a>{{- else -}}{{ $texto }}{{- end -}}
 {{- else -}}
 {{- $texto -}}
 {{- end -}}

@@ -12,8 +12,8 @@
     <h1>{{ .Params.nome }}</h1>
     {{ with .Params.descricao }}<p class="receita-descricao">{{ . }}</p>{{ end }}
     <ul class="receita-meta">
-      {{ with .Params.tipos }}<li><strong>Tipo</strong>{{ range . }}{{ partial "termo.html" (dict "valor" . "tax" "tipos" "site" $.Site "link" true) }}{{ end }}</li>{{ end }}
-      {{ with .Params.cozinhas }}<li><strong>Cozinha</strong>{{ range . }}{{ partial "termo.html" (dict "valor" . "tax" "cozinhas" "site" $.Site "link" true) }}{{ end }}</li>{{ end }}
+      {{ with .Params.tipos }}<li><strong>Tipo</strong>{{ range $i, $t := . }}{{ if $i }}, {{ end }}{{ partial "termo.html" (dict "valor" $t "tax" "tipos" "site" $.Site "link" true) }}{{ end }}</li>{{ end }}
+      {{ with .Params.cozinhas }}<li><strong>Cozinha</strong>{{ range $i, $t := . }}{{ if $i }}, {{ end }}{{ partial "termo.html" (dict "valor" $t "tax" "cozinhas" "site" $.Site "link" true) }}{{ end }}</li>{{ end }}
       {{ with .Params.dificuldade }}<li><strong>Dificuldade</strong>{{ . }}</li>{{ end }}
       {{ with .Params.doses }}<li><strong>Doses</strong>{{ . }}</li>{{ end }}
       {{ with .Params.preparacao }}<li><strong>Preparação</strong>{{ . }}</li>{{ end }}
@@ -29,7 +29,7 @@
   {{ with .Params.tags }}
   <footer class="receita-etiquetas">
     <strong>Etiquetas:</strong>
-    {{ range . }}{{ partial "termo.html" (dict "valor" . "tax" "tags" "site" $.Site "link" true) }}{{ end }}
+    {{ range $i, $t := . }}{{ if $i }} {{ end }}{{ partial "termo.html" (dict "valor" $t "tax" "tags" "site" $.Site "link" true "classe" "etiqueta") }}{{ end }}
   </footer>
   {{ end }}
 </article>
