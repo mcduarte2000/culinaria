@@ -16,13 +16,13 @@ tags:
   - soja
   - tofu
   - tradicional
-  - workshop
+  - formação
 data: 2026-12-23
 ---
 
 # Feijoada Vegana
 
-Adaptação vegetariana da feijoada tradicional, desenvolvida num workshop de cozinha plant-based. Substitui as carnes por soja texturizada, tofu dourado e hambúrguer vegano, mantendo o sabor profundo através da reação de Maillard, do umami do tomate concentrado e, opcionalmente, de fumo líquido. Servida com arroz branco, que completa a proteína do feijão.
+Adaptação vegetariana da feijoada tradicional, desenvolvida numa sessão prática de cozinha de base vegetal. Substitui as carnes por soja texturizada, tofu dourado e hambúrguer vegano, mantendo o sabor profundo através da reação de Maillard, do umami do tomate concentrado e, opcionalmente, de fumo líquido. Servida com arroz branco, que completa a proteína do feijão.
 
 ## Ingredientes
 
@@ -62,13 +62,13 @@ Adaptação vegetariana da feijoada tradicional, desenvolvida num workshop de co
 
 ## Preparação
 
-1. Refogar devagar o azeite, a cebola, o alho e o louro, até a cebola ficar translúcida e dourada. Adicionar a polpa de tomate e cozinhar durante 2 minutos.
+1. Refogar devagar o azeite, a cebola, o alho e o louro, até que a cebola fique translúcida e dourada. Adicionar a polpa de tomate e cozinhar durante 2 minutos.
 2. À parte, dourar o tofu e o hambúrguer vegano num tacho bem quente, sem sal nessa fase (reação de Maillard).
 3. Desengordurar com o vinho branco e deixar reduzir.
 4. Montar a feijoada: juntar o caldo, o feijão escorrido (e lavado, se for de conserva), os legumes, a soja reidratada e os dourados.
-5. Cozer em lume brando durante 30 a 45 minutos, até os legumes estarem macios.
+5. Cozer em lume brando durante 30 a 45 minutos, até que os legumes estejam macios.
 6. Ligar o molho: esmagar uma concha de feijão contra a parede da panela e dissolver. O amido dá corpo ao molho sem necessidade de farinha.
-7. Retificar no fim: sal, e acidez com vinagre tinto ou sumo de laranja.
+7. No fim, retificar os temperos: o sal e a acidez, com vinagre tinto ou sumo de laranja.
 8. Deixar repousar durante 15 a 30 minutos antes de servir.
 
 ## Notas

@@ -15,7 +15,7 @@ tags:
   - lanche
   - rápido
   - tradicional
-  - econômico
+  - económico
 data: 2026-12-23
 ---
 

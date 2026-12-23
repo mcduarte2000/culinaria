@@ -11,7 +11,7 @@ tags:
   - sobremesa
   - bolo
   - chocolate
-  - incomplete
+  - incompleta
 data: 2012-10-27
 ---
 

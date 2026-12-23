@@ -32,11 +32,11 @@ data: 2016-06-19
 - 2 colheres de sopa de azeite
 - 225 g de carne de porco picada
 - 225 g de carne de vaca picada
-- 1/2 chávena de vinho branco
-- 1/2 colher de chá de cravo-da-índia em pó
+- meia chávena de vinho branco
+- meia colher de chá de cravo-da-índia em pó
 - 2 folhas de louro
-- 5 colheres de sopa de concentrado de tomate diluído em 1/4 de chávena de água
-- 1 1/2 chávenas de ervilhas
+- 5 colheres de sopa de concentrado de tomate diluído em um quarto de chávena de água
+- 1 chávena e meia de ervilhas
 - sal q.b.
 - pimenta q.b.
 
@@ -53,7 +53,7 @@ data: 2016-06-19
 - 450 g de anelletti (massa em forma de anéis pequenos)
 - 1 chávena de queijo Pecorino ou Parmigiano Reggiano ralado
 - 2 colheres de sopa de manteiga em pedacinhos
-- pão ralado tostado q.b. (cerca de 1/2 chávena)
+- pão ralado tostado q.b. (cerca de meia chávena)
 
 ## Preparação
 
@@ -67,4 +67,4 @@ data: 2016-06-19
 8. Cozer o anelletti muito al dente, cerca de 7 minutos (não cozer demasiado, pois vai novamente ao forno).
 9. Escorrer e combinar a massa com a mistura de ragù e molho creme. Transferir para a forma e espalhar por cima o molho reservado.
 10. Polvilhar com o queijo e distribuir os pedacinhos de manteiga.
-11. Levar ao forno pré-aquecido a 180 °C (350 °F) até o topo ficar bem dourado, cerca de 35 minutos.
+11. Levar ao forno pré-aquecido a 180 °C até que o topo fique bem dourado, cerca de 35 minutos.

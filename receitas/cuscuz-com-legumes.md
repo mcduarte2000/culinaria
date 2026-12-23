@@ -1,6 +1,6 @@
 ---
-nome: Cuscus com Legumes
-descricao: Cuscus com courgette, cogumelos e tomate, aromatizado com orégãos e vinho branco. Receita importada sem a preparação — por completar.
+nome: Cuscuz com Legumes
+descricao: Cuscuz com courgette, cogumelos e tomate, aromatizado com orégãos e vinho branco. Receita importada sem a preparação — por completar.
 tipo: Prato Principal
 cozinha: Portuguesa
 dificuldade: Média
@@ -9,15 +9,15 @@ confeccao: 20 min
 doses: 4
 tags:
   - vegetariano
-  - cuscus
+  - cuscuz
   - legumes
   - cogumelos
   - courgette
-  - incomplete
+  - incompleta
 data: 2014-07-27
 ---
 
-# Cuscus com Legumes
+# Cuscuz com Legumes
 
 > **Receita incompleta:** a nota original só contém os ingredientes. A preparação falta por adicionar.
 
@@ -25,7 +25,7 @@ data: 2014-07-27
 
 - 1500 g de água
 - 1 colher de chá de sal
-- 250 g de massa de cuscus seca
+- 250 g de massa de cuscuz seca
 - 1 cebola
 - 2 dentes de alho
 - 30 g de azeite
@@ -34,7 +34,7 @@ data: 2014-07-27
 - 300 g de cogumelos laminados
 - 1 caldo de legumes
 - 30 g de vinho branco
-- 1/2 colher de chá de orégãos
+- meia colher de chá de orégãos
 
 ## Preparação
 

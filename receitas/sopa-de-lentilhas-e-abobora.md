@@ -25,7 +25,7 @@ Sopa simples e reconfortante de lentilhas amarelas com abóbora. Inspiração: [
 
 - 1 cebola
 - 3 dentes de alho
-- 1/4 de abóbora
+- um quarto de abóbora
 - 1 colher de chá de cominhos
 - 250 g de lentilhas amarelas
 - 1 l de água

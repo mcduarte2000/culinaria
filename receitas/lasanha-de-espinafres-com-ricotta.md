@@ -1,6 +1,6 @@
 ---
 nome: Lasanha de Espinafres com Ricotta
-descricao: Lasanha vegetariana de espinafres e ricotta, com molho de tomate caseiro e mozzarella gratinada. Receita do blogue «Uma Vida para Dois», com passo-a-passo fotográfico.
+descricao: Lasanha vegetariana de espinafres e ricotta, com molho de tomate caseiro e mozzarella gratinada. Receita do blogue «Uma Vida para Dois», com passo a passo fotográfico.
 tipo: Prato Principal
 cozinha: Italiana
 dificuldade: Média
@@ -20,7 +20,7 @@ data: 2016-06-12
 
 # Lasanha de Espinafres com Ricotta
 
-Lasanha vegetariana com camadas de molho de tomate caseiro, creme de ricotta com espinafres e folhas de lasanha, gratinada com mozzarella no forno. Receita original do blogue *Uma Vida para Dois*, adaptada de [Pinch of Yum](http://pinchofyum.com/skinny-spinach-lasagna). As fotografias do passo-a-passo são da autoria do blogue.
+Lasanha vegetariana com camadas de molho de tomate caseiro, creme de ricotta com espinafres e folhas de lasanha, gratinada com mozzarella no forno. Receita original do blogue *Uma Vida para Dois*, adaptada de [Pinch of Yum](http://pinchofyum.com/skinny-spinach-lasagna). As fotografias do passo a passo são da autoria do blogue.
 
 ![Lasanha de Espinafres com Ricotta — capa e ingredientes](imagens/lasanha-espinafres/01-capa-e-ingredientes.jpg)
 
@@ -37,7 +37,7 @@ Lasanha vegetariana com camadas de molho de tomate caseiro, creme de ricotta com
 - 4 dentes de alho
 - 4 colheres de sopa de salsa picada
 - 1 colher de chá de orégãos secos
-- 1/2 chávena de vinho branco
+- meia chávena de vinho branco
 - queijo mozzarella ralado q.b.
 - azeite q.b.
 - sal q.b.
@@ -48,7 +48,7 @@ Lasanha vegetariana com camadas de molho de tomate caseiro, creme de ricotta com
 
 ### Molho de tomate
 
-1. Fazer o molho de tomate: juntar o tomate aos pedaços e a polpa de tomate com os orégãos secos, a salsa picada e 1 dente de alho esmagado. Juntar 1 colher de chá de sal e 1/4 de colher de chá de pimenta. Triturar tudo até obter um creme.
+1. Fazer o molho de tomate: juntar o tomate aos pedaços e a polpa de tomate com os orégãos secos, a salsa picada e 1 dente de alho esmagado. Juntar 1 colher de chá de sal e um quarto de colher de chá de pimenta. Triturar tudo até obter um creme.
 2. Picar a cebola e passá-la pelo azeite até amolecer.
 3. Juntar o molho de tomate à cebola e adicionar o vinho branco. Deixar ferver em lume brando até ficar com a consistência desejada.
 
@@ -56,7 +56,7 @@ Lasanha vegetariana com camadas de molho de tomate caseiro, creme de ricotta com
 
 4. Saltear 3 dentes de alho esmagados em azeite (cerca de 3 minutos).
 5. Juntar os espinafres ao alho e saltear durante 2 minutos. Reservar.
-6. Juntar a ricotta com 1 ovo, 1/4 de colher de chá de noz-moscada, 1/2 colher de chá de sal e o sumo de 1 limão. Misturar tudo.
+6. Juntar a ricotta com 1 ovo, um quarto de colher de chá de noz-moscada, meia colher de chá de sal e o sumo de 1 limão. Misturar tudo.
 7. Juntar os espinafres reservados à ricotta.
 8. Misturar tudo e triturar a mistura até obter um creme.
 
@@ -80,11 +80,11 @@ Lasanha vegetariana com camadas de molho de tomate caseiro, creme de ricotta com
 
 ## Notas
 
-- Sabiam que o amor do Popeye pelos espinafres nasceu de um erro matemático? Em 1870, o químico alemão Erich von Wolf analisou a quantidade de ferro presente no espinafre e noutros legumes verdes. Ao registar as descobertas, falhou uma casa decimal, fazendo com que o teor de ferro do espinafre se tornasse 10 vezes superior à realidade: de 3,5 mg por 100 g passou a 35 mg. Mesmo com o erro corrigido em 1937, o espinafre continua a ser valorizado — 100 g de espinafres contêm 99 mg de cálcio, constitui uma óptima alternativa ao leite.
+- Sabiam que o amor do Popeye pelos espinafres nasceu de um erro matemático? Em 1870, o químico alemão Erich von Wolf analisou a quantidade de ferro presente no espinafre e noutros legumes verdes. Ao registar as descobertas, falhou uma casa decimal, fazendo com que o teor de ferro do espinafre se tornasse 10 vezes superior à realidade: de 3,5 mg por 100 g passou a 35 mg. Mesmo com o erro corrigido em 1937, o espinafre continua a ser valorizado — 100 g de espinafres contêm 99 mg de cálcio, o que os torna numa alternativa ao leite.
 - A água deitada junto aos bordos antes de ir ao forno evita que a massa seque e ajuda as folhas de lasanha a cozerem no vapor.
 
 ![Fatia de lasanha no prato](imagens/lasanha-espinafres/06-fatia-prato.jpg)
 
-![Close-up de uma fatia](imagens/lasanha-espinafres/07-fatia-closeup.jpg)
+![Pormenor de uma fatia](imagens/lasanha-espinafres/07-fatia-closeup.jpg)
 
 ![Lasanha no pirex, pronta a servir](imagens/lasanha-espinafres/08-lasanha-no-pyrex.jpg)

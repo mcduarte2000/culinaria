@@ -31,7 +31,7 @@ Demolhar as lentilhas iguala o tempo de cozedura ao do arroz — o resultado é 
 - 2 ramos de salsa, talos e folhas picados (cerca de 1 colher de sopa)
 - 1 chávena de arroz arbóreo
 - 2 dentes de alho levemente esmagados
-- 750 ml de caldo de legumes (3 1/4 chávenas)
+- 750 ml de caldo de legumes (3 chávenas e um quarto)
 
 ## Preparação
 

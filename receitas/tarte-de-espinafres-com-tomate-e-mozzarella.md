@@ -1,6 +1,6 @@
 ---
 nome: Tarte de Espinafres com Tomate e Mozzarella
-descricao: Tarte salgada de massa folhada com espinafres salteados, mozzarella fresco, tomate cherry e um aparelho de natas e ovos.
+descricao: Tarte salgada de massa folhada com espinafres salteados, mozzarella fresco, tomate-cereja e um aparelho de natas e ovos.
 tipo: Prato Principal
 cozinha: Portuguesa
 dificuldade: Fácil
@@ -19,7 +19,7 @@ data: 2015-09-03
 
 # Tarte de Espinafres com Tomate e Mozzarella
 
-Tarte salgada de massa folhada, com espinafres, mozzarella e tomate cherry. Serve como prato principal ligeiro ou entrada.
+Tarte salgada de massa folhada, com espinafres, mozzarella e tomate-cereja. Serve como prato principal ligeiro ou entrada.
 
 ## Ingredientes
 
@@ -30,7 +30,7 @@ Tarte salgada de massa folhada, com espinafres, mozzarella e tomate cherry. Serv
 - 200 ml de natas
 - 4 ovos
 - queijo mozzarella ralado para polvilhar
-- tomate cherry q.b.
+- tomate-cereja q.b.
 - azeite q.b.
 - sal q.b.
 - pimenta q.b.
@@ -44,6 +44,6 @@ Tarte salgada de massa folhada, com espinafres, mozzarella e tomate cherry. Serv
 3. Adicionar os espinafres e saltear até perderem toda a água.
 4. Temperar com sal e pimenta, escorrer bem para que fiquem sequinhos e espalhar pela tarte.
 5. Cortar o queijo mozzarella em fatias e distribuir por cima dos espinafres.
-6. Cortar o tomate cherry ao meio e distribuir pela tarte.
+6. Cortar o tomate-cereja ao meio e distribuir pela tarte.
 7. Numa tigela, bater as natas com os ovos, temperar com sal, um pouco de pimenta e noz-moscada, e regar a tarte com esta mistura.
 8. Polvilhar com queijo mozzarella ralado e orégãos e levar ao forno pré-aquecido a 200 °C durante 35 minutos.

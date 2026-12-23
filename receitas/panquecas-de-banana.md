@@ -26,7 +26,7 @@ Panquecas de apenas três ingredientes principais — banana, ovos e canela —,
 
 - 1 banana madura
 - 2 ovos
-- 1/2 colher de chá de canela
+- meia colher de chá de canela
 - um pouco de azeite ou manteiga (para untar)
 
 ## Preparação

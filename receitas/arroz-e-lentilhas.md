@@ -39,4 +39,4 @@ Combinação simples de arroz integral com lentilhas vermelhas e legumes, cozida
 
 ## Notas
 
-- Para o arroz integral solto na panela de pressão, usar 1 chávena de arroz para 1 1/4 de chávena de água, durante 20 minutos (ver receita de arroz integral na panela de pressão).
+- Para o arroz integral solto na panela de pressão, usar 1 chávena de arroz para 1 chávena e um quarto de água, durante 20 minutos (ver receita de arroz integral na panela de pressão).

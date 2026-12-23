@@ -26,7 +26,7 @@ Puré de ervilhas com batata, aromatizado com hortelã. Uma alternativa colorida
 - 2 batatas pequenas
 - 2 colheres de sopa de hortelã picada
 - 1 dente de alho ralado
-- 1/4 de cebola ralada
+- um quarto de cebola ralada
 - 2 colheres de sopa de manteiga
 - sal q.b.
 - pimenta branca q.b.

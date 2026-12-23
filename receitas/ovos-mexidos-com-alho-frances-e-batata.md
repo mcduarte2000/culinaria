@@ -43,5 +43,5 @@ Prato simples de ovos mexidos com legumes. Apesar de incluir ovos, pode ser cons
 6. Temperar de sal e, se gostar, de pimenta fresca.
 7. Juntar as batatas, previamente cozidas em água e sal (não muito sal; não devem estar muito cozidas). Em alternativa, podem fritar-se as batatas em vez de as cozer.
 8. Deixar cozinhar mais uns minutos e, por fim, acrescentar os ovos batidos e os coentros cortados aos bocados.
-9. Mexer até o ovo ficar cozinhado e retificar os temperos.
+9. Mexer até que o ovo fique cozinhado e retificar os temperos.
 10. Servir num prato enfeitado com um raminho de salsa e azeitonas.

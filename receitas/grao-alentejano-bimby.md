@@ -20,7 +20,7 @@ data: 2016-07-24
 
 # Grão Alentejano (Bimby)
 
-Alternativa para cozinhar massa de cotovelos com grão e pimentos, ao estilo alentejano. Receita do blogue [Bimby Vegetariana](http://bimbyvegetariana.com), de 30/10/2014, com azeite reduzido face às receitas típicas da Bimby. Não aconselhada a quem digira mal o pimento; nesse caso, substituir o pimento verde por vermelho.
+Alternativa para cozinhar massa de cotovelos com grão e pimentos, ao estilo alentejano. Receita do blogue [Bimby Vegetariana](http://bimbyvegetariana.com), de 30/10/2014, com azeite reduzido face às receitas típicas da Bimby. Não aconselhada a quem digerir mal o pimento; nesse caso, substituir o pimento verde por vermelho.
 
 ## Ingredientes
 

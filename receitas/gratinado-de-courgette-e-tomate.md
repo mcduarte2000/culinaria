@@ -38,12 +38,12 @@ data: 2016-07-03
 
 ## Preparação
 
-1. Pré-aquecer o forno a 190 °C (375 °F) e colocar a grelha no terço superior do forno.
+1. Pré-aquecer o forno a 190 °C e colocar a grelha no terço superior do forno.
 2. Aquecer o azeite numa frigideira grande em lume médio e espalhar as fatias de courgette numa camada única (cozinhar em fornadas, se não couberem todas). Polvilhar pedacinhos de alho sobre a courgette e cozinhar até dourar dos dois lados, cerca de 8 minutos de cada lado. Retirar do lume.
 3. Dispor as fatias de courgette num pirex de cerca de 23 x 30 cm, alternando com fatias de mozzarella e de tomate, sobrepondo-as em fiadas arrumadas. Polvilhar com o parmesão e o manjericão e temperar com sal e pimenta.
 4. Levar ao forno pré-aquecido até o queijo derreter e dourar e o prato ficar a borbulhar, cerca de 30 minutos.
 
-## Informação Nutricional (por dose, receita original para 2)
+## Informação nutricional (por dose; receita original para 2)
 
 - Calorias: 412 kcal
 - Gorduras: 26,4 g

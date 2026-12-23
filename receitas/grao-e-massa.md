@@ -38,5 +38,5 @@ Cozido simples de grão-de-bico com massa e legumes, ao estilo das sopas de mass
 
 1. Cozer o grão na panela de pressão, nível 2, durante 45 minutos (se não for posto de molho previamente), com água três vezes o volume do grão e um pouco de sal.
 2. Depois de o grão estar cozido, adicionar a massa, o alho e a cebola finamente picados, a cenoura ralada, o tomate pelado e o fio de azeite.
-3. Deixar cozer durante mais 15 minutos, ou até o molho engrossar.
+3. Deixar cozer durante mais 15 minutos, ou até que o molho engrosse.
 4. Nos últimos minutos, adicionar os coentros.

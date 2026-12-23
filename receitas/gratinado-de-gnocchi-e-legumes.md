@@ -22,7 +22,7 @@ Prato de forno rápido com gnocchi, legumes e queijo gratinado. Pode substituir-
 
 ## Ingredientes
 
-- 1 embalagem de gnocchi para 2/3 pessoas
+- 1 embalagem de gnocchi para 2 a 3 pessoas
 - 1 queijo mozzarella (ou emental)
 - 1 frasco de tomate pelado
 - alho q.b.

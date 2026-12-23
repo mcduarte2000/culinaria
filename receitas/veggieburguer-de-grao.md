@@ -26,8 +26,8 @@ Hambúrgueres vegetarianos de grão-de-bico aromatizados com cominhos e coentros
 - 500 g de grão-de-bico
 - 1 dente de alho
 - 1 cebola pequena
-- 1 1/2 colheres de chá de cominhos
-- 1 1/2 colheres de chá de coentros
+- 1 colher de chá e meia de cominhos
+- 1 colher de chá e meia de coentros
 - farinha de aveia q.b.
 - 1 colher de chá de orégãos
 - sal q.b.

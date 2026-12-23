@@ -56,7 +56,7 @@ O arroz de pato é um prato emblemático da cozinha portuguesa, com origem na re
 ### Cozer o pato
 
 1. Colocar o pato numa panela grande, cubrir com água e adicionar a cebola cortada ao meio, os dentes de alho esmagados, a folha de louro, o ramo de salsa, sal e pimenta.
-2. Levar a ferver e depois reduzir para lume brando. Cozer durante cerca de 1 hora, ou até a carne estar tenra.
+2. Levar a ferver e depois reduzir para lume brando. Cozer durante cerca de 1 hora, ou até que a carne esteja tenra.
 3. Retirar o pato da panela e deixar arrefecer um pouco. Reservar o caldo (coar se necessário).
 4. Desfiar a carne do pato, rejeitando peles e ossos. Reservar.
 
@@ -67,14 +67,14 @@ O arroz de pato é um prato emblemático da cozinha portuguesa, com origem na re
 7. Juntar o concentrado de tomate e mexer bem.
 8. Adicionar o arroz e envelopar bem no refogado.
 9. Regar com o caldo da cozedura do pato (cerca de 3 partes de caldo para 1 parte de arroz), temperar com sal e pimenta.
-10. Cozer em lume médio durante cerca de 12-15 minutos, mexendo ocasionalmente, até o arroz estar quase cozido mas ainda com algum caldo.
+10. Cozer em lume médio durante cerca de 12 a 15 minutos, mexendo ocasionalmente, até que o arroz esteja quase cozido mas ainda com algum caldo.
 
 ### Levar ao forno
 
 11. Pré-aquecer o forno a 200 °C.
 12. Num tabuleiro de ir ao forno, espalhar metade do arroz. Cobrir com a carne de pato desfiada e, se usar, as tiras de bacon.
 13. Cobrir com o restante arroz.
-14. Levar ao forno durante cerca de 20-25 minutos, até a superfície estar dourada e crocante.
+14. Levar ao forno durante cerca de 20 a 25 minutos, até que a superfície esteja dourada e crocante.
 15. Retirar do forno, polvilhar com salsa picada e deixar repousar 10 minutos antes de servir.
 
 ## Notas
@@ -85,7 +85,9 @@ O arroz de pato é um prato emblemático da cozinha portuguesa, com origem na re
 - Acompanhamento clássico: salada de alface e tomate, ou legumes salteados.
 - Para uma versão mais rica, adicionar rodelas de chouriço por cima antes de ir ao forno.
 
-## Informação Nutricional (opcional)
+## Informação nutricional (opcional)
+
+*Valores aproximados, não verificados.*
 
 - Calorias por dose: 650 kcal
 - Proteínas: 40 g

@@ -26,10 +26,10 @@ Salsa muito fresca que pode ser usada com nachos (para entrada) ou com tortilhas
 
 ## Ingredientes
 
-- 260 g de tomate (a melhor opção é cherry, mas pode ser de cacho)
+- 260 g de tomate (a melhor opção é cereja, mas pode ser de cacho)
 - 1 cebola roxa pequena (opcional)
 - 1 frasco de feijão encarnado, 540 g (peso líquido)
-- 1/2 pimento vermelho
+- meio pimento vermelho
 - 1 colher de sopa de mel
 - 1 molho de coentros
 - sal q.b.
@@ -39,7 +39,7 @@ Salsa muito fresca que pode ser usada com nachos (para entrada) ou com tortilhas
 
 1. Picar os coentros na Bimby, programando 8 segundos na velocidade 5 (ou picar à mão).
 2. Cortar a cebola em rodelas fininhas. É ingrediente opcional: quem não gostar de cebola crua pode omiti-la, que o resultado fica bom na mesma.
-3. Misturar o tomate (se for cherry, cortado ao meio; se for de cacho, em pedaços), a cebola, o feijão, o pimento cortado em pedaços pequenos, o mel e os coentros.
+3. Misturar o tomate (se for cereja, cortado ao meio; se for de cacho, em pedaços), a cebola, o feijão, o pimento cortado em pedaços pequenos, o mel e os coentros.
 4. Levar ao frigorífico durante 20 minutos antes de servir.
 
 ## Notas
