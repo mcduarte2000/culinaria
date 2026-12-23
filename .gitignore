@@ -7,3 +7,6 @@ node_modules/
 .Trashes
 ehthumbs.db
 Thumbs.db
+
+# Exportação original do Note Station (já importada)
+*.nsx
