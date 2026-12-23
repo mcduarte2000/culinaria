@@ -1,7 +1,7 @@
 ---
 nome: Lasanha de Espinafres com Ricotta
 descricao: Lasanha vegetariana de espinafres e ricotta, com molho de tomate caseiro e mozzarella gratinada. Receita do blogue «Uma Vida para Dois», com passo a passo fotográfico.
-tipo: Prato Principal
+tipo: Massa
 cozinha: Italiana
 dificuldade: Média
 preparacao: 30 min

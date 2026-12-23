@@ -1,7 +1,7 @@
 ---
 nome: Arroz Integral na Panela de Pressão
 descricao: Cozedura de arroz integral na panela de pressão, com a proporção de 3 partes de água para 1 de arroz.
-tipo: Base/Massa
+tipo: Base
 cozinha: Portuguesa
 dificuldade: Muito fácil
 preparacao: 5 min

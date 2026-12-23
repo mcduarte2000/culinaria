@@ -1,7 +1,7 @@
 ---
 nome: Ervilhas com Ovos Escalfados
 descricao: Ervilhas guisadas com chouriço, batata e cenoura, com ovos escalfados adicionados no fim da cozedura.
-tipo: Prato Principal
+tipo: Prato de Carne
 cozinha: Portuguesa
 dificuldade: Fácil
 preparacao: 15 min

@@ -1,7 +1,7 @@
 ---
 nome: Grão Alentejano (Bimby)
 descricao: Cozido alentejano de grão-de-bico com massa de cotovelos e pimentos, preparado na Bimby. Receita do blogue Bimby Vegetariana.
-tipo: Prato Principal
+tipo: Massa
 cozinha: Portuguesa
 dificuldade: Fácil
 preparacao: 10 min

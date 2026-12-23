@@ -1,7 +1,7 @@
 ---
 nome: Feijoada Vegana
 descricao: Versão vegetariana da feijoada tradicional, com feijão preto, soja texturizada, tofu e legumes. O sabor intenso vem da reação de Maillard nos dourados e do umami do tomate concentrado.
-tipo: Prato Principal
+tipo: Prato Vegetariano
 cozinha: Portuguesa
 dificuldade: Média
 preparacao: 20 min

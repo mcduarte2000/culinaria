@@ -1,7 +1,7 @@
 ---
 nome: Ovos Mexidos com Alho-Francês e Batata
 descricao: Ovos mexidos com alho-francês, batata cozida e coentros, servidos com azeitonas e salsa.
-tipo: Prato Principal
+tipo: Prato Vegetariano
 cozinha: Portuguesa
 dificuldade: Fácil
 preparacao: 15 min

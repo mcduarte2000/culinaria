@@ -1,7 +1,7 @@
 ---
 nome: Cuscuz com Legumes
 descricao: Cuscuz com courgette, cogumelos e tomate, aromatizado com orégãos e vinho branco. Receita importada sem a preparação — por completar.
-tipo: Prato Principal
+tipo: Prato Vegetariano
 cozinha: Portuguesa
 dificuldade: Média
 preparacao: 15 min

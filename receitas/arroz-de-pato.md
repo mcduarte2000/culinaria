@@ -1,7 +1,7 @@
 ---
 nome: Arroz de Pato
 descricao: Prato tradicional português de arroz cremoso cozido com pato desfiado, típico da zona do Porto e do Douro.
-tipo: Prato Principal
+tipo: Prato de Carne
 cozinha: Portuguesa
 dificuldade: Média
 preparacao: 30 min

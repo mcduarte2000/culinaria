@@ -1,7 +1,7 @@
 ---
 nome: Veggieburguer de Grão
 descricao: Hambúrgueres vegetarianos de grão-de-bico com cenoura, cominhos e coentros, fritos em azeite.
-tipo: Prato Principal
+tipo: Prato Vegetariano
 cozinha: Portuguesa
 dificuldade: Média
 preparacao: 20 min

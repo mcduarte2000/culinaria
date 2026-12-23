@@ -1,7 +1,7 @@
 ---
 nome: Grão e Massa
 descricao: Cozido de grão-de-bico com massa, tomate pelado, cenoura e coentros, preparado na panela de pressão.
-tipo: Prato Principal
+tipo: Massa
 cozinha: Portuguesa
 dificuldade: Fácil
 preparacao: 10 min

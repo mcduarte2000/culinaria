@@ -1,7 +1,7 @@
 ---
 nome: Arroz e Lentilhas
 descricao: Prato de arroz integral e lentilhas vermelhas cozidos com cenoura e batata-doce, simples e reconfortante.
-tipo: Prato Principal
+tipo: Prato Vegetariano
 cozinha: Portuguesa
 dificuldade: Fácil
 preparacao: 10 min
