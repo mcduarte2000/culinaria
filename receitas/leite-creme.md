@@ -1,8 +1,8 @@
 ---
 nome: Leite Creme
 descricao: Leite creme tradicional português, aromatizado com limão e canela, com superfície de açúcar queimado.
-tipo: Sobremesa
-cozinha: Portuguesa
+tipos: [Sobremesa]
+cozinhas: [Portuguesa]
 dificuldade: Média
 preparacao: 15 min
 confeccao: 20 min

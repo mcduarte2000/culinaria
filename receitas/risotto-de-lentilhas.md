@@ -1,8 +1,8 @@
 ---
 nome: Risotto de Lentilhas na Panela de Pressão
 descricao: Risotto de arroz arbóreo com lentilhas demolhadas, cozido na panela de pressão em 7 minutos. Receita de Hip Pressure Cooking.
-tipo: Prato Vegetariano
-cozinha: Italiana
+tipos: [Prato Vegetariano]
+cozinhas: [Italiana]
 dificuldade: Média
 preparacao: 10 min
 confeccao: 15 min

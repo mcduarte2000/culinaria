@@ -1,0 +1,23 @@
+{{ define "main" }}
+<section class="listagem">
+{{ if eq .Kind "term" }}
+  {{/* Página de um termo (ex.: /tipos/massa/): lista as receitas do termo. */}}
+  <h1>{{ .Title }}</h1>
+  <p class="contador">{{ len .Pages }} {{ if eq (len .Pages) 1 }}receita{{ else }}receitas{{ end }}</p>
+  <div class="grelha">
+    {{ range sort .Pages "Params.nome" "asc" }}
+      {{ partial "card.html" . }}
+    {{ end }}
+  </div>
+{{ else }}
+  {{/* Lista de termos de uma taxonomia (ex.: /tipos/). */}}
+  <h1>{{ .Title }}</h1>
+  <ul class="termos">
+    {{ range $nome, $value := .Data.Terms }}
+    <li><a href="{{ $value.Page.RelPermalink }}">{{ $nome }}</a> <span class="contagem">{{ $value.Count }}</span></li>
+    {{ end }}
+  </ul>
+{{ end }}
+  <p><a href="{{ "/" | relURL }}">← Todas as receitas</a></p>
+</section>
+{{ end }}

@@ -1,0 +1,28 @@
+{{ define "main" }}
+<article class="receita">
+  <header class="receita-cabeca">
+    <h1>{{ .Params.nome }}</h1>
+    {{ with .Params.descricao }}<p class="receita-descricao">{{ . }}</p>{{ end }}
+    <ul class="receita-meta">
+      {{ with .Params.tipos }}<li><strong>Tipo</strong>{{ range $.GetTerms "tipos" }}<a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>{{ end }}</li>{{ end }}
+      {{ with .Params.cozinhas }}<li><strong>Cozinha</strong>{{ range $.GetTerms "cozinhas" }}<a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>{{ end }}</li>{{ end }}
+      {{ with .Params.dificuldade }}<li><strong>Dificuldade</strong>{{ . }}</li>{{ end }}
+      {{ with .Params.doses }}<li><strong>Doses</strong>{{ . }}</li>{{ end }}
+      {{ with .Params.preparacao }}<li><strong>Preparação</strong>{{ . }}</li>{{ end }}
+      {{ with .Params.confeccao }}<li><strong>Confecção</strong>{{ . }}</li>{{ end }}
+      {{ with .Params.repouso }}<li><strong>Repouso</strong>{{ . }}</li>{{ end }}
+    </ul>
+  </header>
+
+  <div class="receita-corpo">
+    {{ .Content }}
+  </div>
+
+  {{ with .Params.tags }}
+  <footer class="receita-etiquetas">
+    <strong>Etiquetas:</strong>
+    {{ range $.GetTerms "tags" }}<a class="etiqueta" href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>{{ end }}
+  </footer>
+  {{ end }}
+</article>
+{{ end }}

@@ -1,8 +1,8 @@
 ---
 nome: Puré de Ervilhas
 descricao: Puré suave de ervilhas e batata com hortelã, manteiga e um fio de azeite no fim.
-tipo: Acompanhamento
-cozinha: Portuguesa
+tipos: [Acompanhamento]
+cozinhas: [Portuguesa]
 dificuldade: Fácil
 preparacao: 10 min
 confeccao: 20 min

@@ -41,6 +41,37 @@ git commit -m "Adicionar/atualizar receitas"
 git push
 ```
 
+## Site (Hugo)
+
+O visualizador é um site estático gerado com [Hugo](https://gohugo.io), sem dependências npm.
+
+### Comandos
+
+```bash
+hugo              # gerar o site em public/
+hugo server       # pré-visualizar em http://localhost:1313
+```
+
+### Estrutura
+
+- `config.toml` — configuração do site e taxonomias (`tipos`, `tags`, `cozinhas`)
+- `receitas/` — conteúdo: cada receita é uma página do site
+- `receitas/imagens/` — fotografias, servidas em `/imagens/`
+- `layouts/` — templates (home com pesquisa e filtros, página de receita, taxonomias)
+- `static/` — CSS e JavaScript (pesquisa e filtros no browser)
+- `public/` — site gerado (não versionado)
+
+### Notas técnicas
+
+- O frontmatter usa `tipos:` e `cozinhas:` **em lista e no plural**, porque o Hugo lê as taxonomias pelo nome plural do campo.
+- URLs sem acentos (`removePathAccents = true`), ex.: `/tipos/pequeno-almoco/`.
+- A pesquisa incide sobre o texto integral de cada receita (nome, ingredientes, preparação), ignorando acentos e maiúsculas.
+- Para uma receita pertencer a várias categorias, basta adicionar mais valores à lista, ex.: `tipos: [Massa, Prato Vegetariano]`.
+
 ## Publicação
 
-Este repositório pode ser ligado ao Cloudflare Pages para publicar as receitas como um site estático.
+O site é publicado no Cloudflare Pages com:
+- **Build command**: `hugo`
+- **Publish directory**: `public`
+
+Detalhes do deploy na secção seguinte do projeto (Wrangler ou ligação direta).

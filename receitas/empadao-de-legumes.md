@@ -1,8 +1,8 @@
 ---
 nome: Empadão de Legumes
 descricao: Empadão vegetariano com recheio de legumes e tomate, coberto com puré de batata, queijo ralado e ovo, gratinado no forno.
-tipo: Prato Vegetariano
-cozinha: Portuguesa
+tipos: [Prato Vegetariano]
+cozinhas: [Portuguesa]
 dificuldade: Média
 preparacao: 30 min
 confeccao: 55 min

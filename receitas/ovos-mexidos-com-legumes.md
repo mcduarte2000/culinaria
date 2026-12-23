@@ -1,8 +1,8 @@
 ---
 nome: Ovos Mexidos com Legumes
 descricao: Ovos mexidos com tomate e pimento salteados, finalizados com manteiga e salsa picada.
-tipo: Prato Vegetariano
-cozinha: Portuguesa
+tipos: [Prato Vegetariano]
+cozinhas: [Portuguesa]
 dificuldade: Muito fácil
 preparacao: 10 min
 confeccao: 10 min

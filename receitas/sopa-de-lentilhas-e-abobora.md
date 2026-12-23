@@ -1,8 +1,8 @@
 ---
 nome: Sopa de Lentilhas e Abóbora
 descricao: Sopa cremosa de lentilhas amarelas e abóbora, aromatizada com cominhos e finalizada com salsa fresca.
-tipo: Sopa
-cozinha: Portuguesa
+tipos: [Sopa]
+cozinhas: [Portuguesa]
 dificuldade: Fácil
 preparacao: 10 min
 confeccao: 30 min

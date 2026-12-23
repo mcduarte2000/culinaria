@@ -1,0 +1,10 @@
+{{ define "main" }}
+<section class="listagem">
+  <h1>{{ .Title }}</h1>
+  <div class="grelha">
+    {{ range sort .Pages "Params.nome" "asc" }}
+      {{ partial "card.html" . }}
+    {{ end }}
+  </div>
+</section>
+{{ end }}

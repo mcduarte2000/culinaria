@@ -1,8 +1,8 @@
 ---
 nome: Panquecas de Banana
 descricao: Panquecas rápidas de banana e ovo, sem farinha, aromatizadas com canela. Ideais para pequeno-almoço ou lanche.
-tipo: Pequeno-almoço
-cozinha: Portuguesa
+tipos: [Pequeno-almoço]
+cozinhas: [Portuguesa]
 dificuldade: Muito fácil
 preparacao: 5 min
 confeccao: 10 min

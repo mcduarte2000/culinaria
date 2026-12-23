@@ -1,8 +1,8 @@
 ---
 nome: Fatias Douradas no Forno
 descricao: Fatias de pão de forma embebidas em leite aromatizado e ovo, assadas no forno até ficarem douradas e crocantes. Alternativa mais leve às fatias douradas fritas tradicionais.
-tipo: Sobremesa
-cozinha: Portuguesa
+tipos: [Sobremesa]
+cozinhas: [Portuguesa]
 dificuldade: Muito fácil
 preparacao: 10 min
 confeccao: 20 min

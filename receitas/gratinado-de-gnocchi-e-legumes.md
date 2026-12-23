@@ -1,8 +1,8 @@
 ---
 nome: Gratinado de Gnocchi e Legumes
 descricao: Gnocchi gratinado no forno com molho de tomate, legumes variados e queijo derretido.
-tipo: Massa
-cozinha: Italiana
+tipos: [Massa]
+cozinhas: [Italiana]
 dificuldade: Fácil
 preparacao: 15 min
 confeccao: 35 min

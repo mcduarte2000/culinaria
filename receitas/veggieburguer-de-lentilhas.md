@@ -1,8 +1,8 @@
 ---
 nome: Veggieburguer de Lentilhas
 descricao: Hambúrgueres vegetarianos de lentilhas, aveia e pão ralado, fritos ou assados no forno.
-tipo: Prato Vegetariano
-cozinha: Portuguesa
+tipos: [Prato Vegetariano]
+cozinhas: [Portuguesa]
 dificuldade: Média
 preparacao: 20 min
 confeccao: 45 min

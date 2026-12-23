@@ -1,0 +1,192 @@
+:root {
+  --fundo: #faf7f2;
+  --texto: #2b2620;
+  --suave: #6f6455;
+  --destaque: #9a5b23;
+  --cartao: #ffffff;
+  --borda: #e6ddd0;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Georgia, 'Times New Roman', serif;
+  background: var(--fundo);
+  color: var(--texto);
+  line-height: 1.6;
+}
+
+.conteudo {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 1.5rem 1rem 3rem;
+}
+
+/* Cabeçalho e rodapé */
+.topo {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: .5rem 1rem;
+  padding: 1rem;
+  background: var(--cartao);
+  border-bottom: 1px solid var(--borda);
+}
+.topo .marca {
+  font-size: 1.25rem;
+  font-weight: bold;
+  color: var(--destaque);
+  text-decoration: none;
+}
+.navegacao a {
+  margin-left: 1rem;
+  color: var(--suave);
+  text-decoration: none;
+}
+.navegacao a:hover { color: var(--destaque); }
+
+.rodape {
+  padding: 1.5rem 1rem;
+  text-align: center;
+  color: var(--suave);
+  font-size: .9rem;
+  border-top: 1px solid var(--borda);
+}
+.rodape a { color: var(--suave); }
+
+/* Home */
+.hero { padding: 1.5rem 0 1rem; }
+.hero h1 { margin: 0 0 .25rem; font-size: 2rem; }
+.hero p { margin: 0; color: var(--suave); }
+
+.filtros { margin: 1rem 0 1.5rem; }
+.filtros input[type="search"] {
+  width: 100%;
+  padding: .7rem .9rem;
+  font-size: 1rem;
+  font-family: inherit;
+  border: 1px solid var(--borda);
+  border-radius: 6px;
+  background: var(--cartao);
+}
+.selects {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+  margin-top: .6rem;
+}
+.selects select {
+  padding: .45rem .6rem;
+  font-family: inherit;
+  font-size: .95rem;
+  border: 1px solid var(--borda);
+  border-radius: 6px;
+  background: var(--cartao);
+  color: var(--texto);
+}
+.contador { color: var(--suave); font-size: .9rem; margin: .6rem 0 0; }
+
+/* Grelha de receitas */
+.grelha {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1rem;
+}
+.card {
+  background: var(--cartao);
+  border: 1px solid var(--borda);
+  border-radius: 8px;
+  padding: 1rem 1.1rem;
+  display: flex;
+  flex-direction: column;
+}
+.card-titulo { text-decoration: none; color: var(--texto); }
+.card-titulo h2 { margin: 0 0 .35rem; font-size: 1.2rem; }
+.card-titulo:hover h2 { color: var(--destaque); }
+.card-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .35rem .7rem;
+  margin: 0 0 .5rem;
+  font-size: .85rem;
+  color: var(--suave);
+  font-family: system-ui, sans-serif;
+}
+.card-descricao { margin: 0; font-size: .95rem; }
+
+.etiqueta {
+  display: inline-block;
+  padding: .1rem .5rem;
+  border: 1px solid var(--borda);
+  border-radius: 999px;
+  font-size: .8rem;
+  color: var(--destaque);
+  text-decoration: none;
+  background: var(--fundo);
+}
+
+/* Página de receita */
+.receita { max-width: 760px; margin: 0 auto; }
+.receita-cabeca h1 { margin-bottom: .25rem; }
+.receita-descricao { color: var(--suave); font-size: 1.05rem; }
+.receita-meta {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: .4rem 1.4rem;
+  padding: .8rem 1rem;
+  margin: 1rem 0 1.5rem;
+  background: var(--cartao);
+  border: 1px solid var(--borda);
+  border-radius: 8px;
+  font-size: .9rem;
+  font-family: system-ui, sans-serif;
+}
+.receita-meta strong { display: block; color: var(--suave); font-size: .75rem; text-transform: uppercase; letter-spacing: .03em; }
+.receita-meta a { color: var(--destaque); }
+
+.receita-corpo h2 {
+  margin-top: 1.8rem;
+  padding-bottom: .2rem;
+  border-bottom: 2px solid var(--borda);
+  font-size: 1.35rem;
+}
+.receita-corpo h3 { margin-top: 1.4rem; font-size: 1.1rem; }
+.receita-corpo img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  border: 1px solid var(--borda);
+  margin: .8rem 0;
+}
+.receita-corpo li { margin-bottom: .3rem; }
+.receita-corpo blockquote {
+  margin: 1rem 0;
+  padding: .6rem 1rem;
+  border-left: 4px solid var(--destaque);
+  background: var(--cartao);
+  color: var(--suave);
+}
+
+.receita-etiquetas {
+  margin-top: 2rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--borda);
+  font-size: .9rem;
+}
+.receita-etiquetas .etiqueta { margin: .2rem .2rem .2rem 0; }
+
+/* Listagens de taxonomias */
+.listagem h1 { font-size: 1.6rem; }
+.termos { list-style: none; padding: 0; columns: 2; }
+.termos li { margin-bottom: .4rem; }
+.termos a { color: var(--texto); text-decoration: none; }
+.termos a:hover { color: var(--destaque); }
+.contagem { color: var(--suave); font-size: .85rem; }
+
+@media (max-width: 600px) {
+  .termos { columns: 1; }
+  .navegacao a { margin-left: .6rem; font-size: .9rem; }
+}

@@ -1,8 +1,8 @@
 ---
 nome: Arroz Doce
 descricao: Arroz doce tradicional português, cremoso, com leite, canela, limão, gemas e manteiga, polvilhado com canela em pó.
-tipo: Sobremesa
-cozinha: Portuguesa
+tipos: [Sobremesa]
+cozinhas: [Portuguesa]
 dificuldade: Média
 preparacao: 10 min
 confeccao: 40 min

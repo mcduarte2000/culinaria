@@ -10,3 +10,8 @@ Thumbs.db
 
 # Exportação original do Note Station (já importada)
 *.nsx
+
+# Build do site Hugo
+public/
+resources/
+.hugo_build.lock

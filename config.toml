@@ -1,0 +1,30 @@
+baseURL = "/"
+locale = "pt-PT"
+removePathAccents = true
+title = "As Minhas Receitas"
+contentDir = "receitas"
+disableKinds = ["RSS"]
+
+# Taxonomias: a chave corresponde ao campo do frontmatter das receitas,
+# o valor ao plural usado nos URLs (ex.: /tipos/massa/).
+[taxonomies]
+  tipo = "tipos"
+  tags = "tags"
+  cozinha = "cozinhas"
+
+[params]
+  descricao = "Coleção pessoal de receitas de culinária, em português europeu."
+
+# As fotografias ficam em receitas/imagens/ (fonte única, versionada com as
+# receitas) e são servidas como ficheiros estáticos em /imagens/.
+[[module.mounts]]
+  source = "receitas/imagens"
+  target = "static/imagens"
+
+[[module.mounts]]
+  source = "static"
+  target = "static"
+
+[[module.mounts]]
+  source = "layouts"
+  target = "layouts"

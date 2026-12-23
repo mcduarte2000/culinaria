@@ -1,0 +1,14 @@
+<article class="card"
+  data-tipo="{{ delimit .Params.tipos "," }}"
+  data-cozinha="{{ delimit .Params.cozinhas "," }}"
+  data-tags="{{ delimit .Params.tags "," }}">
+  <a class="card-titulo" href="{{ .RelPermalink }}"><h2>{{ .Params.nome }}</h2></a>
+  <p class="card-meta">
+    {{ with .Params.tipos }}<span class="etiqueta">{{ delimit . ", " }}</span>{{ end }}
+    {{ with .Params.dificuldade }}<span>{{ . }}</span>{{ end }}
+    {{ with .Params.doses }}<span>{{ . }} doses</span>{{ end }}
+    {{ with .Params.confeccao }}<span>{{ . }}</span>{{ end }}
+  </p>
+  <p class="card-descricao">{{ .Params.descricao }}</p>
+  <div class="para-pesquisa" hidden>{{ .Content | plainify }}</div>
+</article>

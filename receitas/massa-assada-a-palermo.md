@@ -1,8 +1,8 @@
 ---
 nome: Massa Assada à Palermo
 descricao: Massa anelletti assada no forno com ragù de porco e vaca, molho creme e queijo gratinado. Receita de Ciao Italia (Taste of Sicily).
-tipo: Massa
-cozinha: Italiana
+tipos: [Massa]
+cozinhas: [Italiana]
 dificuldade: Difícil
 preparacao: 30 min
 confeccao: 1 h 15 min

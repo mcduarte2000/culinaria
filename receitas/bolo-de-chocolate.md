@@ -1,8 +1,8 @@
 ---
 nome: Bolo de Chocolate
 descricao: Bolo de chocolate fofinho com cobertura de chocolate. Receita importada sem a preparação — por completar.
-tipo: Sobremesa
-cozinha: Portuguesa
+tipos: [Sobremesa]
+cozinhas: [Portuguesa]
 dificuldade: Média
 preparacao: 20 min
 confeccao: 40 min

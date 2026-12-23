@@ -1,8 +1,8 @@
 ---
 nome: Massa com Molho de Ricotta
 descricao: Massa envolta em molho cremoso de ricotta com raspa de limão e parmesão. Receita de Ciao Italia (Mary Ann Esposito).
-tipo: Massa
-cozinha: Italiana
+tipos: [Massa]
+cozinhas: [Italiana]
 dificuldade: Muito fácil
 preparacao: 10 min
 confeccao: 15 min

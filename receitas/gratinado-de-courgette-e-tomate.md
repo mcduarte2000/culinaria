@@ -1,8 +1,8 @@
 ---
 nome: Gratinado de Courgette e Tomate (Zucchini e Pomodori Gratinati)
 descricao: Gratinado italiano rústico de courgette dourada, tomate e mozzarella, com parmesão e manjericão. Receita de Swiss Phil (Allrecipes).
-tipo: Prato Vegetariano
-cozinha: Italiana
+tipos: [Prato Vegetariano]
+cozinhas: [Italiana]
 dificuldade: Fácil
 preparacao: 15 min
 confeccao: 45 min

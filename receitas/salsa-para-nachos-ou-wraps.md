@@ -1,8 +1,8 @@
 ---
 nome: Salsa para Nachos ou Wraps (Bimby)
 descricao: Salsa fresca de tomate, feijão encarnado, pimento e coentros, para servir com nachos ou em wraps. Receita do blogue Bimby Vegetariana.
-tipo: Molho
-cozinha: Mexicana
+tipos: [Molho]
+cozinhas: [Mexicana]
 dificuldade: Muito fácil
 preparacao: 15 min
 confeccao: 0 min

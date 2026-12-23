@@ -1,8 +1,8 @@
 ---
 nome: Humus
 descricao: Pasta cremosa de grão-de-bico com tahine, limão e alho, finalizada com azeite e pimenta moída na hora.
-tipo: Entrada
-cozinha: Mediterrânica
+tipos: [Entrada]
+cozinhas: [Mediterrânica]
 dificuldade: Muito fácil
 preparacao: 10 min
 confeccao: 0 min

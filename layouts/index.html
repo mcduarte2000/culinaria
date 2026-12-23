@@ -1,0 +1,37 @@
+{{ define "main" }}
+<section class="hero">
+  <h1>{{ .Site.Title }}</h1>
+  <p>{{ .Site.Params.descricao }}</p>
+</section>
+
+<section class="filtros" aria-label="Pesquisa e filtros">
+  <input type="search" id="pesquisa" placeholder="Pesquisar por nome, ingrediente, etiqueta…" aria-label="Pesquisar receitas">
+  <div class="selects">
+    <select id="filtro-tipo" aria-label="Filtrar por tipo">
+      <option value="">Todos os tipos</option>
+      {{ range $nome, $value := .Site.Taxonomies.tipos }}
+      <option value="{{ $nome }}">{{ $nome }} ({{ $value.Count }})</option>
+      {{ end }}
+    </select>
+    <select id="filtro-cozinha" aria-label="Filtrar por cozinha">
+      <option value="">Todas as cozinhas</option>
+      {{ range $nome, $value := .Site.Taxonomies.cozinhas }}
+      <option value="{{ $nome }}">{{ $nome }} ({{ $value.Count }})</option>
+      {{ end }}
+    </select>
+    <select id="filtro-tag" aria-label="Filtrar por etiqueta">
+      <option value="">Todas as etiquetas</option>
+      {{ range $nome, $value := .Site.Taxonomies.tags }}
+      <option value="{{ $nome }}">{{ $nome }} ({{ $value.Count }})</option>
+      {{ end }}
+    </select>
+  </div>
+  <p id="contador" class="contador" aria-live="polite"></p>
+</section>
+
+<section class="grelha" id="receitas">
+  {{ range sort .Site.RegularPages "Params.nome" "asc" }}
+    {{ partial "card.html" . }}
+  {{ end }}
+</section>
+{{ end }}
