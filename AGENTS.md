@@ -96,10 +96,13 @@ Regras:
    miniatura da **galeria «Fotografias»** no fim da página (clicável; abre em
    tamanho real com lightbox). `imagem_alt` define o texto alternativo (por
    defeito, o nome da receita). `fotos:` (lista no frontmatter) adiciona mais
-   fotos à galeria. As derivadas `-card.jpg` (640 px) e `-thumb.jpg` (400 px)
-   geram-se com `scripts/gerar-derivados.sh`; se não existirem, os templates
-   recorrem à original. **Não guardar fotografias de receitas originais por
-   defeito** — só quando o utilizador o pedir explicitamente.
+   fotos à galeria. As derivadas `-card.jpg` (800×450, 16:9) e `-thumb.jpg`
+   (400×400, 1:1), com crop centrado, geram-se com `scripts/gerar-derivados.sh`;
+   se não existirem, os templates recorrem à original. Todas as imagens
+   publicadas levam um filtro suave de uniformização (definido nos scripts):
+   normalização de níveis, saturação +3 % e nitidez após redimensionar.
+   **Não guardar fotografias de receitas originais por defeito** — só quando o
+   utilizador o pedir explicitamente.
    Ver o workflow completo em «Fotografias — workflow por chat» abaixo.
 
 ## Escrita (pt-PT, AO90)
@@ -130,8 +133,10 @@ como ficheiros locais) e pede para as adicionar a uma receita. Procedimentos:
    ```
    Destino: `receitas/imagens/<slug>/`. O primeiro script **nunca sobr-escreve**
    ficheiros existentes (cria `-2`, `-3`, ...); o segundo gera as derivadas
-   `-card.jpg` (640 px, cartão da home) e `-thumb.jpg` (400 px, galeria).
-   Requerem ImageMagick (`magick`, lê HEIC de iPhone).
+   `-card.jpg` (800×450, 16:9, cartão da home) e `-thumb.jpg` (400×400, 1:1,
+   galeria), com crop centrado. Ambos aplicam um filtro suave de uniformização
+   (normalização de níveis, saturação +3 %, nitidez), para as fotos ficarem
+   consistentes. Requerem ImageMagick (`magick`, lê HEIC de iPhone).
 3. **Integrar na receita.** A **primeira** foto vai para o frontmatter:
    `imagem: imagens/<slug>/<nome>.jpg` (cartão da home + primeira da galeria) e,
    quando útil, `imagem_alt`. Fotos adicionais vão em `fotos:` (lista no

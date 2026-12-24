@@ -83,8 +83,11 @@ e é usada no **cartão da home** e na **galeria «Fotografias»** no fim da pá
 (miniaturas clicáveis com lightbox, geradas pelo template); **não se repete no
 corpo**. Mais fotos entram em `fotos:` (lista no frontmatter). Em ambiente local,
 usar `scripts/otimizar-foto.sh <foto> <slug> <nome>` e depois
-`scripts/gerar-derivados.sh <imagem>` (cria `-card.jpg` e `-thumb.jpg`; na falta
-delas os templates recorrem à original). **Não guardar fotografias de receitas
+`scripts/gerar-derivados.sh <imagem>` (cria `-card.jpg` em 800×450/16:9 e
+`-thumb.jpg` em 400×400/1:1, com crop centrado; na falta delas os templates
+recorrem à original). Os dois scripts aplicam um filtro suave de uniformização
+(normalização de níveis, saturação +3 %, nitidez) para as fotos ficarem
+consistentes. **Não guardar fotografias de receitas
 originais por defeito** — só quando o utilizador o pedir explicitamente.
 
 ## Campos do frontmatter
