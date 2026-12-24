@@ -19,9 +19,36 @@
   <a class="card-titulo" href="{{ .RelPermalink }}"><h2>{{ .Params.nome }}</h2></a>
   <p class="card-meta">
     {{ range .Params.tipos }}<span class="etiqueta">{{ partial "termo.html" (dict "valor" . "tax" "tipos" "site" $.Site "link" false) }}</span>{{ end }}
-    {{ with .Params.dificuldade }}<span>{{ . }}</span>{{ end }}
-    {{ with .Params.doses }}<span>{{ . }} doses</span>{{ end }}
-    {{ with .Params.confeccao }}<span>{{ . }}</span>{{ end }}
+    {{ with .Params.dificuldade }}
+    <span class="card-detalhe card-dificuldade">
+      <svg class="card-icone" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+        <path d="m12 14 4-4" />
+        <path d="M3.34 19a10 10 0 1 1 17.32 0" />
+      </svg>
+      <span>{{ . }}</span>
+    </span>
+    {{ end }}
+    {{ with .Params.doses }}
+    <span class="card-detalhe card-doses">
+      <svg class="card-icone" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+        <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+        <path d="M16 3.128a4 4 0 0 1 0 7.744" />
+        <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+        <circle cx="9" cy="7" r="4" />
+      </svg>
+      <span>{{ . }} doses</span>
+    </span>
+    {{ end }}
+    {{ with .Params.confeccao }}
+    <span class="card-detalhe card-tempo">
+      <svg class="card-icone" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+        <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" />
+        <path d="M3 3v5h5" />
+        <path d="M12 7v5l4 2" />
+      </svg>
+      <span>{{ . }}</span>
+    </span>
+    {{ end }}
   </p>
   <p class="card-descricao">{{ .Params.descricao }}</p>
   <div class="para-pesquisa" hidden>{{ .Content | plainify }}</div>

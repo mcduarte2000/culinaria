@@ -192,6 +192,8 @@ a:hover { color: var(--destaque-hover); }
   color: var(--suave);
   font-family: system-ui, -apple-system, sans-serif;
 }
+.card-detalhe { display: inline-flex; align-items: center; gap: .3rem; }
+.card-icone { width: 1rem; height: 1rem; flex: 0 0 auto; }
 .card-descricao { margin: 0; font-size: .95rem; color: var(--texto); }
 
 .etiqueta {

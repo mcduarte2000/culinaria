@@ -91,6 +91,7 @@ Ferramentas e recursos de terceiros utilizados no projeto:
 | **Hugo** (gerador do site) | [gohugo.io](https://gohugo.io) | Apache 2.0 | — |
 | **Klee One** (tipografia) | [Klee Project](https://github.com/fontworks-fonts/Klee) | SIL Open Font License 1.1 (OFL) | [`static/fonts/OFL.txt`](static/fonts/OFL.txt) |
 | **Chef Hat** (ícone e favicon) | [Lucide — Chef Hat](https://lucide.dev/icons/chef-hat) · [SVG original](https://github.com/lucide-icons/lucide/blob/main/icons/chef-hat.svg) | ISC | [`static/favicon-LICENSE.txt`](static/favicon-LICENSE.txt) |
+| **Rotate CCW Clock**, **Users** e **Gauge** (cartões) | [Rotate CCW Clock](https://lucide.dev/icons/rotate-ccw-clock) · [Users](https://lucide.dev/icons/users) · [Gauge](https://lucide.dev/icons/gauge) | ISC | [`static/favicon-LICENSE.txt`](static/favicon-LICENSE.txt) |
 
 O Hugo é usado apenas como ferramenta de build e não é distribuído com o site.
 
