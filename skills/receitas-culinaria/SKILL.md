@@ -38,6 +38,8 @@ tags:
   - forno
   - tradicional
 data: 2025-01-15
+imagem: imagens/nome-da-receita/prato.jpg  # opcional — destaque no topo
+imagem_alt: Prato de carne no forno        # opcional — texto alternativo
 ---
 
 ## Ingredientes
@@ -73,6 +75,15 @@ data: 2025-01-15
 
 **Importante — sem duplicação:** o `nome` e a `descricao` do frontmatter são apresentados automaticamente no topo da página pelo template do site (título, descrição e metadados) e nos cartões da página inicial. Por isso, o corpo do Markdown **não deve repetir** o título (`# Nome da Receita`) nem a descrição: o corpo começa diretamente em `## Ingredientes`. Opcionalmente, pode incluir-se antes de `## Ingredientes` um breve texto de **contexto adicional** — fonte original com ligação, memória afetiva, dicas ou avisos — desde que não repita o nome nem a `descricao`.
 
+**Fotografias (opcional):** as imagens ficam em `receitas/imagens/<slug>/`
+(com `<slug>` = nome do ficheiro da receita), com nomes em kebab-case sem acentos
+e numerados (`01-...`, `02-...`), em JPEG com o lado maior ≤ 1600 px e **sem
+EXIF/GPS**. A **primeira** foto define-se no frontmatter (`imagem:` + `imagem_alt`)
+como destaque no topo e **não se repete no corpo**; fotos adicionais (ex.: da
+receita original) referenciam-se numa secção `## Fotografias` no fim do corpo.
+Em ambiente local, usar `scripts/otimizar-foto.sh <foto> <slug> <nome>` para
+converter e optimizar.
+
 ## Campos do frontmatter
 
 | Campo | Obrigatório | Descrição | Exemplos de valores |
@@ -88,6 +99,8 @@ data: 2025-01-15
 | `doses` | Sim | Número de doses | `2`, `4`, `6`, `8` |
 | `tags` | Não | Lista de etiquetas | `carne`, `peixe`, `vegetariano`, `forno`, `grelhado`, `tradicional`, `rápido`, `festa` |
 | `data` | Não | Data de criação (YYYY-MM-DD) | `2025-01-15` |
+| `imagem` | Não | Foto de destaque no topo (em `receitas/imagens/<slug>/`) | `imagens/humus/prato.jpg` |
+| `imagem_alt` | Não | Texto alternativo da imagem de destaque | `Taça de humus com azeite` |
 
 ## Unidades de medida (pt-PT)
 
@@ -168,6 +181,18 @@ Não basta um só push: se apenas um remoto for atualizado, os dois ficam dessin
 git ls-remote origin main
 git ls-remote github main
 ```
+
+**Sessões cloud (fora de casa):** publicar **apenas no `github`** (o `origin`
+interno não é alcançável fora da rede caseira) e avisar no fim que o `origin`
+fica por sincronizar. Antes de push, fazer `git pull github main`; se o push for
+recusado (non-fast-forward), integrar com **merge** — nunca `--force`. As entradas
+cloud seguem o formato desta skill (frontmatter completo, `imagem:` no
+frontmatter, fotos JPEG sem EXIF/GPS em `receitas/imagens/<slug>/`); se não for
+possível optimizar as imagens na cloud, sinalizar para tratamento local.
+
+**Sincronizar em casa** (quando o utilizador pedir): `git fetch github main` →
+integrar com **merge** → correr `hugo` e verificar o HTML gerado → `git push
+origin main` e `git push github main` → confirmar os hashes com `git ls-remote`.
 
 ## Publicação (Cloudflare Pages)
 

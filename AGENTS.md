@@ -131,9 +131,38 @@ como ficheiros locais) e pede para as adicionar a uma receita. Procedimentos:
    do corpo, em Markdown normal: `![](imagens/<slug>/<nome>.jpg)`.
 4. **Verificar e publicar.** Correr `hugo`, confirmar que a imagem existe em
    `public/imagens/...` e que a página mantém exatamente 1 `<h1>`; depois commit
-   + push nos **dois** remotos e verificação de hashes (secção seguinte).
+   + push nos **dois** remotos e verificação de hashes (secção «Git»).
 5. **Privacidade:** nunca publicar imagens com EXIF/GPS (o script remove-os com
    ImageMagick) nem fotografias de pessoas sem autorização.
+
+## Sessões cloud — formato de entrada
+
+O utilizador pode criar receitas **fora de casa, através de uma sessão cloud**
+(telemóvel). Nessa sessão **apenas** é possível push para o `github`
+(o `origin` interno não é alcançável fora da rede caseira); no fim, **avisar
+explicitamente que o `origin` fica por sincronizar**. Mais tarde, em casa, o
+utilizador pede «sincronizar» e aplica-se o procedimento da secção Git.
+
+Formato **obrigatório** das entradas cloud:
+
+- `.md` em `receitas/` com o frontmatter completo e a estrutura deste ficheiro
+  (sem `# Nome` nem descrição no corpo; o corpo começa em `## Ingredientes`).
+- **Foto de destaque:** a primeira foto vai no frontmatter —
+  `imagem: imagens/<slug>/<ficheiro>.jpg` — com `imagem_alt` descritivo. **Não**
+  a repetir no corpo.
+- **Fotos adicionais** (ex.: fotografia da receita original): guardadas em
+  `receitas/imagens/<slug>/` e referenciadas numa secção `## Fotografias` no fim
+  do corpo, com texto que explique o que cada uma mostra.
+- Nomes de ficheiros em **kebab-case sem acentos**, numerados (`01-...`, `02-...`);
+  o `<slug>` é o nome do ficheiro da receita.
+- Imagens em **JPEG**, lado maior ≤ 1600 px, qualidade ~85, **sem EXIF/GPS**.
+  Se a sessão cloud não conseguir optimizar as imagens, **sinalizar isso na
+  resposta final** para serem tratadas em casa com `scripts/otimizar-foto.sh`.
+- Ao extrair texto de fotografias, **nunca inventar** ingredientes ou passos;
+  leitura duvidosa → assinalar como por rever e pedir confirmação.
+- Antes de push: `git pull github main` (outras sessões podem ter publicado).
+  Se o push for recusado (non-fast-forward), **integrar com merge** — nunca
+  `--force`. Mensagem de commit descritiva, em pt-PT.
 
 ## Git — sincronização OBRIGATÓRIA com os dois remotos
 
@@ -141,6 +170,18 @@ como ficheiros locais) e pede para as adicionar a uma receita. Procedimentos:
 - `github` = `https://github.com/mcduarte2000/culinaria` (**este dispara o deploy
   automático do site**)
 - Branch: `main`.
+
+**Sincronizar em casa depois de entradas cloud** (quando o utilizador pedir
+«sincronizar»):
+1. `git fetch github main` e integrar com **merge** (nunca `--force` nem rebase de
+   commits já publicados); em conflitos, preservar o trabalho das duas sessões e,
+   em caso de dúvida, perguntar ao utilizador.
+2. Correr `hugo` e verificar o HTML gerado (imagens a resolver, 1 `<h1>` por receita).
+3. Push para os dois remotos e confirmação de hashes, como abaixo.
+
+Os comandos desta secção correm **em casa** (sessão local com acesso aos dois
+remotos). Numa sessão cloud, aplicar apenas o formato da secção anterior e
+publicar no `github`.
 
 Depois de **qualquer** alteração (receitas, templates, CSS, skill, este ficheiro):
 
