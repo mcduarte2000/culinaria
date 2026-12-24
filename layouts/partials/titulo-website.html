@@ -1,0 +1,15 @@
+{{- /*
+  Devolve o título editorial de um website, tal como está no frontmatter das
+  receitas, em vez da capitalização automática do Hugo nos termos de taxonomia.
+  Contexto esperado: página de um termo da taxonomia «websites».
+  (O nome «sites» é reservado pelo Hugo no frontmatter — espera um mapa —,
+  daí a taxonomia chamar-se «websites».)
+*/ -}}
+{{- $titulo := .Title -}}
+{{- $chave := lower .Title -}}
+{{- range .Pages -}}
+  {{- range .Params.websites -}}
+    {{- if eq (lower .) $chave -}}{{ $titulo = . }}{{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- $titulo -}}

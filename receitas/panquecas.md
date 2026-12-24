@@ -12,6 +12,8 @@ tags:
   - panquecas
   - pequeno-almoço
   - lanche
+websites:
+  - Pingo Doce
 data: 2026-12-24
 imagem: imagens/panquecas/01-panquecas.jpg
 imagem_alt: Torre de panquecas com mel a escorrer e frutos vermelhos, num prato azul-turquesa
@@ -36,4 +38,4 @@ imagem_alt: Torre de panquecas com mel a escorrer e frutos vermelhos, num prato 
 
 ## Fonte
 
-- Receita do [Pingo Doce](https://www.pingodoce.pt/receitas/panquecas/), por Equipa Pingo Doce, acedido a 24/12/2026.
+- Receita do [Pingo Doce](https://www.pingodoce.pt/receitas/panquecas/), por Equipa Pingo Doce, acedido a 24/12/2026 — [outras receitas deste site na coleção](/websites/pingo-doce/).

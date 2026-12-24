@@ -126,9 +126,13 @@ Regras:
    título exato em `livros` no frontmatter e, na secção `## Fonte`, ligar esse
    título à respetiva página `/livros/<slug>/`, que lista todas as receitas do
    mesmo livro.
-9. **Fontes web:** quando a receita vem de um site, indicar a fonte na secção
-   `## Fonte`, com ligação e data de acesso, no formato
-   `- Receita do [Nome do site](URL), por <autor ou equipa>, acedido a DD/MM/AAAA.`
+9. **Fontes web:** quando a receita vem de um site, indicar o nome exato em
+   `websites` no frontmatter (o nome `sites` é reservado pelo Hugo) e, na secção
+   `## Fonte`, a citação com ligação para a receita original e data de acesso, no
+   formato `- Receita do [Nome do site](URL), por <autor ou equipa>, acedido a
+   DD/MM/AAAA.`, seguida da ligação
+   `[outras receitas deste site na coleção](/websites/<slug>/)`, cuja página lista
+   todas as receitas da coleção desse site.
 
 ## Escrita (pt-PT, AO90)
 
