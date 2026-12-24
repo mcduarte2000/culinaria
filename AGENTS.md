@@ -107,7 +107,8 @@ Regras:
    - Tempos: `15 min`, `1 h`, `1 h 30 min`. Temperaturas em °C.
 6. **Unidades portuguesas apenas:** `g`, `kg`, `ml`, `dl`, `l`, `colher de sopa`,
    `colher de chá`, `colher de café`, `chávena`, `pitada`, `dente`, `folha`, `ramo`,
-   `fatia`, `lata`, `pacote`, `cubo`, `fio`, `q.b.`. **Nunca** `cups`, `oz`, `tbsp`.
+   `fatia`, `lata`, `pacote`, `cubo`, `fio`, `q.b.`. **Nunca** `cups`, `oz`, `tbsp`
+   nem `xícara` (brasileirismo — usar sempre `chávena`).
 7. **Fotografias (opcional):** `imagem: imagens/<slug>/<ficheiro>.jpg` define a
    **foto principal** da receita — aparece no **cartão da home** e como primeira
    miniatura da **galeria «Fotografias»** no fim da página (clicável; abre em
