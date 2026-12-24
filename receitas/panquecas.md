@@ -34,6 +34,6 @@ imagem_alt: Torre de panquecas com mel a escorrer e frutos vermelhos, num prato 
 3. Quando a parte de cima da panqueca começar a formar pequenas bolhas, virá-la com a ajuda de uma espátula. Repetir até acabar a massa, adicionando manteiga na frigideira sempre que necessário.
 4. Servir as panquecas acabadas de fazer com mel e frutos vermelhos.
 
-## Fontes
+## Fonte
 
 - Receita do [Pingo Doce](https://www.pingodoce.pt/receitas/panquecas/), por Equipa Pingo Doce, acedido a 24/12/2026.
