@@ -144,6 +144,28 @@ Usar sempre as unidades usuais em Portugal:
 5. **Temperaturas**: usar Celsius (°C). Para forno, indicar também o nível se aplicável (ex: `180 °C, nível médio`).
 6. **Termos culinários**: usar termos como `alourar`, `refogar`, `cozer`, `assar`, `grelhar`, `estriar`, `desfiar`.
 7. **Equipamento**: não incluir no título da receita (ex.: «(Bimby)»); usar antes a etiqueta `robô de cozinha` nas `tags`.
+8. **Equivalentes métricos (obrigatório):** toda a medida de volume (`chávena`,
+   `colher de sopa`, `colher de chá`, `colher de café`, incl. meias e quartos)
+   leva o equivalente métrico aproximado entre parêntesis — líquidos em ml,
+   sólidos com `≈ g`. Padrão de líquidos: 1 chávena = 240 ml (½ = 120, ⅓ = 80,
+   ¼ = 60, 1⅓ = 300, 1½ = 360); 1 c. sopa = 15 ml; 1 c. chá = 5 ml;
+   1 c. café = 2,5 ml. Nas receitas que já documentam outro tamanho de chávena
+   em ml, manter esse tamanho nas marcações. Essências e extratos em gramas
+   (densidade ≈ 1 g/ml). Excluem-se «pitada», «q.b.», «fio», unidades contáveis
+   e porções informais. Sólidos (≈ g por chávena / c. sopa / c. chá):
+   farinha de trigo 120/7,5/2,5; farinha de arroz 160/10/3; pão ralado 100/6/2;
+   amido de milho 130/8/2,5; açúcar 200/12/4; açúcar mascavado compactado
+   220/14/4,5; manteiga 227/14/5; mel 340/21/7; tahine 240/15/5;
+   fermento em pó —/—/4; bicarbonato de sódio —/—/5; sal —/—/6;
+   canela —/—/2,5; cacau em pó 90/5/2; cominhos —/—/2; orégãos secos —/—/1;
+   manjericão seco —/—/1; coentros moídos —/—/2; açafrão-das-índias —/—/3;
+   cravo-da-índia —/—/2; noz-moscada —/—/2; pimenta preta —/—/2;
+   lentilhas vermelhas secas 190/12/4; lentilhas demolhadas ≈200/—/—;
+   grão-de-bico cozido 160/10/3; arroz 200/12/4; ervilhas 145/9/3;
+   avelãs 130/8/2,5; nozes picadas 120/7,5/2,5; marshmallows miniatura 50/3/1;
+   queijo ralado 100/6/2; ricotta 240/15/5; salsa ou hortelã picadas 60/4/1,5;
+   raspa de limão —/6/2; levedura de cerveja —/5/1,5; linhaça moída 110/7/2;
+   polpa de tomate concentrada 240/16/5.
 
 ## Organização de ficheiros
 
