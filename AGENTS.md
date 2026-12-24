@@ -1,0 +1,173 @@
+# Instruções do projeto — As Receitas do Miguel
+
+Este ficheiro é autossuficiente: uma sessão Vibe (local **ou cloud**) que trabalhe
+neste repositório deve conseguir operar corretamente só com ele e com a cópia da
+skill em `skills/receitas-culinaria/SKILL.md`. Se a skill global
+`receitas-culinaria` estiver disponível, carregá-la também (tem precedência para
+tarefas de receitas, em conjunto com este ficheiro).
+
+## O que é este projeto
+
+- Coleção **pessoal** de receitas de culinária em **português europeu (pt-PT, AO90)**,
+  publicada como site estático em **https://receitas.miguelduarte.eu**.
+- Gerado com **Hugo v0.170.1**, com templates próprios em `layouts/` — **sem npm, sem
+  temas externos** (Blowfish, PaperMod, etc. foram rejeitados).
+- Título exato do site: **«As Receitas do Miguel»**. Subtítulo exato:
+  **«Coleção pessoal de receitas de culinária»**. Não alterar sem pedido explícito.
+- Tipografia: **Klee One**, self-hosted em `static/fonts/` (licença OFL). Não trocar.
+
+## Mapa do repositório
+
+```
+receitas/            # uma receita por ficheiro .md, lista PLANA (sem subpastas)
+receitas/imagens/    # fotografias das receitas (fonte única, versionada)
+layouts/             # templates Hugo próprios (single.html, index.html, partials/)
+static/              # CSS, fontes Klee One, javascript
+skills/receitas-culinaria/  # cópia de referência VERSIONADA da skill global
+config.toml          # contentDir = "receitas", taxonomias, mounts, removePathAccents
+public/              # gerado pelo hugo; ignorado pelo git — nunca editar à mão
+```
+
+- As categorias **não** são pastas: são taxonomias do frontmatter (`tipos`,
+  `cozinhas`, `tags`). Não criar subpastas em `receitas/`.
+- As imagens são servidas em `/imagens/...` através de um mount do `config.toml`
+  (`receitas/imagens` → `static/imagens`). Referenciá-las como `imagens/<pasta>/<ficheiro>`.
+- `README.md` e `AGENTS.md` **não** vão para o site.
+
+## Estrutura de uma receita (obrigatório)
+
+```markdown
+---
+nome: Nome da Receita
+descricao: Breve descrição em uma ou duas frases.
+tipos: [Prato de Carne]
+cozinhas: [Portuguesa]
+dificuldade: Fácil
+preparacao: 15 min
+confeccao: 30 min
+repouso: 0 min        # opcional
+doses: 4
+tags: [carne, forno, tradicional]   # opcional
+data: 2025-01-15      # opcional, AAAA-MM-DD
+---
+
+## Ingredientes
+
+- 500 g de carne de porco
+- 2 dl de vinho branco
+- sal q.b.
+
+## Preparação
+
+1. Começar por temperar a carne com sal e pimenta.
+2. Deixar marinar durante pelo menos 30 minutos.
+
+## Notas          # opcional
+
+- Pode fazer-se na véspera e reaquecer no dia seguinte.
+```
+
+Regras:
+
+1. **Sem duplicação:** `nome` e `descricao` vivem **apenas** no frontmatter — o
+   template apresenta-os no topo da página e nos cartões da home. **Nunca** repetir
+   `# Nome da Receita` nem a descrição no corpo. Cada página de receita deve ter
+   **exatamente um `<h1>`**. O corpo começa diretamente em `## Ingredientes`.
+2. Texto introdutório **opcional**, apenas para **contexto adicional** (fonte original
+   com ligação, memória afetiva, dicas, avisos como «Receita incompleta»), sem repetir
+   o nome nem a `descricao`. Se esse contexto for essencial, fundir na `descricao`.
+3. Ingredientes por **ordem de utilização**, com quantidades; preparação em passos
+   **numerados**, frases curtas, verbo no infinitivo.
+4. Nome do ficheiro em **kebab-case sem acentos**, baseado no nome (ex.: `grao-e-massa.md`).
+5. Valores controlados:
+   - `tipos`: `Entrada`, `Petisco`, `Sopa`, `Salada`, `Prato de Carne`, `Prato de Peixe`,
+     `Prato Vegetariano`, `Massa`, `Acompanhamento`, `Sobremesa`, `Pequeno-almoço`,
+     `Lanche`, `Bebida`, `Molho`, `Base`.
+   - `dificuldade`: `Muito fácil`, `Fácil`, `Média`, `Difícil`.
+   - Tempos: `15 min`, `1 h`, `1 h 30 min`. Temperaturas em °C.
+6. **Unidades portuguesas apenas:** `g`, `kg`, `ml`, `dl`, `l`, `colher de sopa`,
+   `colher de chá`, `colher de café`, `chávena`, `pitada`, `dente`, `folha`, `ramo`,
+   `fatia`, `lata`, `pacote`, `cubo`, `fio`, `q.b.`. **Nunca** `cups`, `oz`, `tbsp`.
+
+## Escrita (pt-PT, AO90)
+
+- Português europeu do Acordo Ortográfico de 1990; tratamento por **«tu»**.
+- Usar: `natas` (não *creme de leite*), `sumo` (não *suco*), `pequeno-almoço`,
+   `gelado` (não *sorvete*), `cozer`/`cozedura`, `confeção`, `alourar`, `refogar`,
+   `estriar`, `desfiar`, `frigorífico`.
+- Se a skill `escrita-pt-pt` estiver disponível, carregá-la antes de escrever ou
+  rever texto em português.
+
+## Git — sincronização OBLIGATÓRIA com os dois remotos
+
+- `origin` = `https://git.miguelduarte.eu/miguel/culinaria` (servidor interno)
+- `github` = `https://github.com/mcduarte2000/culinaria` (**este dispara o deploy
+  automático do site**)
+- Branch: `main`.
+
+Depois de **qualquer** alteração (receitas, templates, CSS, skill, este ficheiro):
+
+```bash
+git add <ficheiros>
+git commit -m "Mensagem descritiva"
+git push origin main
+git push github main
+```
+
+e **verificar** no fim que ambos apontam para o mesmo commit:
+
+```bash
+git ls-remote origin main
+git ls-remote github main
+git rev-parse HEAD    # os três valores têm de ser iguais
+```
+
+- **Ambiente cloud / sem acesso ao servidor interno:** se `origin` não estiver
+  acessível, fazer push para `github` e **informar explicitamente** o utilizador de
+  que o `origin` ficou por sincronizar. Nunca afirmar uma sincronização que não foi
+  verificada.
+- Inspecionar `git status` antes de commitar (a pasta tem lixo de volume de rede,
+  ex.: `*.nsx`, `.smbdelete*`, já cobertos pelo `.gitignore`).
+
+## Build e verificação
+
+```bash
+hugo            # na raiz do projeto; gera public/
+```
+
+- Após alterações ao site, correr `hugo` e inspecionar o HTML gerado em `public/`
+  antes de dar o trabalho por concluído (ex.: uma `<h1>` por receita, taxonomias e
+  imagens a resolver).
+- Para pré-visualizar: `hugo server` (porta 1313); **parar o servidor no fim** e
+  não deixar processos em segundo plano.
+
+## Publicação (Cloudflare Pages)
+
+- Projeto `culinaria`, branch de produção `main`, ligado a `mcduarte2000/culinaria`.
+- **Build command:** `hugo` · **Publish directory:** `public`.
+- Variáveis de ambiente: `HUGO_VERSION = 0.170.1`,
+  `HUGO_BASEURL = https://receitas.miguelduarte.eu/`.
+- Domínio próprio: `receitas.miguelduarte.eu` (CNAME `receitas` →
+  `culinaria-az7.pages.dev`, com proxy Cloudflare).
+- O deploy é **automático** a cada `git push github main`. Não é preciso Wrangler
+  nem deploy manual. Se o utilizador reportar conteúdo antigo, pode ser cache de
+  edge — verificar com `curl` antes de presumir que o deploy falhou.
+
+## Skill global vs. cópia no repositório
+
+- A skill ativa está em `~/.vibe/skills/receitas-culinaria/SKILL.md` (âmbito global,
+  por decisão do utilizador — **não** mover para o âmbito do projeto).
+- `skills/receitas-culinaria/SKILL.md` é uma **cópia de referência versionada** e
+  deve permanecer **byte-idêntica** à global. Se editares uma, atualiza a outra no
+  mesmo commit e confirma com `shasum -a 1` nos dois ficheiros.
+
+## Não fazer
+
+- Não recriar receitas removidas deliberadamente (ex.: **arroz de pato** — o
+  utilizador não o cozinha).
+- Não migrar o frontmatter para inglês nem mudar os nomes dos campos.
+- Não introduzir temas Hugo, npm ou geradores alternativos.
+- Não alterar título, subtítulo, tipografia ou a estrutura de taxonomias sem pedido
+  explícito.
+- Não traduzir receitas para pt-BR nem usar vocabulário brasileiro.
+- Não commitar `public/`, `resources/` nem `.hugo_build.lock`.
