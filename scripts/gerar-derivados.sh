@@ -7,11 +7,17 @@
 #
 # Cria, no mesmo diretório (sobrescrevendo derivadas anteriores — a imagem
 # original nunca é alterada):
-#   <nome>-card.jpg   lado maior <= 640 px, qualidade 80  (cartão da home)
-#   <nome>-thumb.jpg  lado maior <= 400 px, qualidade 80  (miniatura da galeria)
+#   <nome>-card.jpg   800x450 (16:9), crop centrado, qualidade 80  (cartão)
+#   <nome>-thumb.jpg  400x400 (1:1),  crop centrado, qualidade 80  (miniatura)
 #
-# Os templates usam a derivada quando ela existe e, caso contrário, recorrem
-# à original como fallback (verify com fileExists).
+# Proporções fixas de propósito: todos os cartões ficam com a mesma forma e
+# todas as miniaturas quadradas, sem cortes diferentes feitos pelo browser.
+# As derivadas levam o mesmo filtro suave de uniformização da original:
+#   -colorspace sRGB -contrast-stretch 0.5%x0.5% -modulate 100,103,100
+#   -unsharp 0x0.5+0.5+0.02
+#
+# Se as derivadas não existirem, os templates usam a original como fallback
+# (verify com fileExists).
 #
 # Requere ImageMagick (magick).
 
@@ -38,8 +44,13 @@ if ! command -v magick >/dev/null 2>&1; then
   exit 1
 fi
 
-magick "$origem" -auto-orient -resize '640x640>' -strip -quality 80 "${base}-card.jpg"
-magick "$origem" -auto-orient -resize '400x400>' -strip -quality 80 "${base}-thumb.jpg"
+magick "$origem" -auto-orient -resize '800x450^' -gravity center -extent 800x450 \
+  -colorspace sRGB -contrast-stretch 0.5%x0.5% -modulate 100,103,100 \
+  -unsharp 0x0.5+0.5+0.02 -strip -quality 80 "${base}-card.jpg"
+
+magick "$origem" -auto-orient -resize '400x400^' -gravity center -extent 400x400 \
+  -colorspace sRGB -contrast-stretch 0.5%x0.5% -modulate 100,103,100 \
+  -unsharp 0x0.5+0.5+0.02 -strip -quality 80 "${base}-thumb.jpg"
 
 echo "${base}-card.jpg"
 echo "${base}-thumb.jpg"

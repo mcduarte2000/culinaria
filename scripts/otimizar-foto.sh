@@ -15,12 +15,19 @@
 #     - se <nome>.jpg já existir, cria <nome>-2.jpg, <nome>-3.jpg, ...
 #       (nunca sobr-escreve uma foto existente)
 #
+# Filtro de uniformização aplicado a todas as imagens (para as fotos do
+# telemóvel ficarem com exposição, contraste e cor consistentes):
+#   -colorspace sRGB -contrast-stretch 0.5%x0.5% -modulate 100,103,100
+#   -unsharp 0x0.5+0.5+0.02
+# Suave de propósito: normaliza os níveis cortando só 0,5 % dos extremos,
+# aumenta ligeiramente a saturação e nítida depois de redimensionar.
+#
 # O slug e o nome ficam em minúsculas e com espaços substituídos por hífens;
 # usar sempre kebab-case sem acentos (o slug = nome do ficheiro da receita).
 #
 # Requere ImageMagick (magick), que lê HEIC/HEIF de iPhone.
-# Na falta dele, usa sips (macOS), que NÃO remove todos os metadados —
-# nesse caso é emitido um aviso no stderr.
+# Na falta dele, usa sips (macOS), que NÃO remove todos os metadados nem
+# aplica o filtro — nesse caso é emitido um aviso no stderr.
 
 set -eu
 
@@ -50,10 +57,12 @@ while [ -e "$alvo" ]; do
 done
 
 if command -v magick >/dev/null 2>&1; then
-  magick "$origem" -auto-orient -resize '1600x1600>' -strip -quality 85 "$alvo"
+  magick "$origem" -auto-orient -resize '1600x1600>' \
+    -colorspace sRGB -contrast-stretch 0.5%x0.5% -modulate 100,103,100 \
+    -unsharp 0x0.5+0.5+0.02 -strip -quality 85 "$alvo"
 elif command -v sips >/dev/null 2>&1; then
   sips -s format jpeg -s formatOptions 85 -Z 1600 "$origem" --out "$alvo" >/dev/null
-  echo "Aviso: sips não remove todos os metadados EXIF/GPS. Verifica a imagem antes de publicar." >&2
+  echo "Aviso: sips não remove todos os metadados EXIF/GPS nem aplica o filtro de uniformização. Verifica a imagem antes de publicar." >&2
 else
   echo "Erro: é necessário ImageMagick (magick) ou sips (macOS)." >&2
   exit 1
