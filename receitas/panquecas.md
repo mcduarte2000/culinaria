@@ -17,7 +17,7 @@ imagem: imagens/panquecas/01-panquecas.jpg
 imagem_alt: Torre de panquecas com mel a escorrer e frutos vermelhos, num prato azul-turquesa
 ---
 
-Receita do [Pingo Doce](https://www.pingodoce.pt/receitas/panquecas/), por Equipa Pingo Doce. O site indica 30 minutos no total; a divisão entre preparação e confeção é estimada.
+Receita do [Pingo Doce](https://www.pingodoce.pt/receitas/panquecas/), por Equipa Pingo Doce, acedido a 24/12/2026. O site indica 30 minutos no total; a divisão entre preparação e confeção é estimada.
 
 ## Ingredientes
 
