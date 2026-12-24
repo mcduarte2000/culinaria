@@ -255,6 +255,8 @@ hugo            # na raiz do projeto; gera public/
 
 ## Publicação (Cloudflare Pages)
 
+Para reconstruir o site do zero (código, conteúdo e infraestrutura), ver `docs/REBUILD.md`.
+
 - Projeto `culinaria`, branch de produção `main`, ligado a `mcduarte2000/culinaria`.
 - **Build command:** `hugo` · **Publish directory:** `public`.
 - Variáveis de ambiente: `HUGO_VERSION = 0.170.1`,
