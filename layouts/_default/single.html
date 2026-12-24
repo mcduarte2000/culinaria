@@ -11,11 +11,6 @@
   <header class="receita-cabeca">
     <h1>{{ .Params.nome }}</h1>
     {{ with .Params.descricao }}<p class="receita-descricao">{{ . }}</p>{{ end }}
-    {{ with .Params.imagem }}
-    <figure class="receita-destaque">
-      <img src="{{ . | relURL }}" alt="{{ with $.Params.imagem_alt }}{{ . }}{{ else }}{{ $.Params.nome }}{{ end }}">
-    </figure>
-    {{ end }}
     <ul class="receita-meta">
       {{ with .Params.tipos }}<li><strong>Tipo</strong>{{ range $i, $t := . }}{{ if $i }}, {{ end }}{{ partial "termo.html" (dict "valor" $t "tax" "tipos" "site" $.Site "link" true) }}{{ end }}</li>{{ end }}
       {{ with .Params.cozinhas }}<li><strong>Cozinha</strong>{{ range $i, $t := . }}{{ if $i }}, {{ end }}{{ partial "termo.html" (dict "valor" $t "tax" "cozinhas" "site" $.Site "link" true) }}{{ end }}</li>{{ end }}
@@ -30,6 +25,8 @@
   <div class="receita-corpo">
     {{ .Content }}
   </div>
+
+  {{ partial "galeria.html" . }}
 
   {{ with .Params.tags }}
   <footer class="receita-etiquetas">

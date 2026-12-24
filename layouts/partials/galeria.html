@@ -1,0 +1,24 @@
+{{- $fotos := slice -}}
+{{- with .Params.imagem -}}{{ $fotos = $fotos | append . }}{{- end -}}
+{{- range .Params.fotos -}}{{ $fotos = $fotos | append . }}{{- end -}}
+{{- with $fotos }}
+<section class="receita-fotos" aria-labelledby="titulo-fotografias">
+  <h2 id="titulo-fotografias">Fotografias</h2>
+  <ul class="galeria">
+    {{- range $i, $foto := . }}
+    {{- $thumb := partial "derivado.html" (dict "src" $foto "sufixo" "-thumb") -}}
+    {{- $usar := $foto -}}
+    {{- if fileExists (printf "receitas/%s" $thumb) -}}{{ $usar = $thumb }}{{- end -}}
+    {{- $alt := printf "%s — fotografia %d" $.Params.nome (add $i 1) -}}
+    {{- if eq $i 0 -}}
+      {{- with $.Params.imagem_alt -}}{{ $alt = . }}{{- else -}}{{ $alt = $.Params.nome }}{{- end -}}
+    {{- end }}
+    <li>
+      <a class="galeria-link" href="{{ $foto | relURL }}">
+        <img src="{{ $usar | relURL }}" alt="{{ $alt }}" loading="lazy">
+      </a>
+    </li>
+    {{- end }}
+  </ul>
+</section>
+{{- end }}

@@ -8,6 +8,14 @@
   data-tipo="{{ delimit $tiposSlug "," }}"
   data-cozinha="{{ delimit $cozinhasSlug "," }}"
   data-tags="{{ delimit $tagsSlug "," }}">
+  {{ with .Params.imagem }}
+  {{ $card := partial "derivado.html" (dict "src" . "sufixo" "-card") }}
+  {{ $usar := . }}
+  {{ if fileExists (printf "receitas/%s" $card) }}{{ $usar = $card }}{{ end }}
+  <a class="card-foto" href="{{ $.RelPermalink }}" tabindex="-1" aria-hidden="true">
+    <img src="{{ $usar | relURL }}" alt="" loading="lazy">
+  </a>
+  {{ end }}
   <a class="card-titulo" href="{{ .RelPermalink }}"><h2>{{ .Params.nome }}</h2></a>
   <p class="card-meta">
     {{ range .Params.tipos }}<span class="etiqueta">{{ partial "termo.html" (dict "valor" . "tax" "tipos" "site" $.Site "link" false) }}</span>{{ end }}

@@ -39,9 +39,3 @@ imagem_alt: Taça de gelado de amoras com mascarpone, rodeada de amoras frescas
 
 - Para um sabor mais intenso, utilizar mel da montanha.
 - Se as amoras já estiverem congeladas, pode saltar-se o passo 1 e começar diretamente no passo 2.
-
-## Fotografias
-
-Receita original:
-
-![Fotografia da receita original de gelado de amoras com mascarpone](imagens/gelado-amoras-mascarpone/02-receita-original.jpg)
