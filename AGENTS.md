@@ -266,4 +266,6 @@ hugo            # na raiz do projeto; gera public/
 - Não alterar título, subtítulo, tipografia ou a estrutura de taxonomias sem pedido
   explícito.
 - Não traduzir receitas para pt-BR nem usar vocabulário brasileiro.
+- Não incluir o equipamento no título da receita (ex.: «(Bimby)»): usar antes a
+  etiqueta `robô de cozinha` nas `tags`.
 - Não commitar `public/`, `resources/` nem `.hugo_build.lock`.

@@ -143,6 +143,7 @@ Usar sempre as unidades usuais em Portugal:
 4. **Preparação**: passos numerados, frases curtas e diretas, verbo no infinitivo ou imperativo.
 5. **Temperaturas**: usar Celsius (°C). Para forno, indicar também o nível se aplicável (ex: `180 °C, nível médio`).
 6. **Termos culinários**: usar termos como `alourar`, `refogar`, `cozer`, `assar`, `grelhar`, `estriar`, `desfiar`.
+7. **Equipamento**: não incluir no título da receita (ex.: «(Bimby)»); usar antes a etiqueta `robô de cozinha` nas `tags`.
 
 ## Organização de ficheiros
 
