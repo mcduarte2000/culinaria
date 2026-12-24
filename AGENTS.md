@@ -46,7 +46,7 @@ public/              # gerado pelo hugo; ignorado pelo git — nunca editar à m
 ```
 
 - As categorias **não** são pastas: são taxonomias do frontmatter (`tipos`,
-  `cozinhas`, `tags`). Não criar subpastas em `receitas/`.
+  `cozinhas`, `tags`, `livros`). Não criar subpastas em `receitas/`.
 - As imagens são servidas em `/imagens/...` através de um mount do `config.toml`
   (`receitas/imagens` → `static/imagens`). Referenciá-las como `imagens/<pasta>/<ficheiro>`.
 - `README.md` e `AGENTS.md` **não** vão para o site.
@@ -65,6 +65,7 @@ confeccao: 30 min
 repouso: 0 min        # opcional
 doses: 4
 tags: [carne, forno, tradicional]   # opcional
+livros: [Nome do livro]             # opcional — listagem por livro
 data: 2025-01-15      # opcional, AAAA-MM-DD
 imagem: imagens/nome-da-receita/prato.jpg  # opcional — foto principal (cartão + galeria)
 imagem_alt: Prato de carne no forno        # opcional — texto alternativo
@@ -120,6 +121,11 @@ Regras:
    **Não guardar fotografias de receitas originais por defeito** — só quando o
    utilizador o pedir explicitamente.
    Ver o workflow completo em «Fotografias — workflow por chat» abaixo.
+
+8. **Fonte e livros (opcional):** quando a receita vem de um livro, indicar o
+   título exato em `livros` no frontmatter e, na secção `## Fonte`, ligar esse
+   título à respetiva página `/livros/<slug>/`, que lista todas as receitas do
+   mesmo livro.
 
 ## Escrita (pt-PT, AO90)
 

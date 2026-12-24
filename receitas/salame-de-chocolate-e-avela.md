@@ -13,6 +13,8 @@ tags:
   - chocolate
   - avelãs
   - sem forno
+livros:
+  - Cozinha Vegetariana para Quem Quer Ser Saudável
 data: 2026-12-24
 imagem: imagens/salame-de-chocolate-e-avela/01-salame-de-chocolate-e-avela.jpg
 imagem_alt: Fatias de salame de chocolate com bolachas e avelãs sobre papel vegetal
@@ -43,4 +45,4 @@ Receita de um livro de cozinha saudável, que a apresenta como «rica em hidrato
 
 ## Fonte
 
-- Gabriela Oliveira, *Cozinha Vegetariana para Quem Quer Ser Saudável*, Arte Plural Edições, ISBN 978-989-6920-94-4.
+- Gabriela Oliveira, [*Cozinha Vegetariana para Quem Quer Ser Saudável*](/livros/cozinha-vegetariana-para-quem-quer-ser-saudavel/), Arte Plural Edições, ISBN 978-989-6920-94-4.

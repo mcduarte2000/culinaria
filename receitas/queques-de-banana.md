@@ -12,6 +12,8 @@ tags:
   - queques
   - banana
   - lanche
+livros:
+  - The Food Processor Bible
 data: 2026-12-24
 ---
 
@@ -43,4 +45,4 @@ Receita de um livro de processador de cozinha, originalmente em inglês, com as 
 
 ## Fonte
 
-- Norene Gilletz, *The Food Processor Bible*, Whitecap Books, ISBN 1-55285-211-3.
+- Norene Gilletz, [*The Food Processor Bible*](/livros/the-food-processor-bible/), Whitecap Books, ISBN 1-55285-211-3.

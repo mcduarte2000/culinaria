@@ -1,9 +1,9 @@
 {{ define "main" }}
-{{ $nomesTax := dict "tipos" "Tipos de prato" "cozinhas" "Cozinhas" "tags" "Etiquetas" }}
+{{ $nomesTax := dict "tipos" "Tipos de prato" "cozinhas" "Cozinhas" "tags" "Etiquetas" "livros" "Livros" }}
 <section class="listagem">
 {{ if eq .Kind "term" }}
   {{/* Página de um termo (ex.: /tipos/massa/): lista as receitas do termo. */}}
-  <h1>{{ partial "termo.html" (dict "valor" .Title "tax" "" "site" $.Site "link" false) }}</h1>
+  {{ $plural := .Data.Plural | default .Type }}<h1>{{ if eq $plural "livros" }}{{ partial "titulo-livro.html" . }}{{ else }}{{ partial "termo.html" (dict "valor" .Title "tax" "" "site" $.Site "link" false) }}{{ end }}</h1>
   <p class="contador">{{ len .Pages }} {{ if eq (len .Pages) 1 }}receita{{ else }}receitas{{ end }}</p>
   <div class="grelha">
     {{ range sort .Pages "Params.nome" "asc" }}
@@ -16,7 +16,7 @@
   <h1>{{ index $nomesTax $plural | default .Title }}</h1>
   <ul class="termos">
     {{ range $nome, $value := .Data.Terms }}
-    <li><a href="{{ $value.Page.RelPermalink }}">{{ partial "termo.html" (dict "valor" $nome "tax" "" "site" $.Site "link" false) }}</a> <span class="contagem">{{ $value.Count }}</span></li>
+    <li><a href="{{ $value.Page.RelPermalink }}">{{ if eq $plural "livros" }}{{ partial "titulo-livro.html" $value.Page }}{{ else }}{{ partial "termo.html" (dict "valor" $nome "tax" "" "site" $.Site "link" false) }}{{ end }}</a> <span class="contagem">{{ $value.Count }}</span></li>
     {{ end }}
   </ul>
 {{ end }}
