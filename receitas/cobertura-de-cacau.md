@@ -23,9 +23,9 @@ Receita de um livro de processador de cozinha («chocolate cocoa frosting»), or
 
 - 120 g de açúcar em pó
 - 28 g de manteiga ou margarina amolecida
-- 2 colheres de sopa de cacau em pó
-- 2 colheres de sopa de leite, leite de soja ou água quente
-- ½ colher de chá de essência de baunilha
+- 2 colheres de sopa de cacau em pó (≈10 g)
+- 2 colheres de sopa de leite, leite de soja ou água quente (30 ml)
+- ½ colher de chá de essência de baunilha (≈2,5 g)
 - 1 pitada de sal
 
 ## Preparação

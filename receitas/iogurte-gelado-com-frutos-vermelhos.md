@@ -25,9 +25,9 @@ imagem_alt: Bola de iogurte gelado com frutos vermelhos, de cor rosada, servida 
 
 - 500 g de iogurte grego
 - 300 g de frutos vermelhos
-- 4 colheres de sopa de mel
-- 1 colher de sopa de sumo de limão
-- 1 colher de chá de essência de baunilha
+- 4 colheres de sopa de mel (≈84 g)
+- 1 colher de sopa de sumo de limão (15 ml)
+- 1 colher de chá de essência de baunilha (≈5 g)
 
 ## Preparação
 

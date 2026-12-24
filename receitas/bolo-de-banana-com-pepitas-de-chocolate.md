@@ -23,7 +23,7 @@ imagem_alt: Bolo de banana com pepitas de chocolate fatiado sobre papel vegetal,
 ## Ingredientes
 
 - 180 g de farinha
-- 2 colheres de chá de fermento em pó
+- 2 colheres de chá de fermento em pó (≈8 g)
 - 1 pitada de sal
 - 60 g de manteiga amolecida
 - 180 g de açúcar

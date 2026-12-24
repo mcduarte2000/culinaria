@@ -20,10 +20,10 @@ data: 2015-11-01
 
 - 500 g de ervilhas
 - 2 batatas pequenas
-- 2 colheres de sopa de hortelã picada
+- 2 colheres de sopa de hortelã picada (≈8 g)
 - 1 dente de alho ralado
 - um quarto de cebola ralada
-- 2 colheres de sopa de manteiga
+- 2 colheres de sopa de manteiga (≈28 g)
 - sal q.b.
 - pimenta branca q.b.
 - leite q.b.

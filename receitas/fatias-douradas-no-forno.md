@@ -26,11 +26,11 @@ Fatias douradas assadas no forno em vez de fritas, uma alternativa mais leve que
 - 1 pacote de pão de forma (cerca de 12 fatias), de preferência do dia anterior
 - 5 dl de leite
 - 3 ovos
-- 3 colheres de sopa de açúcar
-- 1 colher de chá de canela em pó
-- 1 colher de chá de extrato de baunilha (opcional)
+- 3 colheres de sopa de açúcar (≈36 g)
+- 1 colher de chá de canela em pó (≈2,5 g)
+- 1 colher de chá de extrato de baunilha (≈5 g, opcional)
 - casca de limão ou 1 pau de canela para aromatizar o leite (opcional)
-- 2 colheres de sopa de manteiga
+- 2 colheres de sopa de manteiga (≈28 g)
 - açúcar e canela para polvilhar (ou mel)
 - 1 pitada de sal
 

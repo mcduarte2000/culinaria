@@ -27,8 +27,8 @@ Receita de um livro de processador de cozinha («best coffee cake»), originalme
 
 - 90 g de nozes-pecã ou amêndoas
 - 110 g de açúcar mascavado compactado
-- 2 colheres de chá de canela em pó
-- 1 colher de sopa de cacau em pó
+- 2 colheres de chá de canela em pó (≈5 g)
+- 1 colher de sopa de cacau em pó (≈5 g)
 - 170 g de pepitas de chocolate
 
 ### Massa
@@ -36,11 +36,11 @@ Receita de um livro de processador de cozinha («best coffee cake»), originalme
 - 85 g de manteiga ou margarina
 - 200 g de açúcar
 - 2 ovos
-- 1 colher de chá de essência de baunilha
-- 1 colher de chá de bicarbonato de sódio
+- 1 colher de chá de essência de baunilha (≈5 g)
+- 1 colher de chá de bicarbonato de sódio (≈5 g)
 - 240 ml de natas azedas ou iogurte natural
 - 160 g de farinha
-- 1½ colheres de chá de fermento em pó
+- 1½ colheres de chá de fermento em pó (≈6 g)
 
 ## Preparação
 

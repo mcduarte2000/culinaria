@@ -22,7 +22,7 @@ data: 2014-07-27
 ## Ingredientes
 
 - 1500 g de água
-- 1 colher de chá de sal
+- 1 colher de chá de sal (≈6 g)
 - 250 g de massa de cuscuz seca
 - 1 cebola
 - 2 dentes de alho
@@ -32,7 +32,7 @@ data: 2014-07-27
 - 300 g de cogumelos laminados
 - 1 caldo de legumes
 - 30 g de vinho branco
-- meia colher de chá de orégãos
+- meia colher de chá de orégãos (≈0,5 g)
 
 ## Preparação
 

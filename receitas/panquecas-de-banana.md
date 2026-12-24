@@ -22,14 +22,14 @@ data: 2015-07-29
 
 - 1 banana madura
 - 2 ovos
-- meia colher de chá de canela
+- meia colher de chá de canela (≈1 g)
 - um pouco de azeite ou manteiga (para untar)
 
 ## Preparação
 
 1. Misturar os ovos, a banana e a canela com a varinha mágica, até obter uma mistura homogénea.
 2. Colocar um pouco de gordura numa frigideira antiaderente e aquecer em temperatura média.
-3. Colocar duas colheres de sopa da mistura na frigideira e cozinhar cerca de 1 minuto e meio de cada lado.
+3. Colocar duas colheres de sopa da mistura (30 ml) na frigideira e cozinhar cerca de 1 minuto e meio de cada lado.
 
 ## Notas
 

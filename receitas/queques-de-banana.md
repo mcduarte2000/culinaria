@@ -23,12 +23,12 @@ Receita de um livro de processador de cozinha, originalmente em inglês, com as 
 
 - 113 g de margarina ou manteiga, em pedaços
 - 2 ovos (ou 1 ovo e 2 claras)
-- 1 colher de chá de essência de baunilha
+- 1 colher de chá de essência de baunilha (≈5 g)
 - 250 g de açúcar
 - 1 banana média
-- 1 colher de chá de bicarbonato de sódio
-- 180 ml de leitelho (ou 2 colheres de chá de sumo de limão com leite até perfazer 180 ml)
-- 1 colher de chá de fermento em pó
+- 1 colher de chá de bicarbonato de sódio (≈5 g)
+- 180 ml de leitelho (ou 2 colheres de chá de sumo de limão, 10 ml, com leite até perfazer 180 ml)
+- 1 colher de chá de fermento em pó (≈4 g)
 - 240 g de farinha
 
 ## Preparação

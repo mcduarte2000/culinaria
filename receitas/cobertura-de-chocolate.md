@@ -23,8 +23,8 @@ Receita de um livro de processador de cozinha («chocolate frosting»), original
 - 28 g de chocolate sem açúcar (100% cacau), derretido e arrefecido
 - 57 g de manteiga ou margarina amolecida
 - 180 g de açúcar em pó
-- 2 a 3 colheres de sopa de natas, leite, natas azedas ou água a ferver
-- ½ colher de chá de essência de baunilha
+- 2 a 3 colheres de sopa de natas, leite, natas azedas ou água a ferver (30 a 45 ml)
+- ½ colher de chá de essência de baunilha (≈2,5 g)
 
 ## Preparação
 
@@ -33,8 +33,8 @@ Receita de um livro de processador de cozinha («chocolate frosting»), original
 ## Notas
 
 - Congela bem.
-- Para uma cobertura «Rocky Road», envelope ½ chávena de nozes picadas e 1 chávena de marshmallows miniatura (ou cortados) na cobertura pronta.
-- Para uma cobertura de chocolate com hortelã, substituir a essência de baunilha por ½ colher de chá de essência de hortelã-pimenta.
+- Para uma cobertura «Rocky Road», envelope ½ chávena de nozes picadas (≈60 g) e 1 chávena de marshmallows miniatura ou cortados (≈50 g) na cobertura pronta.
+- Para uma cobertura de chocolate com hortelã, substituir a essência de baunilha por ½ colher de chá de essência de hortelã-pimenta (≈2,5 g).
 
 ## Fonte
 

@@ -25,7 +25,7 @@ imagem_alt: Taça de gelado de amoras com mascarpone, rodeada de amoras frescas
 
 - 300 g de amoras frescas ou congeladas
 - 50 g de açúcar amarelo
-- 2 colheres de sopa de mel
+- 2 colheres de sopa de mel (≈42 g)
 - 100 g de mascarpone
 
 ## Preparação

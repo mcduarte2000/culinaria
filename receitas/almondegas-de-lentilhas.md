@@ -25,19 +25,19 @@ Receita de um livro de cozinha saudável, que a apresenta como «rica em proteí
 
 ### Almôndegas
 
-- 1 chávena de lentilhas vermelhas
-- 1 chávena de água
+- 1 chávena de lentilhas vermelhas (≈190 g)
+- 1 chávena de água (240 ml)
 - 1 talo de alho-francês
 - 1 beringela ou 250 g de cogumelos
 - 1 cebola
 - 2 dentes de alho
 - 1 tira de pimento vermelho
 - 1 cenoura
-- 4 colheres de sopa de molho de tomate ou 1 tomate maduro picado
-- 1 colher de sopa de levedura de cerveja (opcional)
-- 1 colher de sopa de linhaça moída (opcional)
-- 1 colher de chá de manjericão em pó
-- 1 chávena de farinha de arroz ou de pão ralado sem glúten
+- 4 colheres de sopa de molho de tomate (60 ml) ou 1 tomate maduro picado
+- 1 colher de sopa de levedura de cerveja (≈5 g, opcional)
+- 1 colher de sopa de linhaça moída (≈7 g, opcional)
+- 1 colher de chá de manjericão em pó (≈1 g)
+- 1 chávena de farinha de arroz (≈160 g) ou de pão ralado sem glúten (≈100 g)
 - cominhos, açafrão-das-índias e pimenta preta q.b.
 - azeite e sal q.b.
 - coentros picados, para servir
@@ -53,7 +53,7 @@ Receita de um livro de cozinha saudável, que a apresenta como «rica em proteí
 
 ## Preparação
 
-1. Cozer as lentilhas em 1 chávena de água com sal, até absorverem a água; reservar.
+1. Cozer as lentilhas em 1 chávena de água (240 ml) com sal, até absorverem a água; reservar.
 2. Cortar o alho-francês em juliana, picar a beringela, a cebola, o alho e o pimento, e ralar a cenoura.
 3. Levar ao lume uma frigideira antiaderente com um fio de azeite e refogar o alho e a cebola. Juntar o alho-francês, a beringela, o pimento, a cenoura e o molho de tomate; saltear alguns minutos até amaciarem. Misturar as lentilhas, a levedura de cerveja e a linhaça; temperar com sal, manjericão, uma pitada de cominhos, açafrão-das-índias e pimenta preta.
 4. Triturar grosseiramente com a varinha mágica. Adicionar a farinha e mexer bem; retirar colheradas de massa e moldar as almôndegas com as mãos. Se necessário, juntar um pouco mais de farinha ou de azeite.

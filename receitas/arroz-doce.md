@@ -19,7 +19,7 @@ data: 2015-03-07
 ## Ingredientes
 
 - 125 g de arroz
-- 1 colher de sopa de manteiga
+- 1 colher de sopa de manteiga (≈14 g)
 - 150 g de açúcar
 - 7,5 dl de leite
 - 3 gemas

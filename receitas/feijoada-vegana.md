@@ -30,7 +30,7 @@ Adaptação vegetariana da feijoada tradicional, desenvolvida numa sessão prát
 - 2 cebolas médias, picadas
 - 4 dentes de alho, picados
 - 1 dl de azeite (ou óleo)
-- 2 colheres de sopa de polpa de tomate concentrada
+- 2 colheres de sopa de polpa de tomate concentrada (≈32 g)
 - 1 l de caldo de legumes (aproximadamente)
 - 2 folhas de louro
 - cominho q.b.
@@ -71,7 +71,7 @@ Adaptação vegetariana da feijoada tradicional, desenvolvida numa sessão prát
 
 ## Notas
 
-- O sabor de «carne» vem de três fontes: a reação de Maillard nos dourados, o umami (tomate concentrado, soja, cogumelos) e, opcionalmente, 1 colher de café de fumo líquido.
+- O sabor de «carne» vem de três fontes: a reação de Maillard nos dourados, o umami (tomate concentrado, soja, cogumelos) e, opcionalmente, 1 colher de café de fumo líquido (≈2,5 ml).
 - O feijão de conserva dispensa demolho; o corpo do molho vem do refogado e do feijão esmagado.
 - A couve deve ser sempre salteada em azeite com alho, ou adicionada no fim da cozedura, nunca cozida em água.
 - O arroz branco completa a proteína do feijão, tornando a refeição nutricionalmente equilibrada.

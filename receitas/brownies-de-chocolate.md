@@ -24,12 +24,12 @@ Receita de um livro de processador de cozinha («basic brownies»), originalment
 
 - 76 g de manteiga ou margarina
 - 133 g de açúcar
-- 2 colheres de sopa de água
+- 2 colheres de sopa de água (30 ml)
 - 170 g de pepitas de chocolate
 - 2 ovos
 - 90 g de farinha
-- ½ colher de chá de fermento em pó
-- 1 colher de chá de essência de baunilha ou de hortelã-pimenta
+- ½ colher de chá de fermento em pó (≈2 g)
+- 1 colher de chá de essência de baunilha ou de hortelã-pimenta (≈5 g)
 - 90 g de nozes
 - [cobertura de chocolate](cobertura-de-chocolate.md) e nozes picadas, para cobrir e polvilhar
 

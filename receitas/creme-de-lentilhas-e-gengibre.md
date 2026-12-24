@@ -24,10 +24,10 @@ Receita de um livro de cozinha saudável, que a apresenta como «rica em proteí
 
 ## Ingredientes
 
-- ½ chávena de lentilhas vermelhas
+- ½ chávena de lentilhas vermelhas (≈95 g)
 - 500 g de cenouras
 - 10 a 20 g de gengibre
-- 1 colher de chá de sal marinho
+- 1 colher de chá de sal marinho (≈6 g)
 - 750 ml de água
 - azeite q.b.
 - leite de coco e cebolinho picado, para servir

@@ -35,9 +35,9 @@ Lasanha vegetariana com camadas de molho de tomate caseiro, creme de ricotta com
 - 1 ovo
 - 1 limão (sumo)
 - 4 dentes de alho
-- 4 colheres de sopa de salsa picada
-- 1 colher de chá de orégãos secos
-- meia chávena de vinho branco
+- 4 colheres de sopa de salsa picada (≈16 g)
+- 1 colher de chá de orégãos secos (≈1 g)
+- meia chávena de vinho branco (120 ml)
 - queijo mozzarella ralado q.b.
 - azeite q.b.
 - sal q.b.
@@ -48,7 +48,7 @@ Lasanha vegetariana com camadas de molho de tomate caseiro, creme de ricotta com
 
 ### Molho de tomate
 
-1. Fazer o molho de tomate: juntar o tomate aos pedaços e a polpa de tomate com os orégãos secos, a salsa picada e 1 dente de alho esmagado. Juntar 1 colher de chá de sal e um quarto de colher de chá de pimenta. Triturar tudo até obter um creme.
+1. Fazer o molho de tomate: juntar o tomate aos pedaços e a polpa de tomate com os orégãos secos, a salsa picada e 1 dente de alho esmagado. Juntar 1 colher de chá de sal (≈6 g) e um quarto de colher de chá de pimenta (≈0,5 g). Triturar tudo até obter um creme.
 2. Picar a cebola e passá-la pelo azeite até amolecer.
 3. Juntar o molho de tomate à cebola e adicionar o vinho branco. Deixar ferver em lume brando até ficar com a consistência desejada.
 
@@ -56,7 +56,7 @@ Lasanha vegetariana com camadas de molho de tomate caseiro, creme de ricotta com
 
 4. Saltear 3 dentes de alho esmagados em azeite (cerca de 3 minutos).
 5. Juntar os espinafres ao alho e saltear durante 2 minutos. Reservar.
-6. Juntar a ricotta com 1 ovo, um quarto de colher de chá de noz-moscada, meia colher de chá de sal e o sumo de 1 limão. Misturar tudo.
+6. Juntar a ricotta com 1 ovo, um quarto de colher de chá de noz-moscada (≈0,5 g), meia colher de chá de sal (≈3 g) e o sumo de 1 limão. Misturar tudo.
 7. Juntar os espinafres reservados à ricotta.
 8. Misturar tudo e triturar a mistura até obter um creme.
 

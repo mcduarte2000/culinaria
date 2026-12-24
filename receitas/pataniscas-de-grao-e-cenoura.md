@@ -24,12 +24,12 @@ Receita de um livro de cozinha saudável, que a apresenta como «rica em proteí
 
 ## Ingredientes
 
-- 1 chávena de grão cozido
-- 6 colheres de sopa de amido de milho
-- 2 colheres de sopa de linhaça moída
-- 1 colher de sopa de levedura de cerveja
-- ½ colher de café de açafrão-das-índias
-- ½ chávena de água ou de caldo de cozer o grão
+- 1 chávena de grão cozido (≈160 g)
+- 6 colheres de sopa de amido de milho (≈48 g)
+- 2 colheres de sopa de linhaça moída (≈14 g)
+- 1 colher de sopa de levedura de cerveja (≈5 g)
+- ½ colher de café de açafrão-das-índias (≈1 g)
+- ½ chávena de água ou de caldo de cozer o grão (120 ml)
 - 1 cebola
 - ½ ramo de salsa
 - ½ ramo de coentros

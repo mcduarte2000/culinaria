@@ -27,21 +27,21 @@ data: 2016-06-19
 - 1 cenoura
 - 2 talos de aipo
 - 4 ramos de salsa
-- 2 colheres de sopa de azeite
+- 2 colheres de sopa de azeite (30 ml)
 - 225 g de carne de porco picada
 - 225 g de carne de vaca picada
-- meia chávena de vinho branco
-- meia colher de chá de cravo-da-índia em pó
+- meia chávena de vinho branco (125 ml)
+- meia colher de chá de cravo-da-índia em pó (≈1 g)
 - 2 folhas de louro
-- 5 colheres de sopa de concentrado de tomate diluído em um quarto de chávena de água
-- 1 chávena e meia de ervilhas
+- 5 colheres de sopa de concentrado de tomate diluído (75 ml) em um quarto de chávena de água (≈60 ml)
+- 1 chávena e meia de ervilhas (≈220 g)
 - sal q.b.
 - pimenta q.b.
 
 ### Molho creme
 
-- 3 colheres de sopa de manteiga
-- 3 colheres de sopa de farinha
+- 3 colheres de sopa de manteiga (≈42 g)
+- 3 colheres de sopa de farinha (≈23 g)
 - 3 chávenas de leite (cerca de 750 ml)
 - pimenta preta moída q.b.
 - noz-moscada moída q.b.
@@ -49,9 +49,9 @@ data: 2016-06-19
 ### Montagem
 
 - 450 g de anelletti (massa em forma de anéis pequenos)
-- 1 chávena de queijo Pecorino ou Parmigiano Reggiano ralado
-- 2 colheres de sopa de manteiga em pedacinhos
-- pão ralado tostado q.b. (cerca de meia chávena)
+- 1 chávena de queijo Pecorino ou Parmigiano Reggiano ralado (≈100 g)
+- 2 colheres de sopa de manteiga em pedacinhos (≈28 g)
+- pão ralado tostado q.b. (cerca de meia chávena, ≈50 g)
 
 ## Preparação
 
@@ -61,7 +61,7 @@ data: 2016-06-19
 4. Aumentar o lume e adicionar o vinho. Deixar evaporar quase totalmente.
 5. Adicionar o sal, a pimenta, o louro, o cravo e o concentrado de tomate diluído. Cozinhar destapado, em lume brando, durante 30 minutos. Juntar as ervilhas e reservar.
 6. Entretanto, fazer o molho creme: derreter a manteiga num tacho médio e mexer com a farinha até formar uma pasta. Adicionar o leite lentamente, batendo até ficar liso. Temperar com pimenta e noz-moscada.
-7. Combinar o ragù com o molho creme e reservar 1 chávena para deitar por cima no fim.
+7. Combinar o ragù com o molho creme e reservar 1 chávena (250 ml) para deitar por cima no fim.
 8. Cozer o anelletti muito al dente, cerca de 7 minutos (não cozer demasiado, pois vai novamente ao forno).
 9. Escorrer e combinar a massa com a mistura de ragù e molho creme. Transferir para a forma e espalhar por cima o molho reservado.
 10. Polvilhar com o queijo e distribuir os pedacinhos de manteiga.

@@ -22,10 +22,10 @@ data: 2015-10-11
 - 500 g de grão-de-bico
 - 1 dente de alho
 - 1 cebola pequena
-- 1 colher de chá e meia de cominhos
-- 1 colher de chá e meia de coentros
+- 1 colher de chá e meia de cominhos (≈3 g)
+- 1 colher de chá e meia de coentros (≈3 g)
 - farinha de aveia q.b.
-- 1 colher de chá de orégãos
+- 1 colher de chá de orégãos (≈1 g)
 - sal q.b.
 - pimenta q.b.
 - azeite q.b.

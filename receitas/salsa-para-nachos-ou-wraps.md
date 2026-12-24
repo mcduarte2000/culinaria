@@ -28,7 +28,7 @@ Salsa muito fresca que pode ser usada com nachos (para entrada) ou com tortilhas
 - 1 cebola roxa pequena (opcional)
 - 1 frasco de feijão encarnado, 540 g (peso líquido)
 - meio pimento vermelho
-- 1 colher de sopa de mel
+- 1 colher de sopa de mel (≈21 g)
 - 1 molho de coentros
 - sal q.b.
 - pimenta q.b.

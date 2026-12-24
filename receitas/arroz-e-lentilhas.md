@@ -35,4 +35,4 @@ data: 2015-07-12
 
 ## Notas
 
-- Para o arroz integral solto na panela de pressão, usar 1 chávena de arroz para 1 chávena e um quarto de água, durante 20 minutos (ver receita de arroz integral na panela de pressão).
+- Para o arroz integral solto na panela de pressão, usar 1 chávena de arroz (≈200 g) para 1 chávena e um quarto de água (250 ml), durante 20 minutos (ver receita de arroz integral na panela de pressão).

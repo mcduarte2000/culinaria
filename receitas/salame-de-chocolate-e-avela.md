@@ -26,13 +26,13 @@ Receita de um livro de cozinha saudável, que a apresenta como «rica em hidrato
 
 - 200 g de bolachas Maria (1 pacote)
 - 100 g de chocolate meio amargo (com 50% cacau)
-- ½ chávena de avelãs
-- 2 colheres de sopa de leite vegetal
-- 3 colheres de sopa de açúcar amarelo
-- 3 colheres de sopa de manteiga vegetal
-- 1 colher de café de extrato de baunilha (opcional)
-- 1 colher de sopa de linhaça moída
-- 2 colheres de sopa de água quente
+- ½ chávena de avelãs (≈65 g)
+- 2 colheres de sopa de leite vegetal (30 ml)
+- 3 colheres de sopa de açúcar amarelo (≈36 g)
+- 3 colheres de sopa de manteiga vegetal (≈42 g)
+- 1 colher de café de extrato de baunilha (≈2,5 g, opcional)
+- 1 colher de sopa de linhaça moída (≈7 g)
+- 2 colheres de sopa de água quente (30 ml)
 
 ## Preparação
 

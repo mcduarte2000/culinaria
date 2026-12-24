@@ -25,7 +25,7 @@ Receita de um livro de processador de cozinha («standard butter pastry»), orig
 - 115 g de manteiga congelada, em pedaços
 - 50 g de gordura vegetal congelada (shortening)
 - 240 g de farinha
-- ½ colher de chá de sal
+- ½ colher de chá de sal (≈3 g)
 - 120 ml de água gelada
 
 ## Preparação

@@ -22,12 +22,12 @@ Demolhar as lentilhas iguala o tempo de cozedura ao do arroz — o resultado é 
 
 ## Ingredientes
 
-- 1 chávena de lentilhas secas, demolhadas de um dia para o outro
-- 1 colher de sopa de azeite
+- 1 chávena de lentilhas secas, demolhadas de um dia para o outro (≈200 g)
+- 1 colher de sopa de azeite (15 ml)
 - 1 cebola média picada
 - 1 talo de aipo picado
-- 2 ramos de salsa, talos e folhas picados (cerca de 1 colher de sopa)
-- 1 chávena de arroz arbóreo
+- 2 ramos de salsa, talos e folhas picados (cerca de 1 colher de sopa, ≈4 g)
+- 1 chávena de arroz arbóreo (≈200 g)
 - 2 dentes de alho levemente esmagados
 - 750 ml de caldo de legumes (3 chávenas e um quarto)
 
