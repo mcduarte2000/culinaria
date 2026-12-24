@@ -91,3 +91,7 @@ Configuração no Cloudflare Pages:
 - **Publish directory**: `public`
 - **Environment variables**: `HUGO_VERSION` = `0.170.1`; `HUGO_BASEURL` = `https://receitas.miguelduarte.eu/`
 - **Custom domain**: `receitas.miguelduarte.eu` (CNAME `receitas` → `culinaria-az7.pages.dev`, com proxy)
+
+## Reconstrução do zero
+
+Para refazer o site (código, conteúdo e infraestrutura) a partir do Git, sem dados confidenciais, ver [docs/REBUILD.md](docs/REBUILD.md).

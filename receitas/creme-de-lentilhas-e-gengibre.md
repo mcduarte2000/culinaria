@@ -35,3 +35,7 @@ Receita de um livro de cozinha saudável, que a apresenta como «rica em proteí
 1. Lavar as lentilhas e escorrer; descascar as cenouras e cortar em rodelas; pelar o gengibre e cortá-lo da mesma forma.
 2. Colocar numa panela as lentilhas, a cenoura, o gengibre, o sal e a água. Levar a cozer durante cerca de 25 minutos. Apagar o lume, juntar um fio de azeite e triturar até obter um creme aveludado.
 3. Servir com um fio de leite de coco e cebolinho picado.
+
+## Fonte
+
+- Gabriela Oliveira, *Cozinha Vegetariana para Quem Quer Ser Saudável*, Arte Plural Edições, ISBN 978-989-6920-94-4.

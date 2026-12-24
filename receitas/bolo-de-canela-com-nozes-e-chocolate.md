@@ -50,3 +50,7 @@ Receita de um livro de processador de cozinha («best coffee cake»), originalme
 ## Notas
 
 - Congela bem.
+
+## Fonte
+
+- Norene Gilletz, *The Food Processor Bible*, Whitecap Books, ISBN 1-55285-211-3.
