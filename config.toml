@@ -13,7 +13,7 @@ disableKinds = ["RSS"]
   cozinha = "cozinhas"
 
 [params]
-  descricao = "Coleção pessoal de receitas de culinária"
+  descricao = "Receitas de culinária em português europeu: pratos vegetarianos, sopas, sobremesas e bolos, com ingredientes, tempos e passo a passo. As Receitas do Miguel."
 
 # As fotografias ficam em receitas/imagens/ (fonte única, versionada com as
 # receitas) e são servidas como ficheiros estáticos em /imagens/.

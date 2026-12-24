@@ -1,7 +1,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ .Params.nome | default .Title }} · {{ .Site.Title }}{{ end }}</title>
+<title>{{ if .IsHome }}{{ .Site.Title }} — Receitas de culinária em português{{ else }}{{ .Params.nome | default .Title }} · {{ .Site.Title }}{{ end }}</title>
 <meta name="description" content="{{ .Params.descricao | default .Site.Params.descricao }}">
+<link rel="canonical" href="{{ .Permalink }}">
+<meta property="og:type" content="{{ if .IsHome }}website{{ else }}article{{ end }}">
+<meta property="og:title" content="{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ .Params.nome | default .Title }}{{ end }}">
+<meta property="og:description" content="{{ .Params.descricao | default .Site.Params.descricao }}">
+<meta property="og:url" content="{{ .Permalink }}">
+<meta property="og:locale" content="pt_PT">
+<meta property="og:site_name" content="{{ .Site.Title }}">
+{{ if .IsHome }}{{ $ld := dict "@context" "https://schema.org" "@type" "WebSite" "name" .Site.Title "url" .Permalink "description" .Site.Params.descricao "inLanguage" "pt-PT" }}<script type="application/ld+json">{{ $ld | jsonify | safeJS }}</script>{{ end }}
 <script>
   // Aplica o tema antes de pintar, para evitar flash de tema errado.
   // Sem escolha manual guardada ('tema' em localStorage), o tema segue a HORA
