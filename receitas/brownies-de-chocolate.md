@@ -42,3 +42,7 @@ Receita de um livro de processador de cozinha («basic brownies»), originalment
 
 - Congela bem.
 - Para uma cobertura rápida de chocolate com hortelã, colocar pastilhas de chocolate com hortelã sobre os brownies assim que saem do forno e espalhar uniformemente com uma espátula, à medida que derretem.
+
+## Fonte
+
+- Norene Gilletz, *The Food Processor Bible*, Whitecap Books, ISBN 1-55285-211-3.

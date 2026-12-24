@@ -34,3 +34,7 @@ Receita de um livro de processador de cozinha («chocolate cocoa frosting»), or
 
 - Congela bem.
 - A receita pode dobrar-se para um bolo grande.
+
+## Fonte
+
+- Norene Gilletz, *The Food Processor Bible*, Whitecap Books, ISBN 1-55285-211-3.

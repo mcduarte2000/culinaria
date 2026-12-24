@@ -40,3 +40,7 @@ Receita de um livro de cozinha saudável, que a apresenta como «rica em hidrato
 4. À parte, misturar a linhaça com a água quente e mexer energicamente até formar uma goma. Deitar a goma da linhaça, o creme de chocolate e as avelãs na taça das bolachas e envolver bem, até obter uma massa pegajosa.
 5. Estender uma folha de papel de alumínio ou um pedaço de película aderente na bancada. Deitar a mistura ao longo da folha, cobrir e moldar em forma de rolo, pressionando com as mãos para que fique compacto.
 6. Levar ao frigorífico para solidificar durante, pelo menos, 6 horas. Servir cortado em fatias.
+
+## Fonte
+
+- Gabriela Oliveira, *Cozinha Vegetariana para Quem Quer Ser Saudável*, Arte Plural Edições, ISBN 978-989-6920-94-4.

@@ -33,3 +33,7 @@ Receita de um livro de processador de cozinha («chocolate frosting»), original
 - Congela bem.
 - Para uma cobertura «Rocky Road», envelope ½ chávena de nozes picadas e 1 chávena de marshmallows miniatura (ou cortados) na cobertura pronta.
 - Para uma cobertura de chocolate com hortelã, substituir a essência de baunilha por ½ colher de chá de essência de hortelã-pimenta.
+
+## Fonte
+
+- Norene Gilletz, *The Food Processor Bible*, Whitecap Books, ISBN 1-55285-211-3.

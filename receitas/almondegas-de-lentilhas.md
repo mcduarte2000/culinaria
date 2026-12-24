@@ -62,3 +62,7 @@ Receita de um livro de cozinha saudável, que a apresenta como «rica em proteí
 ## Notas
 
 - Pode moldar-se a massa em formato de rolo; nesse caso, levar ao forno durante 30 minutos, cortar em fatias e servir com o molho.
+
+## Fonte
+
+- Gabriela Oliveira, *Cozinha Vegetariana para Quem Quer Ser Saudável*, Arte Plural Edições, ISBN 978-989-6920-94-4.
