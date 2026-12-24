@@ -4,17 +4,21 @@
 <meta name="description" content="{{ .Params.descricao | default .Site.Params.descricao }}">
 <script>
   // Aplica o tema antes de pintar, para evitar flash de tema errado.
+  // Sem escolha manual guardada ('tema' em localStorage), o tema segue a HORA
+  // LOCAL do dispositivo: 08:00-20:00 claro, fora desse período escuro.
+  // A escolha manual do botão prevalece sobre o automático.
+  // Manter a lógica da hora sincronizada com static/js/tema.js.
   (function () {
     var t = null;
     try { t = localStorage.getItem('tema'); } catch (e) {}
     if (t !== 'dark' && t !== 'light') {
-      t = (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) ? 'dark' : 'light';
+      var h = new Date().getHours();
+      t = (h >= 8 && h < 20) ? 'light' : 'dark';
     }
     document.documentElement.dataset.theme = t;
   })();
 </script>
-<meta name="theme-color" content="#faf7f2" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#1d1a16" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#faf7f2">
 <link rel="preload" href="{{ "fonts/klee-one-latin-400.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{{ "css/fonts.css" | relURL }}">
 <link rel="stylesheet" href="{{ "css/style.css" | relURL }}">

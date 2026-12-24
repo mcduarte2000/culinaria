@@ -16,6 +16,22 @@ tarefas de receitas, em conjunto com este ficheiro).
   **«Coleção pessoal de receitas de culinária»**. Não alterar sem pedido explícito.
 - Tipografia: **Klee One**, self-hosted em `static/fonts/` (licença OFL). Não trocar.
 
+## Tema claro/escuro
+
+- **Automático pela hora local do dispositivo**: **08:00–20:00 tema claro**,
+  fora desse período **tema escuro**. A lógica está no script inline de
+  `layouts/partials/head.html` (anti-flash) e em `static/js/tema.js`
+  (reaplicado a cada minuto e ao voltar ao separador, mesmo com a página aberta).
+  Manter as duas sincronizadas.
+- O **botão de tema** (`#toggle-tema`) permite mudar manualmente, como antes:
+  a escolha fica em `localStorage` (chave `tema`) e **prevalece sobre o
+  automático**. Para voltar ao automático é preciso remover essa chave — não
+  há botão «auto» (pode ser adicionado se o utilizador pedir).
+- O `meta theme-color` é único e atualizado pelo JS consoante o tema
+  (`#faf7f2` claro / `#1d1a16` escuro).
+- Nota: o Hugo remove os comentários JS do script inline no HTML gerado; o
+  código funcional mantém-se.
+
 ## Mapa do repositório
 
 ```
