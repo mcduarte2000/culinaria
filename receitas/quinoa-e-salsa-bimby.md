@@ -1,5 +1,5 @@
 ---
-nome: Quinoa e Salsa (Bimby)
+nome: Quinoa e Salsa
 descricao: Salada fresca de quinoa com a salsa de tomate e feijão encarnado, para servir como salada ou em wraps. Receita do blogue Bimby Vegetariana.
 tipos: [Salada]
 cozinhas: [Portuguesa]
@@ -10,7 +10,7 @@ doses: 4
 tags:
   - vegetariano
   - vegano
-  - bimby
+  - robô de cozinha
   - quinoa
   - salada
   - wraps

@@ -16,6 +16,8 @@ tags:
   - forno
   - fotos
 data: 2016-06-12
+imagem: imagens/lasanha-espinafres/07-fatia-closeup.jpg
+imagem_alt: Pormenor de uma fatia de lasanha de espinafres com ricotta
 ---
 
 Lasanha vegetariana com camadas de molho de tomate caseiro, creme de ricotta com espinafres e folhas de lasanha, gratinada com mozzarella no forno. Receita original do blogue *Uma Vida para Dois*, adaptada de [Pinch of Yum](http://pinchofyum.com/skinny-spinach-lasagna). As fotografias do passo a passo são da autoria do blogue.

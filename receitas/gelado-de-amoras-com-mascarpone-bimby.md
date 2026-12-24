@@ -1,5 +1,5 @@
 ---
-nome: Gelado de Amoras com Mascarpone (Bimby)
+nome: Gelado de Amoras com Mascarpone
 descricao: Gelado rápido de amoras com mascarpone, preparado na Bimby com fruta congelada, mel e açúcar amarelo. Sem necessidade de máquina de gelados.
 tipos: [Sobremesa]
 cozinhas: [Italiana]
@@ -9,7 +9,7 @@ confeccao: 0 min
 repouso: 8 h
 doses: 4
 tags:
-  - bimby
+  - robô de cozinha
   - gelado
   - amoras
   - mascarpone
