@@ -38,7 +38,7 @@ tags:
   - forno
   - tradicional
 data: 2025-01-15
-imagem: imagens/nome-da-receita/prato.jpg  # opcional — destaque no topo
+imagem: imagens/nome-da-receita/prato.jpg  # opcional — foto principal (cartão + galeria)
 imagem_alt: Prato de carne no forno        # opcional — texto alternativo
 ---
 
@@ -79,10 +79,13 @@ imagem_alt: Prato de carne no forno        # opcional — texto alternativo
 (com `<slug>` = nome do ficheiro da receita), com nomes em kebab-case sem acentos
 e numerados (`01-...`, `02-...`), em JPEG com o lado maior ≤ 1600 px e **sem
 EXIF/GPS**. A **primeira** foto define-se no frontmatter (`imagem:` + `imagem_alt`)
-como destaque no topo e **não se repete no corpo**; fotos adicionais (ex.: da
-receita original) referenciam-se numa secção `## Fotografias` no fim do corpo.
-Em ambiente local, usar `scripts/otimizar-foto.sh <foto> <slug> <nome>` para
-converter e optimizar.
+e é usada no **cartão da home** e na **galeria «Fotografias»** no fim da página
+(miniaturas clicáveis com lightbox, geradas pelo template); **não se repete no
+corpo**. Mais fotos entram em `fotos:` (lista no frontmatter). Em ambiente local,
+usar `scripts/otimizar-foto.sh <foto> <slug> <nome>` e depois
+`scripts/gerar-derivados.sh <imagem>` (cria `-card.jpg` e `-thumb.jpg`; na falta
+delas os templates recorrem à original). **Não guardar fotografias de receitas
+originais por defeito** — só quando o utilizador o pedir explicitamente.
 
 ## Campos do frontmatter
 
@@ -99,8 +102,9 @@ converter e optimizar.
 | `doses` | Sim | Número de doses | `2`, `4`, `6`, `8` |
 | `tags` | Não | Lista de etiquetas | `carne`, `peixe`, `vegetariano`, `forno`, `grelhado`, `tradicional`, `rápido`, `festa` |
 | `data` | Não | Data de criação (YYYY-MM-DD) | `2025-01-15` |
-| `imagem` | Não | Foto de destaque no topo (em `receitas/imagens/<slug>/`) | `imagens/humus/prato.jpg` |
-| `imagem_alt` | Não | Texto alternativo da imagem de destaque | `Taça de humus com azeite` |
+| `imagem` | Não | Foto principal: cartão da home e galeria (em `receitas/imagens/<slug>/`) | `imagens/humus/prato.jpg` |
+| `imagem_alt` | Não | Texto alternativo da foto principal | `Taça de humus com azeite` |
+| `fotos` | Não | Fotos adicionais da galeria, em lista | `[imagens/humus/detalhe.jpg]` |
 
 ## Unidades de medida (pt-PT)
 

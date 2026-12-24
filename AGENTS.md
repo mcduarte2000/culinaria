@@ -23,7 +23,7 @@ receitas/            # uma receita por ficheiro .md, lista PLANA (sem subpastas)
 receitas/imagens/    # fotografias das receitas (fonte única, versionada)
 layouts/             # templates Hugo próprios (single.html, index.html, partials/)
 static/              # CSS, fontes Klee One, javascript
-scripts/             # utilitários (otimizar-foto.sh, para fotografias)
+scripts/             # utilitários de imagem (otimizar-foto.sh, gerar-derivados.sh)
 skills/receitas-culinaria/  # cópia de referência VERSIONADA da skill global
 config.toml          # contentDir = "receitas", taxonomias, mounts, removePathAccents
 public/              # gerado pelo hugo; ignorado pelo git — nunca editar à mão
@@ -50,7 +50,7 @@ repouso: 0 min        # opcional
 doses: 4
 tags: [carne, forno, tradicional]   # opcional
 data: 2025-01-15      # opcional, AAAA-MM-DD
-imagem: imagens/nome-da-receita/prato.jpg  # opcional — destaque no topo
+imagem: imagens/nome-da-receita/prato.jpg  # opcional — foto principal (cartão + galeria)
 imagem_alt: Prato de carne no forno        # opcional — texto alternativo
 ---
 
@@ -91,10 +91,15 @@ Regras:
 6. **Unidades portuguesas apenas:** `g`, `kg`, `ml`, `dl`, `l`, `colher de sopa`,
    `colher de chá`, `colher de café`, `chávena`, `pitada`, `dente`, `folha`, `ramo`,
    `fatia`, `lata`, `pacote`, `cubo`, `fio`, `q.b.`. **Nunca** `cups`, `oz`, `tbsp`.
-7. **Fotografia de destaque (opcional):** `imagem: imagens/<slug>/<ficheiro>.jpg`
-   mostra a foto no topo da página (entre a descrição e a caixa de metadados);
-   `imagem_alt` define o texto alternativo (por defeito, o nome da receita).
-   O caminho é relativo a `/imagens/` e o template gera o URL absoluto.
+7. **Fotografias (opcional):** `imagem: imagens/<slug>/<ficheiro>.jpg` define a
+   **foto principal** da receita — aparece no **cartão da home** e como primeira
+   miniatura da **galeria «Fotografias»** no fim da página (clicável; abre em
+   tamanho real com lightbox). `imagem_alt` define o texto alternativo (por
+   defeito, o nome da receita). `fotos:` (lista no frontmatter) adiciona mais
+   fotos à galeria. As derivadas `-card.jpg` (640 px) e `-thumb.jpg` (400 px)
+   geram-se com `scripts/gerar-derivados.sh`; se não existirem, os templates
+   recorrem à original. **Não guardar fotografias de receitas originais por
+   defeito** — só quando o utilizador o pedir explicitamente.
    Ver o workflow completo em «Fotografias — workflow por chat» abaixo.
 
 ## Escrita (pt-PT, AO90)
@@ -117,23 +122,29 @@ como ficheiros locais) e pede para as adicionar a uma receita. Procedimentos:
    `.md` com a estrutura obrigatória acima. Ao extrair texto de uma fotografia
    (visão ou OCR), **nunca inventar ingredientes ou passos**: se a leitura for
    duvidosa, assinalar como por rever e pedir confirmação ao utilizador.
-2. **Otimizar as imagens** com o script (JPEG, lado maior ≤ 1600 px, qualidade
+2. **Otimizar as imagens** com os scripts (JPEG, lado maior ≤ 1600 px, qualidade
    85, orientação corrigida, EXIF/GPS removidos):
    ```bash
    scripts/otimizar-foto.sh <caminho-da-foto> <slug-da-receita> <nome>
+   scripts/gerar-derivados.sh receitas/imagens/<slug>/<nome>.jpg
    ```
-   Destino: `receitas/imagens/<slug>/`. O script **nunca sobr-escreve** ficheiros
-   existentes (cria `-2`, `-3`, ...). Requer ImageMagick (`magick`, lê HEIC de
-   iPhone); na falta dele, `sips` no macOS, com aviso sobre metadados.
+   Destino: `receitas/imagens/<slug>/`. O primeiro script **nunca sobr-escreve**
+   ficheiros existentes (cria `-2`, `-3`, ...); o segundo gera as derivadas
+   `-card.jpg` (640 px, cartão da home) e `-thumb.jpg` (400 px, galeria).
+   Requerem ImageMagick (`magick`, lê HEIC de iPhone).
 3. **Integrar na receita.** A **primeira** foto vai para o frontmatter:
-   `imagem: imagens/<slug>/<nome>.jpg` (destaque no topo) e, quando útil,
-   `imagem_alt`. Fotos adicionais podem ir numa secção `## Fotografias` no fim
-   do corpo, em Markdown normal: `![](imagens/<slug>/<nome>.jpg)`.
+   `imagem: imagens/<slug>/<nome>.jpg` (cartão da home + primeira da galeria) e,
+   quando útil, `imagem_alt`. Fotos adicionais vão em `fotos:` (lista no
+   frontmatter). A galeria «Fotografias», com miniaturas clicáveis e lightbox,
+   é gerada **pelo template** — não escrever secção de fotos à mão no corpo.
 4. **Verificar e publicar.** Correr `hugo`, confirmar que a imagem existe em
    `public/imagens/...` e que a página mantém exatamente 1 `<h1>`; depois commit
    + push nos **dois** remotos e verificação de hashes (secção «Git»).
 5. **Privacidade:** nunca publicar imagens com EXIF/GPS (o script remove-os com
    ImageMagick) nem fotografias de pessoas sem autorização.
+6. **Fotografias de receitas originais (papel/ecrã):** por defeito **não guardar**
+   nem referenciar; eliminar as que existam quando o utilizador o pedir. Só
+   guardar quando ele o disser explicitamente.
 
 ## Sessões cloud — formato de entrada
 
@@ -147,17 +158,19 @@ Formato **obrigatório** das entradas cloud:
 
 - `.md` em `receitas/` com o frontmatter completo e a estrutura deste ficheiro
   (sem `# Nome` nem descrição no corpo; o corpo começa em `## Ingredientes`).
-- **Foto de destaque:** a primeira foto vai no frontmatter —
-  `imagem: imagens/<slug>/<ficheiro>.jpg` — com `imagem_alt` descritivo. **Não**
-  a repetir no corpo.
-- **Fotos adicionais** (ex.: fotografia da receita original): guardadas em
-  `receitas/imagens/<slug>/` e referenciadas numa secção `## Fotografias` no fim
-  do corpo, com texto que explique o que cada uma mostra.
+- **Foto principal:** a primeira foto vai no frontmatter —
+  `imagem: imagens/<slug>/<ficheiro>.jpg` — com `imagem_alt` descritivo; é usada
+  no cartão da home e na galeria «Fotografias» (gerada pelo template). **Não** a
+  repetir no corpo.
+- **Fotos adicionais:** em `fotos:` (lista no frontmatter), guardadas em
+  `receitas/imagens/<slug>/`. **Fotografias de receitas originais (papel/ecrã):**
+  por defeito **não guardar** — só quando o utilizador o pedir explicitamente.
 - Nomes de ficheiros em **kebab-case sem acentos**, numerados (`01-...`, `02-...`);
   o `<slug>` é o nome do ficheiro da receita.
-- Imagens em **JPEG**, lado maior ≤ 1600 px, qualidade ~85, **sem EXIF/GPS**.
-  Se a sessão cloud não conseguir optimizar as imagens, **sinalizar isso na
-  resposta final** para serem tratadas em casa com `scripts/otimizar-foto.sh`.
+- Imagens em **JPEG**, lado maior ≤ 1600 px, qualidade ~85, **sem EXIF/GPS**;
+  derivadas `-card`/`-thumb` com `scripts/gerar-derivados.sh` quando possível.
+  Se a sessão cloud não conseguir optimizar as imagens nem gerar as derivadas,
+  **sinalizar isso na resposta final** para ser tratado em casa.
 - Ao extrair texto de fotografias, **nunca inventar** ingredientes ou passos;
   leitura duvidosa → assinalar como por rever e pedir confirmação.
 - Antes de push: `git pull github main` (outras sessões podem ter publicado).
