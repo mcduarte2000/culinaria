@@ -126,6 +126,9 @@ Regras:
    título exato em `livros` no frontmatter e, na secção `## Fonte`, ligar esse
    título à respetiva página `/livros/<slug>/`, que lista todas as receitas do
    mesmo livro.
+9. **Fontes web:** quando a receita vem de um site, indicar a fonte na secção
+   `## Fontes`, com ligação e data de acesso, no formato
+   `- Receita do [Nome do site](URL), por <autor ou equipa>, acedido a DD/MM/AAAA.`
 
 ## Escrita (pt-PT, AO90)
 

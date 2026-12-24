@@ -17,8 +17,6 @@ imagem: imagens/panquecas/01-panquecas.jpg
 imagem_alt: Torre de panquecas com mel a escorrer e frutos vermelhos, num prato azul-turquesa
 ---
 
-Receita do [Pingo Doce](https://www.pingodoce.pt/receitas/panquecas/), por Equipa Pingo Doce, acedido a 24/12/2026. O site indica 30 minutos no total; a divisão entre preparação e confeção é estimada.
-
 ## Ingredientes
 
 - 150 g de farinha
@@ -35,3 +33,7 @@ Receita do [Pingo Doce](https://www.pingodoce.pt/receitas/panquecas/), por Equip
 2. Numa frigideira antiaderente, em lume brando, derreter a manteiga. Verter uma colher de sopa de massa na frigideira e espalhar ligeiramente.
 3. Quando a parte de cima da panqueca começar a formar pequenas bolhas, virá-la com a ajuda de uma espátula. Repetir até acabar a massa, adicionando manteiga na frigideira sempre que necessário.
 4. Servir as panquecas acabadas de fazer com mel e frutos vermelhos.
+
+## Fontes
+
+- Receita do [Pingo Doce](https://www.pingodoce.pt/receitas/panquecas/), por Equipa Pingo Doce, acedido a 24/12/2026.
