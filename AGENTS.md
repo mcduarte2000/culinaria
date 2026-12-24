@@ -23,6 +23,7 @@ receitas/            # uma receita por ficheiro .md, lista PLANA (sem subpastas)
 receitas/imagens/    # fotografias das receitas (fonte única, versionada)
 layouts/             # templates Hugo próprios (single.html, index.html, partials/)
 static/              # CSS, fontes Klee One, javascript
+scripts/             # utilitários (otimizar-foto.sh, para fotografias)
 skills/receitas-culinaria/  # cópia de referência VERSIONADA da skill global
 config.toml          # contentDir = "receitas", taxonomias, mounts, removePathAccents
 public/              # gerado pelo hugo; ignorado pelo git — nunca editar à mão
@@ -49,6 +50,8 @@ repouso: 0 min        # opcional
 doses: 4
 tags: [carne, forno, tradicional]   # opcional
 data: 2025-01-15      # opcional, AAAA-MM-DD
+imagem: imagens/nome-da-receita/prato.jpg  # opcional — destaque no topo
+imagem_alt: Prato de carne no forno        # opcional — texto alternativo
 ---
 
 ## Ingredientes
@@ -88,6 +91,11 @@ Regras:
 6. **Unidades portuguesas apenas:** `g`, `kg`, `ml`, `dl`, `l`, `colher de sopa`,
    `colher de chá`, `colher de café`, `chávena`, `pitada`, `dente`, `folha`, `ramo`,
    `fatia`, `lata`, `pacote`, `cubo`, `fio`, `q.b.`. **Nunca** `cups`, `oz`, `tbsp`.
+7. **Fotografia de destaque (opcional):** `imagem: imagens/<slug>/<ficheiro>.jpg`
+   mostra a foto no topo da página (entre a descrição e a caixa de metadados);
+   `imagem_alt` define o texto alternativo (por defeito, o nome da receita).
+   O caminho é relativo a `/imagens/` e o template gera o URL absoluto.
+   Ver o workflow completo em «Fotografias — workflow por chat» abaixo.
 
 ## Escrita (pt-PT, AO90)
 
@@ -98,7 +106,36 @@ Regras:
 - Se a skill `escrita-pt-pt` estiver disponível, carregá-la antes de escrever ou
   rever texto em português.
 
-## Git — sincronização OBLIGATÓRIA com os dois remotos
+## Fotografias — workflow por chat
+
+O utilizador envia fotografias diretamente no chat (anexos, que ficam acessíveis
+como ficheiros locais) e pede para as adicionar a uma receita. Procedimentos:
+
+1. **Identificar a receita.** O utilizador indica o nome em texto, descreve a
+   receita ou envia uma foto do texto da receita. Se houver dúvida sobre qual a
+   receita, **perguntar** — nunca adivinhar. Se for uma receita nova, criar o
+   `.md` com a estrutura obrigatória acima. Ao extrair texto de uma fotografia
+   (visão ou OCR), **nunca inventar ingredientes ou passos**: se a leitura for
+   duvidosa, assinalar como por rever e pedir confirmação ao utilizador.
+2. **Otimizar as imagens** com o script (JPEG, lado maior ≤ 1600 px, qualidade
+   85, orientação corrigida, EXIF/GPS removidos):
+   ```bash
+   scripts/otimizar-foto.sh <caminho-da-foto> <slug-da-receita> <nome>
+   ```
+   Destino: `receitas/imagens/<slug>/`. O script **nunca sobr-escreve** ficheiros
+   existentes (cria `-2`, `-3`, ...). Requer ImageMagick (`magick`, lê HEIC de
+   iPhone); na falta dele, `sips` no macOS, com aviso sobre metadados.
+3. **Integrar na receita.** A **primeira** foto vai para o frontmatter:
+   `imagem: imagens/<slug>/<nome>.jpg` (destaque no topo) e, quando útil,
+   `imagem_alt`. Fotos adicionais podem ir numa secção `## Fotografias` no fim
+   do corpo, em Markdown normal: `![](imagens/<slug>/<nome>.jpg)`.
+4. **Verificar e publicar.** Correr `hugo`, confirmar que a imagem existe em
+   `public/imagens/...` e que a página mantém exatamente 1 `<h1>`; depois commit
+   + push nos **dois** remotos e verificação de hashes (secção seguinte).
+5. **Privacidade:** nunca publicar imagens com EXIF/GPS (o script remove-os com
+   ImageMagick) nem fotografias de pessoas sem autorização.
+
+## Git — sincronização OBRIGATÓRIA com os dois remotos
 
 - `origin` = `https://git.miguelduarte.eu/miguel/culinaria` (servidor interno)
 - `github` = `https://github.com/mcduarte2000/culinaria` (**este dispara o deploy
