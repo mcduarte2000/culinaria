@@ -32,7 +32,11 @@
 
 * { box-sizing: border-box; }
 
-html { scroll-behavior: smooth; }
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%; /* evita a inflación automática de texto no Firefox/Chrome mobile */
+}
 
 body {
   margin: 0;
@@ -156,7 +160,7 @@ a:hover { color: var(--destaque-hover); }
 /* ---------- Grelha de receitas ---------- */
 .grelha {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(290px, 100%), 1fr));
   gap: 1.1rem;
 }
 .card {
@@ -166,6 +170,7 @@ a:hover { color: var(--destaque-hover); }
   padding: 1.1rem 1.2rem;
   display: flex;
   flex-direction: column;
+  min-width: 0; /* grid items encolhem abaixo do min-content (Firefox/Gecko) */
   overflow: hidden;
   box-shadow: var(--sombra);
   transition: box-shadow .15s ease, transform .15s ease;
@@ -174,8 +179,8 @@ a:hover { color: var(--destaque-hover); }
   box-shadow: var(--sombra-hover);
   transform: translateY(-2px);
 }
-.card-foto { display: block; margin: -1.1rem -1.2rem .9rem; }
-.card-foto img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; }
+.card-foto { display: block; min-width: 0; margin: -1.1rem -1.2rem .9rem; }
+.card-foto img { display: block; width: 100%; max-width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; }
 .card-titulo { text-decoration: none; color: var(--texto); }
 .card-titulo h2 { margin: 0 0 .4rem; font-size: 1.25rem; line-height: 1.3; }
 .card-titulo:hover h2 { color: var(--destaque); }
