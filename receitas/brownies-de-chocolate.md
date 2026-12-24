@@ -29,7 +29,7 @@ Receita de um livro de processador de cozinha («basic brownies»), originalment
 - ½ colher de chá de fermento em pó
 - 1 colher de chá de essência de baunilha ou de hortelã-pimenta
 - 90 g de nozes
-- cobertura de chocolate (receita à parte, p. 324 do livro original) e nozes picadas, para cobrir e polvilhar
+- [cobertura de chocolate](cobertura-de-chocolate.md) e nozes picadas, para cobrir e polvilhar
 
 ## Preparação
 
@@ -41,4 +41,4 @@ Receita de um livro de processador de cozinha («basic brownies»), originalment
 ## Notas
 
 - Congela bem.
-- A cobertura de chocolate é uma receita separada do livro (p. 324), ainda não adicionada a esta coleção.
+- Para uma cobertura rápida de chocolate com hortelã, colocar pastilhas de chocolate com hortelã sobre os brownies assim que saem do forno e espalhar uniformemente com uma espátula, à medida que derretem.
