@@ -1,5 +1,8 @@
 <header class="topo">
-  <a class="marca" href="{{ "/" | relURL }}">{{ .Site.Title }}</a>
+  <a class="marca" href="{{ "/" | relURL }}">
+    <img class="marca-icone" src="{{ "favicon.svg" | relURL }}" alt="" width="32" height="32" aria-hidden="true">
+    <span>{{ .Site.Title }}</span>
+  </a>
   <div class="topo-direita">
     <nav class="navegacao">
       <a href="{{ "/" | relURL }}">Receitas</a>

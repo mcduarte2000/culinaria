@@ -71,11 +71,15 @@ a:hover { color: var(--destaque-hover); }
   z-index: 10;
 }
 .topo .marca {
+  display: inline-flex;
+  align-items: center;
+  gap: .55rem;
   font-size: 1.25rem;
   font-weight: bold;
   color: var(--destaque);
   text-decoration: none;
 }
+.topo .marca-icone { display: block; width: 2rem; height: 2rem; flex: 0 0 auto; }
 .topo-direita { display: flex; align-items: center; gap: .8rem; }
 .navegacao a {
   margin-left: 1rem;
