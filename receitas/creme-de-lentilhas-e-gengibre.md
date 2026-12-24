@@ -13,6 +13,8 @@ tags:
   - lentilhas
   - cenoura
   - gengibre
+livros:
+  - Cozinha Vegetariana para Quem Quer Ser Saudável
 data: 2026-12-24
 imagem: imagens/creme-de-lentilhas-e-gengibre/01-creme-de-lentilhas-e-gengibre.jpg
 imagem_alt: Duas chávenas de creme de lentilhas e gengibre com leite de coco em espiral e cebolinho picado, com gengibre fresco ao lado
@@ -38,4 +40,4 @@ Receita de um livro de cozinha saudável, que a apresenta como «rica em proteí
 
 ## Fonte
 
-- Gabriela Oliveira, *Cozinha Vegetariana para Quem Quer Ser Saudável*, Arte Plural Edições, ISBN 978-989-6920-94-4.
+- Gabriela Oliveira, [*Cozinha Vegetariana para Quem Quer Ser Saudável*](/livros/cozinha-vegetariana-para-quem-quer-ser-saudavel/), Arte Plural Edições, ISBN 978-989-6920-94-4.

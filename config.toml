@@ -11,6 +11,7 @@ disableKinds = ["RSS"]
   tipo = "tipos"
   tags = "tags"
   cozinha = "cozinhas"
+  livro = "livros"
 
 [params]
   descricao = "Receitas de culinária em português europeu: pratos vegetarianos, sopas, sobremesas e bolos, com ingredientes, tempos e passo a passo. As Receitas do Miguel."

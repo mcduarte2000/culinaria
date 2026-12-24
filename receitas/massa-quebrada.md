@@ -13,6 +13,8 @@ tags:
   - massa quebrada
   - base
   - tarte
+livros:
+  - The Food Processor Bible
 data: 2026-12-24
 ---
 
@@ -40,4 +42,4 @@ Receita de um livro de processador de cozinha («standard butter pastry»), orig
 
 ## Fonte
 
-- Norene Gilletz, *The Food Processor Bible*, Whitecap Books, ISBN 1-55285-211-3.
+- Norene Gilletz, [*The Food Processor Bible*](/livros/the-food-processor-bible/), Whitecap Books, ISBN 1-55285-211-3.

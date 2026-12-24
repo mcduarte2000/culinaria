@@ -12,6 +12,8 @@ tags:
   - almôndegas
   - lentilhas
   - forno
+livros:
+  - Cozinha Vegetariana para Quem Quer Ser Saudável
 data: 2026-12-24
 imagem: imagens/almondegas-de-lentilhas/01-almondegas-de-lentilhas.jpg
 imagem_alt: Almôndegas de lentilhas em molho de tomate com cogumelos e coentros picados
@@ -65,4 +67,4 @@ Receita de um livro de cozinha saudável, que a apresenta como «rica em proteí
 
 ## Fonte
 
-- Gabriela Oliveira, *Cozinha Vegetariana para Quem Quer Ser Saudável*, Arte Plural Edições, ISBN 978-989-6920-94-4.
+- Gabriela Oliveira, [*Cozinha Vegetariana para Quem Quer Ser Saudável*](/livros/cozinha-vegetariana-para-quem-quer-ser-saudavel/), Arte Plural Edições, ISBN 978-989-6920-94-4.
