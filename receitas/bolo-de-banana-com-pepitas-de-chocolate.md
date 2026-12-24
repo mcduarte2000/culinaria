@@ -13,6 +13,8 @@ tags:
   - banana
   - chocolate
   - lanche
+livros:
+  - Infinymix+
 data: 2026-12-24
 imagem: imagens/bolo-de-banana-com-pepitas-de-chocolate/01-bolo-de-banana-com-pepitas-de-chocolate.jpg
 imagem_alt: Bolo de banana com pepitas de chocolate fatiado sobre papel vegetal, com rodelas de banana
@@ -41,3 +43,7 @@ imagem_alt: Bolo de banana com pepitas de chocolate fatiado sobre papel vegetal,
 ## Notas
 
 - Para bolos individuais, deitar a mistura em formas de queques e ajustar o tempo de cozedura para 20 minutos.
+
+## Fonte
+
+- Moulinex, [*Infinymix+*](/livros/infinymix+/), ISBN 978-2-37247-103-9.
