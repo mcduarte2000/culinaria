@@ -4,7 +4,7 @@ descricao: Cobertura de cacau para bolos, preparada no processador. Chega para c
 tipos: [Base]
 dificuldade: Muito fácil
 preparacao: 5 min
-confeccao: 0 min
+confeccao: 5 min
 doses: 1
 tags:
   - robô de cozinha

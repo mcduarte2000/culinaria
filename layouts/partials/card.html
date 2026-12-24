@@ -18,7 +18,7 @@
   {{ end }}
   <a class="card-titulo" href="{{ .RelPermalink }}"><h2>{{ .Params.nome }}</h2></a>
   <p class="card-meta">
-    {{ range .Params.tipos }}<span class="etiqueta">{{ partial "termo.html" (dict "valor" . "tax" "tipos" "site" $.Site "link" false) }}</span>{{ end }}
+    {{ if not .IsHome }}{{ range .Params.tipos }}<span class="etiqueta">{{ partial "termo.html" (dict "valor" . "tax" "tipos" "site" $.Site "link" false) }}</span>{{ end }}{{ end }}
     {{ with .Params.dificuldade }}
     <span class="card-detalhe card-dificuldade">
       <svg class="card-icone" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">

@@ -5,7 +5,7 @@ tipos: [Molho]
 cozinhas: [Mexicana]
 dificuldade: Muito fácil
 preparacao: 15 min
-confeccao: 0 min
+confeccao: 5 min
 repouso: 20 min
 doses: 6
 tags:

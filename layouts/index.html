@@ -28,7 +28,7 @@
 
 <section class="grelha" id="receitas">
   {{ range sort .Site.RegularPages "Params.nome" "asc" }}
-    {{ partial "card.html" . }}
+    {{ partial "card.html" (dict "Params" .Params "RelPermalink" .RelPermalink "Content" .Content "Site" .Site "IsHome" $.IsHome) }}
   {{ end }}
 </section>
 {{ end }}

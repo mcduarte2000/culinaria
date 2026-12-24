@@ -5,7 +5,7 @@ tipos: [Sobremesa]
 cozinhas: [Portuguesa]
 dificuldade: Fácil
 preparacao: 10 min
-confeccao: 0 min
+confeccao: 5 min
 repouso: 4 h
 doses: 4
 tags:

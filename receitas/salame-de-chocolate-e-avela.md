@@ -4,7 +4,7 @@ descricao: Salame doce de chocolate com bolachas Maria e avelãs, moldado em rol
 tipos: [Lanche, Sobremesa]
 dificuldade: Fácil
 preparacao: 20 min
-confeccao: 0 min
+confeccao: 5 min
 repouso: 6 h
 doses: 10
 tags:

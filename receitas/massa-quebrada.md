@@ -4,7 +4,7 @@ descricao: Massa quebrada simples, com manteiga e gordura vegetal congeladas, pr
 tipos: [Base]
 dificuldade: Média
 preparacao: 15 min
-confeccao: 0 min
+confeccao: 5 min
 repouso: 30 min
 doses: 2
 tags:

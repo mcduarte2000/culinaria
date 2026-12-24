@@ -5,7 +5,7 @@ tipos: [Sobremesa]
 cozinhas: [Italiana]
 dificuldade: Muito fácil
 preparacao: 10 min
-confeccao: 0 min
+confeccao: 5 min
 repouso: 8 h
 doses: 4
 tags:

@@ -5,7 +5,7 @@ tipos: [Entrada]
 cozinhas: [Mediterrânica]
 dificuldade: Muito fácil
 preparacao: 10 min
-confeccao: 0 min
+confeccao: 5 min
 doses: 6
 tags:
   - vegano

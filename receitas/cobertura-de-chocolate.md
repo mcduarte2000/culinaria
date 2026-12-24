@@ -4,7 +4,7 @@ descricao: Cobertura de chocolate para bolos e brownies, preparada no processado
 tipos: [Base]
 dificuldade: Muito fácil
 preparacao: 10 min
-confeccao: 0 min
+confeccao: 5 min
 doses: 1
 tags:
   - robô de cozinha
