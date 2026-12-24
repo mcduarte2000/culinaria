@@ -15,7 +15,7 @@ tags:
   - gengibre
 data: 2026-12-24
 imagem: imagens/creme-de-lentilhas-e-gengibre/01-creme-de-lentilhas-e-gengibre.jpg
-imagem_alt: Creme de lentilhas e gengibre numa chávena, com um fio de leite de coco em espiral e cebolinho picado
+imagem_alt: Duas chávenas de creme de lentilhas e gengibre com leite de coco em espiral e cebolinho picado, com gengibre fresco ao lado
 ---
 
 Receita de um livro de cozinha saudável, que a apresenta como «rica em proteínas, ferro, magnésio, betacaroteno, ácido fólico e vitaminas do complexo B». O livro indica 30 minutos no total.
