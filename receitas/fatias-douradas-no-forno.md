@@ -17,6 +17,10 @@ tags:
   - tradicional
   - económico
 data: 2026-12-23
+imagem: imagens/fatias-douradas-no-forno/01-prato.jpg
+imagem_alt: Fatias douradas no forno servidas num prato
+fotos:
+  - imagens/fatias-douradas-no-forno/02-forno.jpg
 ---
 
 Fatias douradas assadas no forno em vez de fritas, uma alternativa mais leve que mantém o exterior crocante e o interior macio. Ideais como sobremesa, pequeno-almoço ou lanche. Esta versão usa pão de forma, que absorve bem o leite sem se desfazer.
