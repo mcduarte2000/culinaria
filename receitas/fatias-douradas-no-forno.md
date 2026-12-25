@@ -23,17 +23,17 @@ fotos:
   - imagens/fatias-douradas-no-forno/02-forno.jpg
 ---
 
-Fatias douradas assadas no forno em vez de fritas, uma alternativa mais leve que mantém o exterior crocante e o interior macio. Ideais como sobremesa, pequeno-almoço ou lanche. Esta versão usa pão de forma, que absorve bem o leite sem se desfazer.
+Fatias douradas assadas no forno em vez de fritas, uma alternativa mais leve que mantém o exterior crocante e o interior macio. Sobremesa tradicional de natal e também ideais para as crianças como sobremesa, pequeno-almoço ou lanche. Esta versão usa pão de forma de torradas, que absorve bem o leite sem se desfazer.
 
 ## Ingredientes
 
-- 1 pacote de pão de forma (cerca de 12 fatias), de preferência do dia anterior
-- 5 dl de leite
-- 3 ovos
-- 3 colheres de sopa de açúcar (≈36 g)
+- 1 pacote de pão de forma para torradas (cerca de 16 fatias)
+- 1.5 l de leite
+- 4 ovos
+- 5 colheres de sopa de açúcar (≈50 g)
 - 1 colher de chá de canela em pó (≈2,5 g)
 - 1 colher de chá de extrato de baunilha (≈5 g, opcional)
-- casca de limão ou 1 pau de canela para aromatizar o leite (opcional)
+- casca de limão e 1 pau de canela para aromatizar o leite
 - 2 colheres de sopa de manteiga (≈28 g)
 - açúcar e canela para polvilhar (ou mel)
 - 1 pitada de sal
@@ -47,10 +47,3 @@ Fatias douradas assadas no forno em vez de fritas, uma alternativa mais leve que
 5. Levar ao forno pré-aquecido a 200 °C durante cerca de 10 a 12 minutos, até dourar.
 6. Virar as fatias, pincelar com a restante manteiga e deixar mais 8 a 10 minutos, até ficarem douradas dos dois lados.
 7. Polvilhar com açúcar e canela e servir quentes, com mel ou fruta fresca, se desejar.
-
-## Notas
-
-- Fazer no forno em vez de fritar em panela reduz bastante a gordura: as fatias ficam crocantes por fora e macias por dentro.
-- Se o pão for muito fresco, tostar ligeiramente as fatias primeiro para absorberem melhor o leite sem se desfaçarem.
-- Funciona bem como sobremesa, pequeno-almoço ou lanche.
-- Para uma versão mais rica, servir com uma bola de gelado de baunilha ou iogurte grego.
