@@ -1,0 +1,12 @@
+{{- if .IsHome -}}
+  {{- $ld := dict "@context" "https://schema.org" "@type" "WebSite" "name" .Site.Title "url" .Permalink "description" .Site.Params.descricao "inLanguage" "pt-PT" -}}
+  <script type="application/ld+json">{{ $ld | jsonify | safeJS }}</script>
+{{- else if and (eq .Kind "page") .Params.nome -}}
+  {{- $graph := slice (partial "breadcrumb-schema.html" .) -}}
+  {{- $receita := partial "recipe-schema.html" . -}}
+  {{- if gt (len $receita) 0 -}}
+    {{- $graph = $graph | append $receita -}}
+  {{- end -}}
+  {{- $ld := dict "@context" "https://schema.org" "@graph" $graph -}}
+  <script type="application/ld+json">{{ $ld | jsonify | safeJS }}</script>
+{{- end -}}

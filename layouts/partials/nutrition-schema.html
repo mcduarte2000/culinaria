@@ -1,0 +1,36 @@
+{{- $nutrition := dict "@type" "NutritionInformation" -}}
+{{- $campos := 0 -}}
+{{- $partes := split .RawContent "## Informação nutricional" -}}
+{{- if gt (len $partes) 1 -}}
+  {{- $seccao := index (split (index $partes 1) "\n## ") 0 -}}
+  {{- $html := markdownify $seccao -}}
+  {{- range $item := findRE `(?s)<li[^>]*>.*?</li>` $html -}}
+    {{- $texto := trim (replaceRE `\s+` " " (plainify $item)) " " -}}
+    {{- if strings.Contains $texto ":" -}}
+      {{- $rotulo := lower (trim (replaceRE `^([^:]+):.*$` `$1` $texto) " ") -}}
+      {{- $valor := trim (replaceRE `^[^:]+:\s*(.+)$` `$1` $texto) " " -}}
+      {{- $campo := "" -}}
+      {{- if eq $rotulo "calorias" -}}
+        {{- $campo = "calories" -}}
+      {{- else if eq $rotulo "gorduras" -}}
+        {{- $campo = "fatContent" -}}
+      {{- else if eq $rotulo "hidratos de carbono" -}}
+        {{- $campo = "carbohydrateContent" -}}
+      {{- else if eq $rotulo "proteínas" -}}
+        {{- $campo = "proteinContent" -}}
+      {{- else if eq $rotulo "colesterol" -}}
+        {{- $campo = "cholesterolContent" -}}
+      {{- else if eq $rotulo "sódio" -}}
+        {{- $campo = "sodiumContent" -}}
+      {{- end -}}
+      {{- if $campo -}}
+        {{- $nutrition = merge $nutrition (dict $campo $valor) -}}
+        {{- $campos = add $campos 1 -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- if gt $campos 0 -}}
+  {{- return $nutrition -}}
+{{- end -}}
+{{- return dict -}}

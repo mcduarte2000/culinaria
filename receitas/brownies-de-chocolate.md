@@ -31,7 +31,7 @@ Receita de um livro de processador de cozinha («basic brownies»), originalment
 - ½ colher de chá de fermento em pó (≈2 g)
 - 1 colher de chá de essência de baunilha ou de hortelã-pimenta (≈5 g)
 - 90 g de nozes
-- [cobertura de chocolate](cobertura-de-chocolate.md) e nozes picadas, para cobrir e polvilhar
+- [cobertura de chocolate](/cobertura-de-chocolate/) e nozes picadas, para cobrir e polvilhar
 
 ## Preparação
 

@@ -1,0 +1,11 @@
+{{- $total := partial "duracao-minutos.html" . -}}
+{{- $iso := "" -}}
+{{- if ge $total 0 -}}
+  {{- $horas := int (div $total 60) -}}
+  {{- $minutos := mod $total 60 -}}
+  {{- $iso = "PT" -}}
+  {{- if gt $horas 0 -}}{{ $iso = printf "%s%dH" $iso $horas }}{{- end -}}
+  {{- if gt $minutos 0 -}}{{ $iso = printf "%s%dM" $iso $minutos }}{{- end -}}
+  {{- if eq $iso "PT" -}}{{ $iso = "PT0M" }}{{- end -}}
+{{- end -}}
+{{- return $iso -}}

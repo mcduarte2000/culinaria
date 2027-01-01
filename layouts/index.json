@@ -1,0 +1,19 @@
+{{- $indice := slice -}}
+{{- range sort .Site.RegularPages "Params.nome" "asc" -}}
+  {{- $entrada := dict
+    "url" .RelPermalink
+    "nome" .Params.nome
+    "descricao" .Params.descricao
+    "dificuldade" .Params.dificuldade
+    "doses" .Params.doses
+    "preparacao" .Params.preparacao
+    "confeccao" .Params.confeccao
+    "repouso" .Params.repouso
+    "tipos" .Params.tipos
+    "cozinhas" .Params.cozinhas
+    "tags" .Params.tags
+    "conteudo" (.Content | plainify)
+  -}}
+  {{- $indice = $indice | append $entrada -}}
+{{- end -}}
+{{- $indice | jsonify -}}

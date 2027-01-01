@@ -1,0 +1,103 @@
+{{- $ingredientesMarkdown := "" -}}
+{{- $partesIngredientes := split .RawContent "## Ingredientes" -}}
+{{- if gt (len $partesIngredientes) 1 -}}
+  {{- $ingredientesMarkdown = index (split (index $partesIngredientes 1) "\n## ") 0 -}}
+{{- end -}}
+{{- $preparacaoMarkdown := "" -}}
+{{- $partesPreparacao := split .RawContent "## Preparação" -}}
+{{- if gt (len $partesPreparacao) 1 -}}
+  {{- $preparacaoMarkdown = index (split (index $partesPreparacao 1) "\n## ") 0 -}}
+{{- end -}}
+
+{{- $ingredientes := slice -}}
+{{- with $ingredientesMarkdown -}}
+  {{- $html := markdownify . -}}
+  {{- range $item := findRE `(?s)<li[^>]*>.*?</li>` $html -}}
+    {{- $texto := trim (replaceRE `\s+` " " (plainify $item)) " " -}}
+    {{- if $texto -}}{{ $ingredientes = $ingredientes | append $texto }}{{- end -}}
+  {{- end -}}
+{{- end -}}
+
+{{- $passos := slice -}}
+{{- with $preparacaoMarkdown -}}
+  {{- $html := markdownify . -}}
+  {{- range $item := findRE `(?s)<li[^>]*>.*?</li>` $html -}}
+    {{- $texto := trim (replaceRE `\s+` " " (plainify $item)) " " -}}
+    {{- if $texto -}}
+      {{- $passos = $passos | append (dict "@type" "HowToStep" "text" $texto) -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+
+{{- if and .Params.nome (gt (len $ingredientes) 0) (gt (len $passos) 0) -}}
+  {{- $receita := dict
+    "@type" "Recipe"
+    "name" .Params.nome
+    "url" .Permalink
+    "inLanguage" "pt-PT"
+    "recipeIngredient" $ingredientes
+    "recipeInstructions" $passos
+  -}}
+  {{- with .Params.descricao -}}
+    {{- $receita = merge $receita (dict "description" .) -}}
+  {{- end -}}
+  {{- with .Site.Params.autor -}}
+    {{- $receita = merge $receita (dict "author" (dict "@type" "Person" "name" .)) -}}
+  {{- end -}}
+  {{- with .Params.imagem -}}
+    {{- $caminho := . -}}
+    {{- $original := $caminho | relURL | absURL -}}
+    {{- $imagens := slice $original -}}
+    {{- range $sufixo := slice "-card" "-4x3" "-thumb" -}}
+      {{- $derivado := partial "derivado.html" (dict "src" $caminho "sufixo" $sufixo) -}}
+      {{- if fileExists (printf "receitas/%s" $derivado) -}}
+        {{- $url := $derivado | relURL | absURL -}}
+        {{- $imagens = $imagens | append $url -}}
+      {{- end -}}
+    {{- end -}}
+    {{- $receita = merge $receita (dict "image" $imagens) -}}
+  {{- end -}}
+  {{- with .Params.doses -}}
+    {{- $unidade := "doses" -}}
+    {{- if eq (string .) "1" -}}{{ $unidade = "dose" }}{{- end -}}
+    {{- $receita = merge $receita (dict "recipeYield" (printf "%v %s" . $unidade)) -}}
+  {{- end -}}
+  {{- with .Params.preparacao -}}
+    {{- $duracao := partial "duracao-iso.html" . -}}
+    {{- if and $duracao (ne $duracao "PT0M") -}}
+      {{- $receita = merge $receita (dict "prepTime" $duracao) -}}
+    {{- end -}}
+  {{- end -}}
+  {{- with .Params.confeccao -}}
+    {{- $duracao := partial "duracao-iso.html" . -}}
+    {{- if and $duracao (ne $duracao "PT0M") -}}
+      {{- $receita = merge $receita (dict "cookTime" $duracao) -}}
+    {{- end -}}
+  {{- end -}}
+  {{- $total := partial "duracao-total-iso.html" (dict "preparacao" .Params.preparacao "confeccao" .Params.confeccao "repouso" .Params.repouso) -}}
+  {{- with $total -}}
+    {{- $receita = merge $receita (dict "totalTime" .) -}}
+  {{- end -}}
+  {{- $nutrition := partial "nutrition-schema.html" . -}}
+  {{- if gt (len $nutrition) 0 -}}
+    {{- $receita = merge $receita (dict "nutrition" $nutrition) -}}
+  {{- end -}}
+  {{- with .Params.tipos -}}
+    {{- $receita = merge $receita (dict "recipeCategory" (delimit . ", ")) -}}
+  {{- end -}}
+  {{- with .Params.cozinhas -}}
+    {{- $receita = merge $receita (dict "recipeCuisine" (delimit . ", ")) -}}
+  {{- end -}}
+  {{- with .Params.tags -}}
+    {{- $receita = merge $receita (dict "keywords" (delimit . ", ")) -}}
+  {{- end -}}
+  {{- with .Params.data -}}
+    {{- $data := string . -}}
+    {{- if ge (len $data) 10 -}}
+      {{- $dataISO := substr $data 0 10 -}}
+      {{- $receita = merge $receita (dict "dateCreated" $dataISO "datePublished" $dataISO) -}}
+    {{- end -}}
+  {{- end -}}
+  {{- return $receita -}}
+{{- end -}}
+{{- return dict -}}

@@ -2,7 +2,7 @@
 <h1 class="visually-hidden">{{ .Site.Title }}</h1>
 
 <section class="filtros" aria-label="Pesquisa e filtros">
-  <input type="search" id="pesquisa" placeholder="Pesquisar por nome, ingrediente, etiqueta…" aria-label="Pesquisar receitas">
+  <input type="search" id="pesquisa" placeholder="Pesquisar por nome, ingrediente, etiqueta…" aria-label="Pesquisar receitas" data-indice="{{ "index.json" | relURL }}">
   <div class="selects">
     <select id="filtro-tipo" aria-label="Filtrar por tipo">
       <option value="">Todos os tipos</option>
@@ -28,7 +28,7 @@
 
 <section class="grelha" id="receitas">
   {{ range sort .Site.RegularPages "Params.nome" "asc" }}
-    {{ partial "card.html" (dict "Params" .Params "RelPermalink" .RelPermalink "Content" .Content "Site" .Site "IsHome" $.IsHome) }}
+    {{ partial "card.html" (dict "Params" .Params "RelPermalink" .RelPermalink "Site" .Site "IsHome" $.IsHome) }}
   {{ end }}
 </section>
 {{ end }}

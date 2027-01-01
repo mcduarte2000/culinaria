@@ -2,8 +2,9 @@
 <article class="receita">
   <nav class="breadcrumbs" aria-label="Caminho">
     <a href="{{ "/" | relURL }}">Início</a>
-    {{ range .Params.tipos }}
-    <span class="separador">›</span>{{ partial "termo.html" (dict "valor" . "tax" "tipos" "site" $.Site "link" true) }}
+    {{ with .Params.tipos }}
+    {{ $tipo := index . 0 }}
+    <span class="separador">›</span>{{ partial "termo.html" (dict "valor" $tipo "tax" "tipos" "site" $.Site "link" true) }}
     {{ end }}
     <span class="separador">›</span><span aria-current="page">{{ .Params.nome }}</span>
   </nav>

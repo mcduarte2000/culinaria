@@ -40,6 +40,7 @@ receitas/imagens/    # fotografias das receitas (fonte única, versionada)
 layouts/             # templates Hugo próprios (single.html, index.html, partials/)
 static/              # CSS, fontes Klee One, javascript
 scripts/             # utilitários de imagem (otimizar-foto.sh, gerar-derivados.sh)
+docs/                # guias de reconstrução, SEO e manutenção
 skills/receitas-culinaria/  # cópia de referência VERSIONADA da skill global
 config.toml          # contentDir = "receitas", taxonomias, mounts, removePathAccents
 public/              # gerado pelo hugo; ignorado pelo git — nunca editar à mão
@@ -115,7 +116,8 @@ Regras:
    tamanho real com lightbox). `imagem_alt` define o texto alternativo (por
    defeito, o nome da receita). `fotos:` (lista no frontmatter) adiciona mais
    fotos à galeria. As derivadas `-card.jpg` (800×450, 16:9) e `-thumb.jpg`
-   (400×400, 1:1), com crop centrado, geram-se com `scripts/gerar-derivados.sh`;
+   (400×400, 1:1), com crop centrado, geram-se com `scripts/gerar-derivados.sh`,
+   incluindo `-4x3.jpg` (800×600, 4:3) para o array `image` do JSON-LD;
    se não existirem, os templates recorrem à original. Todas as imagens
    publicadas levam um filtro suave de uniformização (definido nos scripts):
    normalização de níveis, saturação +3 % e nitidez após redimensionar.
@@ -286,6 +288,8 @@ hugo            # na raiz do projeto; gera public/
 - Após alterações ao site, correr `hugo` e inspecionar o HTML gerado em `public/`
   antes de dar o trabalho por concluído (ex.: uma `<h1>` por receita, taxonomias e
   imagens a resolver).
+- Para SEO, metadados, dados estruturados e pesquisa, consultar e manter atualizado
+  `docs/SEO.md`, que regista as decisões e verificações do projeto.
 - Para pré-visualizar: `hugo server` (porta 1313); **parar o servidor no fim** e
   não deixar processos em segundo plano.
 

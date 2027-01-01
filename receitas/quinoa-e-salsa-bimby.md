@@ -24,7 +24,7 @@ Mais uma maneira de cozinhar quinoa, um superalimento muito útil para vegetaria
 
 - 80 g de quinoa
 - 300 g de água
-- ingredientes da [salsa para nachos ou wraps](salsa-para-nachos-ou-wraps.md)
+- ingredientes da [salsa para nachos ou wraps](/salsa-para-nachos-ou-wraps/)
 
 ## Preparação
 

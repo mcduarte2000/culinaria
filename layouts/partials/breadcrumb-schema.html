@@ -1,0 +1,18 @@
+{{- $page := . -}}
+{{- $inicio := "/" | absURL -}}
+{{- $itens := slice -}}
+{{- $itens = $itens | append (dict "@type" "ListItem" "position" 1 "name" "Início" "item" $inicio) -}}
+{{- with .Params.tipos -}}
+  {{- $tipo := index . 0 -}}
+  {{- $chave := lower $tipo -}}
+  {{- $urlTipo := "" -}}
+  {{- range $k, $v := index $page.Site.Taxonomies "tipos" -}}
+    {{- if eq $k $chave -}}{{ $urlTipo = $v.Page.Permalink }}{{- end -}}
+  {{- end -}}
+  {{- if $urlTipo -}}
+    {{- $nomeTipo := partial "termo.html" (dict "valor" $tipo "tax" "tipos" "site" $page.Site "link" false) -}}
+    {{- $itens = $itens | append (dict "@type" "ListItem" "position" 2 "name" $nomeTipo "item" $urlTipo) -}}
+  {{- end -}}
+{{- end -}}
+{{- $itens = $itens | append (dict "@type" "ListItem" "position" (add (len $itens) 1) "name" .Params.nome "item" .Permalink) -}}
+{{- return dict "@type" "BreadcrumbList" "itemListElement" $itens -}}

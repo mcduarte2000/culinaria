@@ -13,9 +13,11 @@
     {{- if eq $i 0 -}}
       {{- with $.Params.imagem_alt -}}{{ $alt = . }}{{- else -}}{{ $alt = $.Params.nome }}{{- end -}}
     {{- end }}
+    {{- $dimensoesMiniatura := partial "imagem-dimensoes.html" $usar -}}
+    {{- $dimensoesOriginal := partial "imagem-dimensoes.html" $foto -}}
     <li>
-      <a class="galeria-link" href="{{ $foto | relURL }}">
-        <img src="{{ $usar | relURL }}" alt="{{ $alt }}" loading="lazy">
+      <a class="galeria-link" href="{{ $foto | relURL }}"{{ with $dimensoesOriginal.width }} data-width="{{ . }}"{{ end }}{{ with $dimensoesOriginal.height }} data-height="{{ . }}"{{ end }}>
+        <img src="{{ $usar | relURL }}" alt="{{ $alt }}"{{ with $dimensoesMiniatura.width }} width="{{ . }}"{{ end }}{{ with $dimensoesMiniatura.height }} height="{{ . }}"{{ end }} loading="lazy">
       </a>
     </li>
     {{- end }}

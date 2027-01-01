@@ -1,0 +1,17 @@
+{{- $valor := replaceRE `\s+` " " (lower (trim (string .) " ")) -}}
+{{- $total := -1 -}}
+{{- if findRE `^([0-9]+ h( [0-9]+ min)?|[0-9]+ min)$` $valor -}}
+  {{- $numeros := findRE `[0-9]+` $valor -}}
+  {{- $horas := 0 -}}
+  {{- $minutos := 0 -}}
+  {{- if strings.Contains $valor "h" -}}
+    {{- $horas = int (index $numeros 0) -}}
+    {{- if strings.Contains $valor "min" -}}
+      {{- $minutos = int (index $numeros 1) -}}
+    {{- end -}}
+  {{- else -}}
+    {{- $minutos = int (index $numeros 0) -}}
+  {{- end -}}
+  {{- $total = add (mul $horas 60) $minutos -}}
+{{- end -}}
+{{- return $total -}}

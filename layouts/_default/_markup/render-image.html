@@ -2,4 +2,5 @@
 {{- if not (hasPrefix $src "http") -}}
   {{- $src = printf "/%s" $src -}}
 {{- end -}}
-<img src="{{ $src }}" alt="{{ .Text }}"{{ with .Title }} title="{{ . }}"{{ end }} loading="lazy">
+{{- $dimensoes := partial "imagem-dimensoes.html" .Destination -}}
+<img src="{{ $src }}" alt="{{ .Text }}"{{ with .Title }} title="{{ . }}"{{ end }}{{ with $dimensoes.width }} width="{{ . }}"{{ end }}{{ with $dimensoes.height }} height="{{ . }}"{{ end }} loading="lazy">

@@ -1,0 +1,10 @@
+{{- $largura := 0 -}}
+{{- $altura := 0 -}}
+{{- $caminho := strings.TrimPrefix "/" (string .) -}}
+{{- $ficheiro := printf "receitas/%s" $caminho -}}
+{{- if fileExists $ficheiro -}}
+  {{- $config := imageConfig $ficheiro -}}
+  {{- $largura = $config.Width -}}
+  {{- $altura = $config.Height -}}
+{{- end -}}
+{{- return dict "width" $largura "height" $altura -}}

@@ -12,4 +12,4 @@
     {{- if eq (lower .) $chave -}}{{ $titulo = . }}{{- end -}}
   {{- end -}}
 {{- end -}}
-{{- $titulo -}}
+{{- return $titulo -}}

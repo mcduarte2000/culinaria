@@ -1,6 +1,6 @@
 #!/bin/sh
-# Gera as derivadas de uma fotografia já otimizada, para o cartão da home
-# e para a galeria de miniaturas da página da receita.
+# Gera as derivadas de uma fotografia já otimizada, para o cartão da home,
+# para a galeria de miniaturas e para os dados estruturados da receita.
 #
 # Uso:
 #   scripts/gerar-derivados.sh receitas/imagens/<slug>/<nome>.jpg
@@ -8,6 +8,7 @@
 # Cria, no mesmo diretório (sobrescrevendo derivadas anteriores — a imagem
 # original nunca é alterada):
 #   <nome>-card.jpg   800x450 (16:9), crop centrado, qualidade 80  (cartão)
+#   <nome>-4x3.jpg    800x600 (4:3),  crop centrado, qualidade 80  (JSON-LD)
 #   <nome>-thumb.jpg  400x400 (1:1),  crop centrado, qualidade 80  (miniatura)
 #
 # Proporções fixas de propósito: todos os cartões ficam com a mesma forma e
@@ -52,5 +53,10 @@ magick "$origem" -auto-orient -resize '400x400^' -gravity center -extent 400x400
   -colorspace sRGB -contrast-stretch 0.5%x0.5% -modulate 100,103,100 \
   -unsharp 0x0.5+0.5+0.02 -strip -quality 80 "${base}-thumb.jpg"
 
+magick "$origem" -auto-orient -resize '800x600^' -gravity center -extent 800x600 \
+  -colorspace sRGB -contrast-stretch 0.5%x0.5% -modulate 100,103,100 \
+  -unsharp 0x0.5+0.5+0.02 -strip -quality 80 "${base}-4x3.jpg"
+
 echo "${base}-card.jpg"
+echo "${base}-4x3.jpg"
 echo "${base}-thumb.jpg"

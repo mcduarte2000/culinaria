@@ -22,7 +22,7 @@ document.addEventListener('DOMContentLoaded', () => {
     if (ultimoFoco) ultimoFoco.focus();
   }
 
-  function abrir(href, alt) {
+  function abrir(href, alt, largura, altura) {
     ultimoFoco = document.activeElement;
     overlay = document.createElement('div');
     overlay.className = 'lightbox';
@@ -33,6 +33,10 @@ document.addEventListener('DOMContentLoaded', () => {
     const img = document.createElement('img');
     img.src = href;
     img.alt = alt || '';
+    if (largura && altura) {
+      img.width = Number(largura);
+      img.height = Number(altura);
+    }
 
     const botao = document.createElement('button');
     botao.type = 'button';
@@ -56,7 +60,7 @@ document.addEventListener('DOMContentLoaded', () => {
     link.addEventListener('click', (e) => {
       e.preventDefault();
       const img = link.querySelector('img');
-      abrir(link.href, img ? img.alt : '');
+      abrir(link.href, img ? img.alt : '', link.dataset.width, link.dataset.height);
     });
   });
 });

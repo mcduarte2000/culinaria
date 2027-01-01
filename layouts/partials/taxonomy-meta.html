@@ -1,0 +1,44 @@
+{{- $plural := .Data.Plural | default .Type -}}
+{{- $nomes := dict "tipos" "Tipos de prato" "cozinhas" "Cozinhas" "tags" "Etiquetas" "livros" "Livros" "websites" "Sítios web" -}}
+{{- $ogTitle := index $nomes $plural | default .Title -}}
+{{- $description := "" -}}
+{{- if eq .Kind "term" -}}
+  {{- $termo := .Title -}}
+  {{- if eq $plural "livros" -}}
+    {{- $termo = partial "titulo-livro.html" . -}}
+  {{- else if eq $plural "websites" -}}
+    {{- $termo = partial "titulo-website.html" . -}}
+  {{- else -}}
+    {{- $termo = partial "termo.html" (dict "valor" .Title "tax" "" "site" .Site "link" false) -}}
+  {{- end -}}
+  {{- $total := len .Pages -}}
+  {{- $contagem := printf "%d receitas" $total -}}
+  {{- if eq $total 1 -}}{{ $contagem = "1 receita" }}{{- end -}}
+  {{- $sufixo := " da coleção. Ingredientes, tempos e doses incluídos." -}}
+  {{- if eq $plural "tipos" -}}
+    {{- $ogTitle = printf "Receitas de %s" (lower $termo) -}}
+    {{- $description = printf "%s de %s%s" $contagem (lower $termo) $sufixo -}}
+  {{- else if eq $plural "cozinhas" -}}
+    {{- $ogTitle = printf "Receitas de cozinha %s" (lower $termo) -}}
+    {{- $description = printf "%s de cozinha %s%s" $contagem (lower $termo) $sufixo -}}
+  {{- else if eq $plural "tags" -}}
+    {{- $ogTitle = printf "Receitas com a etiqueta «%s»" (lower $termo) -}}
+    {{- $description = printf "%s com a etiqueta «%s»%s" $contagem (lower $termo) $sufixo -}}
+  {{- else if eq $plural "livros" -}}
+    {{- $ogTitle = printf "Receitas do livro «%s»" $termo -}}
+    {{- $description = printf "%s do livro «%s»%s" $contagem $termo $sufixo -}}
+  {{- else if eq $plural "websites" -}}
+    {{- $ogTitle = printf "Receitas de «%s»" $termo -}}
+    {{- $description = printf "%s de «%s»%s" $contagem $termo $sufixo -}}
+  {{- end -}}
+{{- else -}}
+  {{- $descricoes := dict
+    "tipos" "Explora as receitas da coleção por tipo de prato, com ingredientes, tempos e doses."
+    "cozinhas" "Explora as receitas da coleção por cozinha, com ingredientes, tempos e doses."
+    "tags" "Explora as receitas da coleção por etiquetas, ingredientes e características."
+    "livros" "Explora os livros de cozinha com receitas na coleção."
+    "websites" "Explora os sítios web com receitas na coleção."
+  -}}
+  {{- $description = index $descricoes $plural | default .Site.Params.descricao -}}
+{{- end -}}
+{{- return dict "ogTitle" $ogTitle "description" $description -}}

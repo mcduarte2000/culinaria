@@ -1,0 +1,25 @@
+{{- $title := "" -}}
+{{- $ogTitle := "" -}}
+{{- $description := "" -}}
+{{- if .IsHome -}}
+  {{- $title = printf "%s — Receitas de culinária em português" .Site.Title -}}
+  {{- $ogTitle = .Site.Title -}}
+  {{- $description = .Site.Params.descricao -}}
+{{- else if eq .Kind "404" -}}
+  {{- $title = printf "Página não encontrada · %s" .Site.Title -}}
+  {{- $ogTitle = "Página não encontrada" -}}
+{{- else if .Params.nome -}}
+  {{- $title = printf "%s · %s" .Params.nome .Site.Title -}}
+  {{- $ogTitle = .Params.nome -}}
+  {{- $description = .Params.descricao | default .Site.Params.descricao -}}
+{{- else if or (eq .Kind "term") (eq .Kind "taxonomy") -}}
+  {{- $meta := partial "taxonomy-meta.html" . -}}
+  {{- $ogTitle = $meta.ogTitle -}}
+  {{- $title = printf "%s · %s" $ogTitle .Site.Title -}}
+  {{- $description = $meta.description -}}
+{{- else -}}
+  {{- $title = printf "%s · %s" .Title .Site.Title -}}
+  {{- $ogTitle = .Title -}}
+  {{- $description = .Site.Params.descricao -}}
+{{- end -}}
+{{- return dict "title" $title "ogTitle" $ogTitle "description" $description -}}

@@ -5,6 +5,10 @@ title = "As Receitas do Miguel"
 contentDir = "receitas"
 disableKinds = ["RSS"]
 
+# A home publica também o índice usado pela pesquisa integral no browser.
+[outputs]
+  home = ["HTML", "JSON"]
+
 # Taxonomias: a chave corresponde ao campo do frontmatter das receitas,
 # o valor ao plural usado nos URLs (ex.: /tipos/massa/).
 [taxonomies]
@@ -15,6 +19,7 @@ disableKinds = ["RSS"]
   website = "websites"
 
 [params]
+  autor = "Miguel Duarte"
   descricao = "Receitas de culinária em português europeu: pratos vegetarianos, sopas, sobremesas e bolos, com ingredientes, tempos e passo a passo. As Receitas do Miguel."
 
 # As fotografias ficam em receitas/imagens/ (fonte única, versionada com as

@@ -12,8 +12,9 @@
   {{ $card := partial "derivado.html" (dict "src" . "sufixo" "-card") }}
   {{ $usar := . }}
   {{ if fileExists (printf "receitas/%s" $card) }}{{ $usar = $card }}{{ end }}
+  {{ $dimensoes := partial "imagem-dimensoes.html" $usar }}
   <a class="card-foto" href="{{ $.RelPermalink }}" tabindex="-1" aria-hidden="true">
-    <img src="{{ $usar | relURL }}" alt="" loading="lazy">
+    <img src="{{ $usar | relURL }}" alt=""{{ with $dimensoes.width }} width="{{ . }}"{{ end }}{{ with $dimensoes.height }} height="{{ . }}"{{ end }} loading="lazy">
   </a>
   {{ end }}
   <a class="card-titulo" href="{{ .RelPermalink }}"><h2>{{ .Params.nome }}</h2></a>
@@ -51,5 +52,4 @@
     {{ end }}
   </p>
   <p class="card-descricao">{{ .Params.descricao }}</p>
-  <div class="para-pesquisa" hidden>{{ .Content | plainify }}</div>
 </article>

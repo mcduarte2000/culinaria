@@ -1,0 +1,19 @@
+{{- $dados := . -}}
+{{- $total := 0 -}}
+{{- $valido := true -}}
+{{- range $campo := slice "preparacao" "confeccao" "repouso" -}}
+  {{- $valor := index $dados $campo -}}
+  {{- if $valor -}}
+    {{- $minutos := partial "duracao-minutos.html" $valor -}}
+    {{- if lt $minutos 0 -}}
+      {{- $valido = false -}}
+    {{- else -}}
+      {{- $total = add $total $minutos -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- $iso := "" -}}
+{{- if and $valido (gt $total 0) -}}
+  {{- $iso = partial "duracao-iso.html" (printf "%d min" $total) -}}
+{{- end -}}
+{{- return $iso -}}

@@ -77,6 +77,9 @@ hugo server       # pré-visualizar em http://localhost:1313
 - O frontmatter usa `tipos:` e `cozinhas:` **em lista e no plural**, porque o Hugo lê as taxonomias pelo nome plural do campo.
 - URLs sem acentos (`removePathAccents = true`), ex.: `/tipos/pequeno-almoco/`.
 - A pesquisa incide sobre o texto integral de cada receita (nome, ingredientes, preparação), ignorando acentos e maiúsculas.
+- O texto integral fica em `index.json`, carregado apenas quando a pesquisa é usada,
+  e não em blocos ocultos no HTML. As decisões e os testes estão em
+  [docs/SEO.md](docs/SEO.md).
 - Dark mode com botão no cabeçalho (segue o sistema por defeito; preferência guardada no browser).
 - Versão para impressão: ao imprimir uma receita, só o conteúdo da receita é impresso (sem navegação nem filtros).
 - Termos de taxonomias apresentados com só a primeira letra maiúscula («Prato de carne», «Pão de forma»).
