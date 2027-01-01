@@ -1,6 +1,6 @@
 ---
-nome: Gelado de Morango com Liquidificador
-descricao: Gelado cremoso de morango com mascarpone, pronto em poucos minutos, sem máquina de gelados. Serve-se imediatamente como gelado mole ou leva-se ao congelador para ficar mais firme.
+nome: Gelado de Morango Rápido
+descricao: Gelado cremoso de morango com mascarpone, sem máquina de gelados. Serve-se imediatamente como gelado mole ou leva-se ao congelador para ficar mais firme.
 tipos: [Sobremesa]
 cozinhas: [Italiana]
 dificuldade: Muito fácil
@@ -14,7 +14,7 @@ tags:
   - sem confeção
   - rápido
 data: 2027-01-01
-imagem: imagens/gelado-de-morango-com-liquidificador/01-gelado-morango-liquidificador.jpg
+imagem: imagens/gelado-de-morango-rapido/01-gelado-morango-rapido.jpg
 imagem_alt: Taça de vidro com bolas de gelado rosado de morango com mascarpone e uma colher
 ---
 
