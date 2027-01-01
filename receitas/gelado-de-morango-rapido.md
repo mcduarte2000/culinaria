@@ -11,6 +11,7 @@ tags:
   - gelado
   - morango
   - mascarpone
+  - mel
   - sem confeção
   - rápido
 data: 2027-01-01
@@ -22,13 +23,15 @@ imagem_alt: Taça de vidro com bolas de gelado rosado de morango com mascarpone 
 
 - 250 g de mascarpone frio, não congelado
 - 60 ml de leite gordo
-- 60 a 80 g de açúcar, a gosto
+- 30 a 40 g de açúcar
+- 25 a 35 g de mel
+- uma pitada de baunilha em pó, opcional
 - 1 colher de chá de sumo de limão (5 ml), opcional
 - 400 g de morangos congelados
 
 ## Preparação
 
-1. Colocar no liquidificador o mascarpone, o leite, o açúcar e o sumo de limão. Triturar durante poucos segundos, até obter uma mistura cremosa.
+1. Colocar no liquidificador o mascarpone, o leite, o açúcar, o mel, a baunilha e o sumo de limão. Triturar durante poucos segundos, até obter uma mistura cremosa.
 2. Juntar os morangos congelados aos poucos, usando o calcador se a máquina o tiver, e parar ocasionalmente para raspar as paredes.
 3. Se a mistura estiver demasiado espessa, adicionar um pouco mais de leite, uma colher de sopa de cada vez (15 ml).
 4. Quando estiver homogéneo e cremoso, servir imediatamente como gelado mole.
